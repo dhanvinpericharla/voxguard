@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Real person, reading aloud",
+  "about": "A volunteer reads a book. From LibriSpeech, CC BY 4.0.",
+  "file": "reader.wav",
+  "truth": "real"
+ },
+ {
+  "name": "Real person on the phone",
+  "about": "From a practice call with a made-up bank. HarperValleyBank, CC BY 4.0.",
+  "file": "caller.wav",
+  "truth": "real"
+ },
+ {
+  "name": "AI voice, a new kind",
+  "about": "Made with Kokoro. VoxGuard never trained on it.",
+  "file": "kokoro.wav",
+  "truth": "ai"
+ },
+ {
+  "name": "AI voice, a known kind",
+  "about": "Made with Matcha-TTS. VoxGuard trained on this kind of voice.",
+  "file": "matcha.wav",
+  "truth": "ai"
+ }
+]

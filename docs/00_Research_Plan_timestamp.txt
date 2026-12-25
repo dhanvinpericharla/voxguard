@@ -1,0 +1,3 @@
+03ac05df1c530fbaef6d69bccbd853ab195c6909eff120e52afddd081804d806  00_Research_Plan_frozen_before_data.md
+frozen at 2026-12-23T23:13:56Z (UTC)
+frozen at 2026-12-23 18:13:56 EST (local)

@@ -1,0 +1,194 @@
+{
+"8k/encoder.0.reparam_conv.weight": [
+0,
+[
+128,
+65,
+3
+]
+],
+"8k/encoder.0.reparam_conv.bias": [
+24960,
+[
+128
+]
+],
+"8k/encoder.1.reparam_conv.weight": [
+25088,
+[
+64,
+128,
+3
+]
+],
+"8k/encoder.1.reparam_conv.bias": [
+49664,
+[
+64
+]
+],
+"8k/encoder.2.reparam_conv.weight": [
+49728,
+[
+64,
+64,
+3
+]
+],
+"8k/encoder.2.reparam_conv.bias": [
+62016,
+[
+64
+]
+],
+"8k/encoder.3.reparam_conv.weight": [
+62080,
+[
+128,
+64,
+3
+]
+],
+"8k/encoder.3.reparam_conv.bias": [
+86656,
+[
+128
+]
+],
+"8k/decoder.rnn.weight_ih": [
+86784,
+[
+512,
+128
+]
+],
+"8k/decoder.rnn.weight_hh": [
+152320,
+[
+512,
+128
+]
+],
+"8k/decoder.rnn.bias_ih": [
+217856,
+[
+512
+]
+],
+"8k/decoder.rnn.bias_hh": [
+218368,
+[
+512
+]
+],
+"8k/decoder.decoder.2.weight": [
+218880,
+[
+1,
+128,
+1
+]
+],
+"8k/decoder.decoder.2.bias": [
+219008,
+[
+1
+]
+],
+"16k/encoder.0.reparam_conv.weight": [
+219009,
+[
+128,
+129,
+3
+]
+],
+"16k/encoder.0.reparam_conv.bias": [
+268545,
+[
+128
+]
+],
+"16k/encoder.1.reparam_conv.weight": [
+268673,
+[
+64,
+128,
+3
+]
+],
+"16k/encoder.1.reparam_conv.bias": [
+293249,
+[
+64
+]
+],
+"16k/encoder.2.reparam_conv.weight": [
+293313,
+[
+64,
+64,
+3
+]
+],
+"16k/encoder.2.reparam_conv.bias": [
+305601,
+[
+64
+]
+],
+"16k/encoder.3.reparam_conv.weight": [
+305665,
+[
+128,
+64,
+3
+]
+],
+"16k/encoder.3.reparam_conv.bias": [
+330241,
+[
+128
+]
+],
+"16k/decoder.rnn.weight_ih": [
+330369,
+[
+512,
+128
+]
+],
+"16k/decoder.rnn.weight_hh": [
+395905,
+[
+512,
+128
+]
+],
+"16k/decoder.rnn.bias_ih": [
+461441,
+[
+512
+]
+],
+"16k/decoder.rnn.bias_hh": [
+461953,
+[
+512
+]
+],
+"16k/decoder.decoder.2.weight": [
+462465,
+[
+1,
+128,
+1
+]
+],
+"16k/decoder.decoder.2.bias": [
+462593,
+[
+1
+]
+]
+}
