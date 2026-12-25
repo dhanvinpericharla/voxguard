@@ -211,6 +211,10 @@ a {
 .listen p {
   grid-column: 1 / -1;
 }
+.drop #pick,
+.drop #mic:has(+ [hidden]) {
+  grid-column: 1 / -1;
+}
 .listen canvas {
   width: 100%;
   height: 56px;
@@ -263,8 +267,16 @@ a {
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
+.try li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 .try button {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
   width: 100%;
+  height: 100%;
   text-align: left;
   font-weight: 500;
   font-size: 1rem;

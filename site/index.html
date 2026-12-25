@@ -59,6 +59,7 @@
               <p class="drop-word">Drop a recording here, or</p>
               <button class="key main" id="pick" type="button">Choose a recording</button>
               <button class="key" id="mic" type="button">Use the microphone</button>
+              <button class="key" id="tab" type="button" hidden>Listen to a tab</button>
               <input
                 id="file"
                 type="file"
@@ -67,14 +68,16 @@
               />
             </div>
             <p class="hint" id="hint">
-              MP3, M4A, WAV, OGG or FLAC. At least 4 seconds of talking. 10 seconds or more works better.
+              MP3, M4A, WAV, OGG, FLAC or a video. At least 2 seconds of talking. 10 seconds or more works
+              better.
             </p>
+            <p class="hint" id="ear-state" role="status"></p>
             <div class="listen" id="listen" hidden>
               <canvas id="meter" height="56" aria-hidden="true"></canvas>
               <p id="listen-word" role="status">Listening</p>
               <button class="key main" id="stop" type="button">Stop and check</button>
               <button class="key" id="cancel" type="button">Cancel</button>
-              <p class="hint">
+              <p class="hint" id="listen-hint">
                 Hold the phone near this device on speaker. In some places everyone on a call must agree
                 before you record it, so ask first.
               </p>
@@ -147,7 +150,7 @@
             <p class="note" id="clue-note"></p>
             <ul class="clues" id="clues"></ul>
             <details id="all">
-              <summary>Show all 41 clues</summary>
+              <summary>Show all 113 clues</summary>
               <div class="frame">
                 <table id="table">
                   <thead>
@@ -324,8 +327,9 @@
               </svg>
               <h3>Measure</h3>
               <p>
-                It measures 41 clues: 18 about frequency (which tones are strong), 11 about pitch (how the
-                voice moves up and down), and 12 about timing (pauses and breaths).
+                It measures 113 clues: 51 about frequency (which tones are strong), 26 about pitch (how the
+                voice moves up and down), 24 about timing (pauses and rhythm), 7 about breath, and 5 about the
+                background in the pauses.
               </p>
             </li>
             <li>
@@ -341,9 +345,9 @@
               </svg>
               <h3>Listen</h3>
               <p>
-                A trained ear, a small neural network, looks at a picture of the full sound. It started as
-                part of Whisper, an open network that already knows speech. We trained its last part to tell
-                people from AI.
+                A trained ear, a big neural network, listens to the full sound, four seconds at a time. It
+                started as part of WavLM, an open network by Microsoft that already knows how speech sounds.
+                We trained its upper layers to tell people from AI.
               </p>
             </li>
             <li>
@@ -434,24 +438,24 @@
                 secrets, hang up and call back on a number you already know.
               </li>
               <li>
-                <strong>New AI voices can slip through.</strong> It learned from open voice systems we were
-                allowed to use. Of 100 AI voices of a new kind it caught 80 in good recordings, but only 39 on
-                a bad phone line. There it even called 25 “likely real”.
+                <strong>New AI voices can slip through.</strong> New voice programs come out every month. In
+                trials with sources that it had never heard, it missed more of them. A bad phone line makes it
+                weaker too.
               </li>
               <li><strong>It judges the voice, not the person.</strong> A real person can lie too.</li>
             </ul>
             <ul class="plain">
               <li>
-                <strong>Some real people sound like AI to it.</strong> Two of the 28 people in our test caused
-                7 of 10 false alarms.
+                <strong>Some real people sound like AI to it.</strong> Strong noise removal, heavy background
+                noise and studio effects can cause a false alarm.
               </li>
               <li>
-                <strong>English only so far.</strong> All voices it learned from speak English, mostly reading
-                aloud.
+                <strong>It knows English best.</strong> Most voices it learned from speak English, with many
+                accents. Other languages were hardly tested.
               </li>
               <li>
-                <strong>Short or noisy clips are hard.</strong> Music and noise confuse it, and a few seconds
-                hold few pauses and breaths. Pick 10 seconds or more of one person talking.
+                <strong>Short clips are hard.</strong> A few seconds hold few clues. Pick 10 seconds or more
+                of one person talking, without music.
               </li>
             </ul>
           </div>
@@ -464,32 +468,37 @@
           <div class="two">
             <div>
               <p>
-                VoxGuard is a school science-fair project. Our question: can a low-cost device spot AI voices
-                during phone calls by combining frequency, pitch and timing clues?
+                VoxGuard is a school science-fair project. Our question: can software on a low-cost device
+                spot AI voices during phone calls by combining clues about frequency, pitch, timing and
+                breath? And which clues still work through a phone line?
               </p>
               <p>
                 The team planned the project. Claude, an AI assistant made by Anthropic, wrote the code,
                 trained the models and built this page from the team’s instructions. All sounds came from
-                published, open-license recordings and open voice systems. No voice of a team member was used.
+                published recordings with an open license. No voice of a team member was used.
+              </p>
+              <p>
+                <a href="https://github.com/dhanvinpericharla/voxguard">See everything on GitHub</a>, with
+                every test result and the source of every recording, or
+                <a href="voxguard-code.zip" download>download the code</a>.
               </p>
             </div>
             <div>
               <p>
-                <strong>Real voices:</strong> LibriSpeech (volunteers of LibriVox), VCTK (University of
-                Edinburgh) and HarperValleyBank (Gridspace and Stanford), all CC BY 4.0. We cut them, set them
-                to one loudness and made phone copies.
+                <strong>Real voices:</strong> Common Voice (Mozilla, public domain), LibriSpeech and VCTK (CC
+                BY 4.0), HarperValleyBank (CC BY 4.0), the AMI meetings (CC BY 4.0), Cisco’s speech tests (CC
+                BY-SA 4.0), speechocean762 and smaller open collections.
               </p>
               <p>
-                <strong>AI voices:</strong> made by us with open systems: ZipVoice, kNN-VC, VITS, Matcha-TTS,
-                Pocket TTS, Kokoro, KittenTTS, and for extra training Piper, MeloTTS, FreeVC, Coqui TTS,
-                Tortoise, Flite and eSpeak NG.
+                <strong>AI voices:</strong> recordings that other people made with ElevenLabs, OpenAI, Google,
+                Microsoft, Amazon, Qwen, Kokoro, Chatterbox, XTTS and many open models, and published with an
+                open license. The names belong to their owners, who have nothing to do with this project.
               </p>
               <p>
-                <strong>Inside VoxGuard:</strong> the first part of Whisper (OpenAI, MIT license), the Silero
-                speech finder (MIT license) and methods of Praat (GPL). Typeface: Atkinson Hyperlegible Next
-                by the Braille Institute.
+                <strong>Inside VoxGuard:</strong> the first part of WavLM and the ONNX Runtime (both
+                Microsoft, MIT license), the Silero speech finder (MIT license) and methods of Praat (GPL).
+                Typeface: Atkinson Hyperlegible Next by the Braille Institute.
               </p>
-              <p><a href="voxguard-code.zip" download>Download the code</a></p>
             </div>
           </div>
         </div>

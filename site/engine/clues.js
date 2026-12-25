@@ -378,6 +378,7 @@ export function measure(samples, rate, finder) {
       pauses: d.pauses,
       breaths: B,
       pitch: track ? { freq: track.freq, t1: track.t1, step: track.step } : null,
+      frames: d,
     },
   };
 }

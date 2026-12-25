@@ -1,0 +1,332 @@
+{
+ "all": {
+  "phone_error": {
+   "both": {
+    "value": 4.2,
+    "low": 3.55,
+    "high": 5.38
+   },
+   "ear": {
+    "value": 4.29,
+    "low": 3.7,
+    "high": 5.49
+   },
+   "all clues": {
+    "value": 26.12,
+    "low": 23.94,
+    "high": 28.19
+   },
+   "frequency": {
+    "value": 25.62,
+    "low": 23.88,
+    "high": 27.93
+   },
+   "pitch": {
+    "value": 26.88,
+    "low": 25.19,
+    "high": 29.36
+   },
+   "timing": {
+    "value": 35.46,
+    "low": 33.07,
+    "high": 37.55
+   },
+   "breath": {
+    "value": 50.57,
+    "low": 49.45,
+    "high": 51.11
+   },
+   "background": {
+    "value": 48.55,
+    "low": 45.05,
+    "high": 50.17
+   }
+  },
+  "best_single_group": "frequency",
+  "lead_of_all_clues": {
+   "value": -0.5,
+   "low": -2.42,
+   "high": 2.32
+  },
+  "good_line": {
+   "best": "frequency",
+   "lead": {
+    "value": -2.29,
+    "low": -4.65,
+    "high": 1.38
+   }
+  },
+  "lead_of_the_software_over_the_best_group": {
+   "value": 21.42,
+   "low": 19.41,
+   "high": 23.53
+  },
+  "lead_of_the_software_over_the_ear_alone": {
+   "value": 0.09,
+   "low": -0.14,
+   "high": 0.5
+  },
+  "rise_clean_to_phone": {
+   "both": {
+    "value": 3.24,
+    "low": 2.38,
+    "high": 4.54
+   },
+   "ear": {
+    "value": 3.33,
+    "low": 2.48,
+    "high": 4.63
+   },
+   "all clues": {
+    "value": 5.82,
+    "low": 2.54,
+    "high": 9.06
+   },
+   "frequency": {
+    "value": 7.95,
+    "low": 3.43,
+    "high": 10.83
+   },
+   "pitch": {
+    "value": 2.51,
+    "low": -0.69,
+    "high": 6.12
+   },
+   "timing": {
+    "value": 6.69,
+    "low": 3.38,
+    "high": 10.52
+   },
+   "breath": {
+    "value": -0.17,
+    "low": -1.76,
+    "high": 1.08
+   },
+   "background": {
+    "value": 4.37,
+    "low": 0.05,
+    "high": 9.02
+   }
+  }
+ },
+ "unknown AI models": {
+  "phone_error": {
+   "both": {
+    "value": 3.99,
+    "low": 3.25,
+    "high": 5.27
+   },
+   "ear": {
+    "value": 3.97,
+    "low": 3.38,
+    "high": 5.36
+   },
+   "all clues": {
+    "value": 26.74,
+    "low": 24.69,
+    "high": 29.21
+   },
+   "frequency": {
+    "value": 24.26,
+    "low": 22.29,
+    "high": 26.82
+   },
+   "pitch": {
+    "value": 27.25,
+    "low": 25.62,
+    "high": 30.27
+   },
+   "timing": {
+    "value": 36.39,
+    "low": 33.94,
+    "high": 38.78
+   },
+   "breath": {
+    "value": 50.96,
+    "low": 49.84,
+    "high": 51.67
+   },
+   "background": {
+    "value": 51.15,
+    "low": 48.32,
+    "high": 54.07
+   }
+  },
+  "best_single_group": "frequency",
+  "lead_of_all_clues": {
+   "value": -2.47,
+   "low": -5.04,
+   "high": 0.04
+  },
+  "good_line": {
+   "best": "frequency",
+   "lead": {
+    "value": -4.63,
+    "low": -7.41,
+    "high": -0.79
+   }
+  },
+  "lead_of_the_software_over_the_best_group": {
+   "value": 20.27,
+   "low": 18.12,
+   "high": 22.57
+  },
+  "lead_of_the_software_over_the_ear_alone": {
+   "value": -0.02,
+   "low": -0.2,
+   "high": 0.5
+  },
+  "rise_clean_to_phone": {
+   "both": {
+    "value": 3.03,
+    "low": 2.18,
+    "high": 4.6
+   },
+   "ear": {
+    "value": 3.01,
+    "low": 2.22,
+    "high": 4.63
+   },
+   "all clues": {
+    "value": 5.99,
+    "low": 3.0,
+    "high": 9.76
+   },
+   "frequency": {
+    "value": 8.34,
+    "low": 4.1,
+    "high": 11.7
+   },
+   "pitch": {
+    "value": 2.48,
+    "low": -0.48,
+    "high": 6.73
+   },
+   "timing": {
+    "value": 7.63,
+    "low": 3.5,
+    "high": 11.45
+   },
+   "breath": {
+    "value": -0.18,
+    "low": -1.81,
+    "high": 1.09
+   },
+   "background": {
+    "value": 4.59,
+    "low": 0.1,
+    "high": 9.66
+   }
+  }
+ },
+ "known services, new recordings": {
+  "phone_error": {
+   "both": {
+    "value": 5.93,
+    "low": 4.73,
+    "high": 6.94
+   },
+   "ear": {
+    "value": 5.92,
+    "low": 4.87,
+    "high": 7.06
+   },
+   "all clues": {
+    "value": 21.5,
+    "low": 19.23,
+    "high": 23.71
+   },
+   "frequency": {
+    "value": 31.72,
+    "low": 28.71,
+    "high": 34.47
+   },
+   "pitch": {
+    "value": 24.7,
+    "low": 22.26,
+    "high": 27.06
+   },
+   "timing": {
+    "value": 30.35,
+    "low": 28.04,
+    "high": 32.82
+   },
+   "breath": {
+    "value": 48.07,
+    "low": 47.05,
+    "high": 49.02
+   },
+   "background": {
+    "value": 36.71,
+    "low": 34.02,
+    "high": 39.16
+   }
+  },
+  "best_single_group": "pitch",
+  "lead_of_all_clues": {
+   "value": 3.2,
+   "low": 0.45,
+   "high": 5.85
+  },
+  "good_line": {
+   "best": "pitch",
+   "lead": {
+    "value": 2.72,
+    "low": -0.96,
+    "high": 6.2
+   }
+  },
+  "lead_of_the_software_over_the_best_group": {
+   "value": 18.77,
+   "low": 16.27,
+   "high": 21.3
+  },
+  "lead_of_the_software_over_the_ear_alone": {
+   "value": -0.01,
+   "low": -0.09,
+   "high": 0.41
+  },
+  "rise_clean_to_phone": {
+   "both": {
+    "value": 3.76,
+    "low": 2.34,
+    "high": 5.37
+   },
+   "ear": {
+    "value": 3.76,
+    "low": 2.28,
+    "high": 5.45
+   },
+   "all clues": {
+    "value": 2.52,
+    "low": -1.46,
+    "high": 6.21
+   },
+   "frequency": {
+    "value": 6.1,
+    "low": 1.45,
+    "high": 9.85
+   },
+   "pitch": {
+    "value": 2.67,
+    "low": -1.63,
+    "high": 6.07
+   },
+   "timing": {
+    "value": 3.77,
+    "low": -0.43,
+    "high": 7.85
+   },
+   "breath": {
+    "value": -0.07,
+    "low": -1.87,
+    "high": 1.56
+   },
+   "background": {
+    "value": 3.68,
+    "low": -0.7,
+    "high": 7.91
+   }
+  }
+ }
+}

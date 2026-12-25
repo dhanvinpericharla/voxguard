@@ -20,9 +20,10 @@ const S = {
   busy: false,
   sound: null,
   mic: null,
+  loading: null,
 };
 const chart = new Chart($("paper"), $("chart"), (t) => play(t)),
-  worker = new Worker(new URL("worker.js", import.meta.url), { type: "module" });
+  worker = new Worker(new URL("worker.js" + location.search, import.meta.url), { type: "module" }); // ?ear=cpu switches the graphics chip off
 const percent = (p) => Math.min(99, Math.max(1, Math.round(100 * p))),
   time = (s) =>
     s < 60
@@ -49,14 +50,31 @@ function sureness(a) {
       : `It leans toward a person (${percent(1 - a.p)}%), but that is too close to call.`;
   return `Confidence ${percent(a.confidence)}%. ${a.word === "fake" ? "It sounds like AI." : "It sounds like a person."}`;
 }
+const brief = (a) =>
+  a.short ? ` There were only ${a.talk.toFixed(1)} seconds of talking. A longer recording gives a safer answer.` : "";
 function working(share, text) {
   S.busy = share !== null;
   $("work").hidden = share === null;
   if (share !== null) {
-    $("bar").style.setProperty("--done", `${Math.round(100 * share)}%`);
-    $("work-word").textContent = text;
+    S.step = [share, text];
+    showWork();
   }
   for (const b of document.querySelectorAll("#examples button")) b.disabled = S.busy;
+}
+/** The bar. While the trained ear is still being downloaded, that is what it shows. */
+function showWork() {
+  const L = S.loading,
+    mb = (b) => Math.round(b / 1e6);
+  let [share, text] = S.step || [0, ""];
+  if (!S.human && L) {
+    share = L.done / L.all;
+    text =
+      L.done < L.all
+        ? `Getting the trained ear ready: ${mb(L.done)} of ${mb(L.all)} MB. This happens only the first time.`
+        : "Waking up the trained ear";
+  }
+  $("bar").style.setProperty("--done", `${Math.round(100 * share)}%`);
+  $("work-word").textContent = text;
 }
 function problem(code, facts = {}) {
   working(null);
@@ -130,8 +148,19 @@ function begin(samples, rate) {
 
 // ---------------------------------------------------------------- what the worker says
 worker.onmessage = ({ data: d }) => {
+  if (d.type === "loading") {
+    S.loading = d;
+    const part = Math.floor((100 * d.done) / d.all);
+    $("ear-state").textContent =
+      part < 100 ? `Getting the trained ear ready: ${part}%` : "Waking up the trained ear";
+    if (!$("work").hidden) showWork();
+    return;
+  }
   if (d.type === "ready") {
     S.human = d.human;
+    $("ear-state").textContent = "";
+    $("ear-state").hidden = true;
+    if (!$("work").hidden) showWork();
     S.limits = d.limits;
     $("version").textContent = d.version;
     $("judge-note").textContent =
@@ -173,7 +202,7 @@ function finish(a) {
   S.result = a;
   working(null);
   scale(a.p);
-  word(a.word, NAMES[a.word], sureness(a), ADVICE[a.word]);
+  word(a.word, NAMES[a.word], sureness(a) + brief(a), ADVICE[a.word]);
   if (S.truth) {
     // only for the example clips, where we know what is right
     $("truth").textContent =
@@ -258,7 +287,7 @@ function meter(name, p) {
 }
 function judges(a) {
   $("judges").replaceChildren(
-    meter("The 41 clues say", a.cluesSay),
+    meter("The 113 clues say", a.cluesSay),
     meter("The trained ear says", a.earSays),
   );
   const most = Math.max(0.05, ...Object.values(a.group).map(Math.abs));
@@ -398,16 +427,29 @@ function join(list) {
 }
 
 // ---------------------------------------------------------------- microphone
-async function listen() {
+const LIVE = 5; // seconds: a new answer every five seconds while listening
+async function listen(tab = false) {
   reset();
   let stream;
   session("auto");
+  const plain = { echoCancellation: false, noiseSuppression: false, autoGainControl: false };
   try {
-    stream = await navigator.mediaDevices.getUserMedia({
-      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
-    });
+    stream = tab
+      ? await navigator.mediaDevices.getDisplayMedia({
+          video: true, // the browser insists on it. The picture is thrown away at once
+          audio: { ...plain, suppressLocalAudioPlayback: false },
+          selfBrowserSurface: "exclude",
+          systemAudio: "include",
+        })
+      : await navigator.mediaDevices.getUserMedia({ audio: plain });
   } catch {
-    return problem("no_mic");
+    return problem(tab ? "no_tab" : "no_mic");
+  }
+  if (tab) {
+    for (const t of stream.getVideoTracks()) t.stop();
+    if (!stream.getAudioTracks().length) return problem("tab_silent");
+    stream = new MediaStream(stream.getAudioTracks());
+    stream.getAudioTracks()[0].onended = () => stopListening(true); // "Stop sharing" was pressed
   }
   let c, node;
   try {
@@ -421,7 +463,7 @@ async function listen() {
     stream.getTracks().forEach((t) => t.stop());
     return problem("no_sound");
   }
-  const M = (S.mic = { stream, c, list: [], n: 0, sent: 0, rate: c.sampleRate, level: [] });
+  const M = (S.mic = { stream, c, tab, list: [], n: 0, sent: 0, rate: c.sampleRate, level: [] });
   setTimeout(() => {
     if (S.mic !== M || M.n) return;
     stopListening(false); // five seconds and not one sample
@@ -432,9 +474,12 @@ async function listen() {
   word(
     "none",
     "Listening",
-    "The first answer comes after 10 seconds.",
+    `The first answer comes after ${LIVE} seconds.`,
     "Let one person talk. Longer is better.",
   );
+  $("listen-hint").textContent = tab
+    ? "Play the voice in the tab that you shared. Ask first if it is a private call: in some places everyone must agree."
+    : "Hold the phone near this device on speaker. In some places everyone on a call must agree before you record it, so ask first.";
   $("listen-word").textContent = "Listening: 0 seconds";
   $("stop").focus();
   node.port.onmessage = ({ data }) => {
@@ -446,10 +491,10 @@ async function listen() {
     M.level.push(p);
     const s = M.n / M.rate;
     $("listen-word").textContent = `Listening: ${Math.floor(s)} seconds`;
-    if (s - M.sent >= 10) {
-      const x = tail(M, 10);
-      M.sent += 10;
-      worker.postMessage({ type: "block", samples: x, rate: M.rate, first: M.sent === 10 }, [x.buffer]);
+    if (s - M.sent >= LIVE) {
+      const x = tail(M, LIVE);
+      M.sent += LIVE;
+      worker.postMessage({ type: "block", samples: x, rate: M.rate, first: M.sent === LIVE }, [x.buffer]);
     }
     if (s >= 600) stopListening(true);
   };
@@ -517,8 +562,8 @@ function stopListening(check) {
   $("drop").hidden = $("hint").hidden = false;
   reset();
   if (!check) return;
-  S.name = "Microphone";
-  word("none", "Listening", "Microphone recording", "This takes a few seconds.");
+  S.name = M.tab ? "Browser tab" : "Microphone";
+  word("none", "Listening", M.tab ? "Sound of the tab" : "Microphone recording", "This takes a few seconds.");
   const x = join(M.list);
   if (!x.length) return problem("empty");
   begin(x, M.rate);
@@ -566,7 +611,17 @@ $("file").onchange = (e) => {
   e.target.value = "";
   if (f) open(f, f.name);
 };
-$("mic").onclick = listen;
+$("mic").onclick = () => listen();
+$("tab").onclick = () => listen(true);
+$("tab").hidden = !(
+  // only Chrome and Edge on a computer can share the sound of a tab
+  (
+    navigator.mediaDevices?.getDisplayMedia &&
+    window.AudioWorkletNode &&
+    navigator.userAgentData?.brands?.some((b) => /Chrom/.test(b.brand)) &&
+    !navigator.userAgentData.mobile
+  )
+);
 $("stop").onclick = () => stopListening(true);
 $("cancel").onclick = () => stopListening(false);
 $("again").onclick = () => {

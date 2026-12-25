@@ -1,0 +1,172 @@
+sound,ai,judge,value,low,high,real,people,ai_recordings,systems
+clean,all,both,0.96,0.45,1.58,752.0,560.0,756.0,56.0
+clean,all,ear,0.96,0.47,1.6,752.0,560.0,756.0,56.0
+clean,all,all clues,20.3,17.86,22.73,752.0,560.0,756.0,56.0
+clean,all,frequency,17.67,15.71,21.83,752.0,560.0,756.0,56.0
+clean,all,pitch,24.37,21.83,27.21,752.0,560.0,756.0,56.0
+clean,all,timing,28.76,25.64,31.24,752.0,560.0,756.0,56.0
+clean,all,breath,50.74,49.51,51.71,752.0,560.0,756.0,56.0
+clean,all,background,44.18,39.47,46.96,752.0,560.0,756.0,56.0
+clean,all,version 2 (only recordings it accepts),13.23,10.37,18.6,164.0,,166.0,
+clean,all,version 3 on the same recordings,0.33,0.0,1.11,,,,
+clean,all,version 2 minus version 3,12.89,9.88,18.21,,,,
+clean,unknown AI models,both,0.96,0.09,1.56,752.0,560.0,265.0,48.0
+clean,unknown AI models,ear,0.96,0.1,1.62,752.0,560.0,265.0,48.0
+clean,unknown AI models,all clues,20.74,17.92,23.18,752.0,560.0,265.0,48.0
+clean,unknown AI models,frequency,15.92,13.57,20.03,752.0,560.0,265.0,48.0
+clean,unknown AI models,pitch,24.76,22.1,27.56,752.0,560.0,265.0,48.0
+clean,unknown AI models,timing,28.76,25.67,32.14,752.0,560.0,265.0,48.0
+clean,unknown AI models,breath,51.13,49.96,52.25,752.0,560.0,265.0,48.0
+clean,unknown AI models,background,46.57,42.27,50.43,752.0,560.0,265.0,48.0
+clean,unknown AI models,version 2 (only recordings it accepts),12.5,7.41,16.83,164.0,,44.0,
+clean,unknown AI models,version 3 on the same recordings,0.0,0.0,0.0,,,,
+clean,unknown AI models,version 2 minus version 3,12.5,7.41,16.83,,,,
+clean,"known services, new recordings",both,2.17,0.96,3.18,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",ear,2.17,0.99,3.41,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",all clues,18.97,15.91,22.1,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",frequency,25.63,22.8,28.98,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",pitch,22.02,19.28,25.55,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",timing,26.59,23.53,30.13,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",breath,48.14,46.84,49.54,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",background,33.03,29.51,36.56,752.0,560.0,491.0,8.0
+clean,"known services, new recordings",version 2 (only recordings it accepts),26.3,21.08,32.23,164.0,,122.0,
+clean,"known services, new recordings",version 3 on the same recordings,1.94,0.0,3.59,,,,
+clean,"known services, new recordings",version 2 minus version 3,24.36,19.46,31.05,,,,
+phone_good,all,both,1.22,0.73,1.86,710.0,531.0,746.0,56.0
+phone_good,all,ear,1.35,0.81,2.0,710.0,531.0,746.0,56.0
+phone_good,all,all clues,21.49,18.69,24.09,710.0,531.0,746.0,56.0
+phone_good,all,frequency,19.2,17.03,22.4,710.0,531.0,746.0,56.0
+phone_good,all,pitch,23.17,21.08,26.69,710.0,531.0,746.0,56.0
+phone_good,all,timing,30.7,27.42,33.81,710.0,531.0,746.0,56.0
+phone_good,all,breath,50.52,49.2,51.49,710.0,531.0,746.0,56.0
+phone_good,all,background,43.88,39.52,46.97,710.0,531.0,746.0,56.0
+phone_good,all,version 2 (only recordings it accepts),13.32,10.37,18.15,137.0,,152.0,
+phone_good,all,version 3 on the same recordings,0.55,0.0,1.47,,,,
+phone_good,all,version 2 minus version 3,12.76,9.76,17.34,,,,
+phone_good,unknown AI models,both,0.83,0.29,1.5,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,ear,0.87,0.31,1.58,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,all clues,21.94,19.24,24.92,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,frequency,17.31,14.87,20.73,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,pitch,23.69,21.02,27.6,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,timing,31.88,28.03,34.81,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,breath,50.87,49.54,52.02,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,background,46.53,42.65,50.89,710.0,531.0,259.0,48.0
+phone_good,unknown AI models,version 2 (only recordings it accepts),11.11,7.04,15.21,137.0,,41.0,
+phone_good,unknown AI models,version 3 on the same recordings,0.0,0.0,0.0,,,,
+phone_good,unknown AI models,version 2 minus version 3,11.11,7.04,15.21,,,,
+phone_good,"known services, new recordings",both,3.54,2.16,4.83,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",ear,3.54,2.26,4.9,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",all clues,19.0,16.08,22.03,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",frequency,28.63,24.4,32.06,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",pitch,21.72,18.68,24.79,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",timing,28.09,24.66,30.82,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",breath,48.24,46.91,49.53,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",background,31.68,28.17,35.42,710.0,531.0,487.0,8.0
+phone_good,"known services, new recordings",version 2 (only recordings it accepts),24.96,20.54,32.09,137.0,,111.0,
+phone_good,"known services, new recordings",version 3 on the same recordings,1.02,0.0,3.57,,,,
+phone_good,"known services, new recordings",version 2 minus version 3,23.94,19.14,30.37,,,,
+phone_bad,all,both,7.18,5.94,9.43,653.0,498.0,730.0,56.0
+phone_bad,all,ear,7.22,6.1,9.49,653.0,498.0,730.0,56.0
+phone_bad,all,all clues,30.75,27.49,34.08,653.0,498.0,730.0,56.0
+phone_bad,all,frequency,32.04,28.8,35.49,653.0,498.0,730.0,56.0
+phone_bad,all,pitch,30.59,27.67,33.92,653.0,498.0,730.0,56.0
+phone_bad,all,timing,40.21,36.69,43.32,653.0,498.0,730.0,56.0
+phone_bad,all,breath,50.62,48.97,51.42,653.0,498.0,730.0,56.0
+phone_bad,all,background,53.23,48.57,55.63,653.0,498.0,730.0,56.0
+phone_bad,all,version 2 (only recordings it accepts),20.5,16.11,28.06,122.0,,137.0,
+phone_bad,all,version 3 on the same recordings,8.36,5.09,12.41,,,,
+phone_bad,all,version 2 minus version 3,12.14,6.59,20.53,,,,
+phone_bad,unknown AI models,both,7.15,5.7,9.5,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,ear,7.06,5.89,9.74,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,all clues,31.53,28.54,35.5,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,frequency,31.21,27.8,34.76,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,pitch,30.8,28.1,34.81,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,timing,40.9,37.77,44.77,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,breath,51.04,49.35,52.11,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,background,55.78,51.43,59.66,653.0,498.0,247.0,48.0
+phone_bad,unknown AI models,version 2 (only recordings it accepts),16.13,12.27,25.0,122.0,,35.0,
+phone_bad,unknown AI models,version 3 on the same recordings,8.36,5.0,13.99,,,,
+phone_bad,unknown AI models,version 2 minus version 3,7.77,1.09,17.21,,,,
+phone_bad,"known services, new recordings",both,8.32,6.51,9.96,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",ear,8.31,6.64,10.06,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",all clues,24.0,20.25,27.38,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",frequency,34.81,31.25,38.94,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",pitch,27.68,23.97,31.26,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",timing,32.62,29.34,36.62,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",breath,47.9,46.41,49.33,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",background,41.75,37.96,44.93,653.0,498.0,483.0,8.0
+phone_bad,"known services, new recordings",version 2 (only recordings it accepts),32.96,26.55,38.95,122.0,,102.0,
+phone_bad,"known services, new recordings",version 3 on the same recordings,7.3,3.62,10.78,,,,
+phone_bad,"known services, new recordings",version 2 minus version 3,25.67,18.79,32.85,,,,
+file,all,both,1.91,0.86,3.17,239.0,212.0,263.0,48.0
+file,all,ear,1.91,0.87,3.22,239.0,212.0,263.0,48.0
+file,all,all clues,24.9,18.77,29.09,239.0,212.0,263.0,48.0
+file,all,frequency,23.82,19.13,29.04,239.0,212.0,263.0,48.0
+file,all,pitch,25.26,20.97,31.1,239.0,212.0,263.0,48.0
+file,all,timing,34.87,28.58,39.22,239.0,212.0,263.0,48.0
+file,all,breath,50.71,48.06,52.81,239.0,212.0,263.0,48.0
+file,all,background,47.58,40.34,51.26,239.0,212.0,263.0,48.0
+file,unknown AI models,both,1.25,0.0,2.38,239.0,212.0,92.0,40.0
+file,unknown AI models,ear,1.25,0.0,2.38,239.0,212.0,92.0,40.0
+file,unknown AI models,all clues,26.97,19.37,31.22,239.0,212.0,92.0,40.0
+file,unknown AI models,frequency,21.9,17.08,27.56,239.0,212.0,92.0,40.0
+file,unknown AI models,pitch,25.26,20.3,31.38,239.0,212.0,92.0,40.0
+file,unknown AI models,timing,35.72,30.04,42.47,239.0,212.0,92.0,40.0
+file,unknown AI models,breath,51.21,48.6,53.7,239.0,212.0,92.0,40.0
+file,unknown AI models,background,50.41,41.93,54.7,239.0,212.0,92.0,40.0
+file,"known services, new recordings",both,4.58,2.27,7.24,239.0,212.0,171.0,8.0
+file,"known services, new recordings",ear,4.58,2.34,7.36,239.0,212.0,171.0,8.0
+file,"known services, new recordings",all clues,19.0,11.57,24.85,239.0,212.0,171.0,8.0
+file,"known services, new recordings",frequency,28.72,22.95,35.46,239.0,212.0,171.0,8.0
+file,"known services, new recordings",pitch,26.43,18.64,31.42,239.0,212.0,171.0,8.0
+file,"known services, new recordings",timing,28.02,21.39,33.17,239.0,212.0,171.0,8.0
+file,"known services, new recordings",breath,47.94,44.99,50.59,239.0,212.0,171.0,8.0
+file,"known services, new recordings",background,39.65,32.21,45.7,239.0,212.0,171.0,8.0
+mic,all,both,3.89,2.02,6.4,258.0,227.0,233.0,46.0
+mic,all,ear,3.89,2.11,6.57,258.0,227.0,233.0,46.0
+mic,all,all clues,32.04,26.31,37.17,258.0,227.0,233.0,46.0
+mic,all,frequency,27.46,24.1,34.33,258.0,227.0,233.0,46.0
+mic,all,pitch,40.23,34.38,46.17,258.0,227.0,233.0,46.0
+mic,all,timing,38.26,30.75,43.11,258.0,227.0,233.0,46.0
+mic,all,breath,51.71,49.33,53.51,258.0,227.0,233.0,46.0
+mic,all,background,44.81,38.73,49.88,258.0,227.0,233.0,46.0
+mic,unknown AI models,both,3.33,0.76,5.57,258.0,227.0,80.0,38.0
+mic,unknown AI models,ear,3.33,0.84,5.56,258.0,227.0,80.0,38.0
+mic,unknown AI models,all clues,33.41,26.85,39.29,258.0,227.0,80.0,38.0
+mic,unknown AI models,frequency,26.25,22.13,32.11,258.0,227.0,80.0,38.0
+mic,unknown AI models,pitch,40.55,35.57,48.16,258.0,227.0,80.0,38.0
+mic,unknown AI models,timing,39.46,30.51,46.1,258.0,227.0,80.0,38.0
+mic,unknown AI models,breath,52.16,49.58,54.59,258.0,227.0,80.0,38.0
+mic,unknown AI models,background,46.57,39.65,53.83,258.0,227.0,80.0,38.0
+mic,"known services, new recordings",both,6.76,4.07,9.81,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",ear,6.76,4.14,10.0,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",all clues,28.06,22.49,33.14,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",frequency,37.81,31.19,43.91,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",pitch,31.49,26.31,37.67,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",timing,33.99,28.75,40.05,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",breath,49.44,47.14,51.7,258.0,227.0,153.0,8.0
+mic,"known services, new recordings",background,40.23,34.83,45.12,258.0,227.0,153.0,8.0
+replay,all,both,6.4,3.99,8.48,260.0,227.0,260.0,43.0
+replay,all,ear,6.17,3.96,8.45,260.0,227.0,260.0,43.0
+replay,all,all clues,35.49,29.68,39.78,260.0,227.0,260.0,43.0
+replay,all,frequency,24.06,20.69,29.69,260.0,227.0,260.0,43.0
+replay,all,pitch,38.74,31.85,42.56,260.0,227.0,260.0,43.0
+replay,all,timing,44.49,39.21,49.14,260.0,227.0,260.0,43.0
+replay,all,breath,48.68,47.02,50.53,260.0,227.0,260.0,43.0
+replay,all,background,48.89,42.79,54.02,260.0,227.0,260.0,43.0
+replay,unknown AI models,both,6.26,3.49,8.52,260.0,227.0,93.0,35.0
+replay,unknown AI models,ear,6.17,3.56,8.55,260.0,227.0,93.0,35.0
+replay,unknown AI models,all clues,36.93,32.04,43.28,260.0,227.0,93.0,35.0
+replay,unknown AI models,frequency,23.75,19.44,29.17,260.0,227.0,93.0,35.0
+replay,unknown AI models,pitch,38.74,32.14,44.6,260.0,227.0,93.0,35.0
+replay,unknown AI models,timing,48.04,41.91,52.57,260.0,227.0,93.0,35.0
+replay,unknown AI models,breath,48.71,47.01,50.85,260.0,227.0,93.0,35.0
+replay,unknown AI models,background,51.71,45.15,58.91,260.0,227.0,93.0,35.0
+replay,"known services, new recordings",both,6.4,4.4,8.9,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",ear,6.4,4.43,8.9,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",all clues,21.69,18.28,27.73,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",frequency,28.38,24.6,34.97,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",pitch,31.3,27.09,38.05,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",timing,27.88,24.35,34.15,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",breath,48.55,46.22,50.46,260.0,227.0,167.0,8.0
+replay,"known services, new recordings",background,39.49,33.77,45.48,260.0,227.0,167.0,8.0

@@ -12,15 +12,21 @@
   "truth": "real"
  },
  {
-  "name": "AI voice, a new kind",
-  "about": "Made with Kokoro. VoxGuard never trained on it.",
+  "name": "AI voice from Kokoro",
+  "about": "A free voice program. This is a stock voice, not a copy of a person.",
   "file": "kokoro.wav",
   "truth": "ai"
  },
  {
-  "name": "AI voice, a known kind",
-  "about": "Made with Matcha-TTS. VoxGuard trained on this kind of voice.",
+  "name": "AI voice from Matcha-TTS",
+  "about": "Another free voice program, with a stock voice.",
   "file": "matcha.wav",
   "truth": "ai"
+ },
+ {
+  "name": "A hard one, also a real person",
+  "about": "VoxGuard is not sure about this phone call. HarperValleyBank, CC BY 4.0.",
+  "file": "hard.wav",
+  "truth": "real"
  }
 ]

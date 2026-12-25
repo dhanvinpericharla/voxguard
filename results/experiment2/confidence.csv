@@ -1,0 +1,31 @@
+ai,from_,to,sounds,said,true
+known services,0,5,1953,1.9,0.2
+known services,5,10,314,7.0,5.6
+known services,10,20,219,14.4,9.2
+known services,20,35,188,26.8,19.8
+known services,35,50,106,42.0,31.8
+known services,50,65,91,57.2,38.3
+known services,65,80,102,72.9,55.2
+known services,80,90,143,85.5,80.6
+known services,90,95,192,93.0,92.7
+known services,95,100,1516,98.2,99.5
+unknown AI models,0,5,1952,1.9,0.3
+unknown AI models,5,10,301,7.0,0.0
+unknown AI models,10,20,208,14.5,4.2
+unknown AI models,20,35,166,26.8,7.3
+unknown AI models,35,50,87,42.4,18.4
+unknown AI models,50,65,78,56.9,35.5
+unknown AI models,65,80,75,72.6,53.1
+unknown AI models,80,90,69,86.6,72.5
+unknown AI models,90,95,71,93.2,88.1
+unknown AI models,95,100,901,98.5,99.5
+all,0,5,1955,1.9,0.3
+all,5,10,314,7.0,0.8
+all,10,20,225,14.5,5.0
+all,20,35,195,26.8,9.3
+all,35,50,112,42.4,20.6
+all,50,65,106,56.9,35.9
+all,65,80,126,72.6,53.4
+all,80,90,175,86.4,74.0
+all,90,95,246,93.2,89.1
+all,95,100,2406,98.5,99.5

@@ -1,0 +1,14 @@
+{
+ "ai": 257,
+ "real": 260,
+ "clean": {
+  "ai_v2_fake": 33.1,
+  "ai_v2_real": 10.5,
+  "ai_v3_fake": 98.9,
+  "ai_v3_real": 0.1,
+  "real_v2_fake": 2.3,
+  "real_v3_fake": 0.4,
+  "real_v2_refused": 37.4,
+  "ai_v2_refused": 51.2
+ }
+}

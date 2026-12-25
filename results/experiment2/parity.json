@@ -1,0 +1,10 @@
+{
+ "sounds": 149,
+ "refused": 1,
+ "same_word": 147,
+ "opposite": 0,
+ "middle_difference": 0.1,
+ "largest_difference": 10.8,
+ "seconds_per_sound": 9.2,
+ "seconds_of_sound": 6.0
+}

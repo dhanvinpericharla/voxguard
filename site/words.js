@@ -1,6 +1,8 @@
 // VoxGuard: every clue in plain words. [name, unit, digits, what it is, factor]
 // Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+const color = (k, make) => Object.fromEntries(Array.from({ length: k }, (_, i) => make(i + 1)));
 export const WORDS = {
+  // ---------------------------------------------------------------- frequency
   band_300_800: ["Low tones", "dB", 1, "Share of the voice between 300 and 800 hertz."],
   band_800_1500: ["Low-middle tones", "dB", 1, "Share of the voice between 800 and 1,500 hertz."],
   band_1500_2500: ["Middle tones", "dB", 1, "Share of the voice between 1,500 and 2,500 hertz."],
@@ -49,6 +51,28 @@ export const WORDS = {
     0,
     "How far the second ringing tone moves while talking.",
   ],
+  ...color(11, (k) => [
+    `colour_${k}`,
+    [
+      `Sound color ${k}`,
+      "",
+      1,
+      k === 1
+        ? "Sound colors describe which tones are strong. Color 1 compares all low tones with all high tones."
+        : k < 5
+          ? `Sound color ${k} describes broad hills and valleys in the tones of the voice.`
+          : `Sound color ${k} describes finer ripples in the tones of the voice.`,
+    ],
+  ]),
+  ...color(11, (k) => [
+    `colour_sd_${k}`,
+    [`Changes of sound color ${k}`, "", 1, `How much sound color ${k} goes up and down while talking.`],
+  ]),
+  ...color(11, (k) => [
+    `colour_move_${k}`,
+    [`Speed of sound color ${k}`, "", 2, `How far sound color ${k} moves in two hundredths of a second.`],
+  ]),
+  // ---------------------------------------------------------------- pitch
   f0_mean: ["Average pitch", "Hz", 0, "How high or low the voice is."],
   f0_sd_st: [
     "Pitch variation",
@@ -76,6 +100,47 @@ export const WORDS = {
     "Share of the talking in which the voice hums, as in “mmm” or “ah”.",
     100,
   ],
+  f0_micro_50: [
+    "Tiny pitch shakes",
+    "hundredths of a semitone",
+    1,
+    "How far the pitch strays from its own smooth line.",
+  ],
+  f0_micro_110: [
+    "Small pitch shakes",
+    "hundredths of a semitone",
+    1,
+    "The same, compared with an even smoother line.",
+  ],
+  f0_bend: [
+    "Pitch bends",
+    "hundredths of a semitone",
+    1,
+    "How sharply the pitch line turns from one hundredth of a second to the next.",
+  ],
+  f0_flat_share: ["Flat pitch", "%", 0, "Share of the time in which the pitch hardly moves.", 100],
+  f0_fast_share: ["Fast pitch slides", "%", 0, "Share of the time in which the pitch slides very fast.", 100],
+  f0_run_range: ["Pitch range inside one sound", "semitones", 1, "From low to high while the voice hums on."],
+  f0_run_spread: ["Pitch steps between sounds", "semitones", 1, "How different the sounds are in pitch."],
+  f0_fall: ["Rise or fall inside a sound", "semitones", 1, "Below zero means that the voice usually falls."],
+  f0_skew: ["Lean of the pitch", "", 2, "Above zero means many low notes and a few high ones."],
+  f0_jump_share: ["Pitch jumps", "%", 1, "Share of sudden jumps of more than four semitones.", 100],
+  voiced_run_s: ["Length of a hum", "s", 2, "Average time that the voice hums without a break."],
+  voiced_run_sd: ["Unevenness of the hums", "s", 2, "How different these times are from each other."],
+  clarity_mean: [
+    "Strength of the vocal cord beat",
+    "dB",
+    1,
+    "How clearly the regular beat of the vocal cords stands out.",
+  ],
+  clarity_sd: ["Changes in that strength", "dB", 1, "How much the strength goes up and down."],
+  loud_pitch_link: [
+    "Louder when higher",
+    "",
+    2,
+    "Near 1: the voice gets louder when it goes higher. Near 0: the two have nothing to do with each other.",
+  ],
+  // ---------------------------------------------------------------- timing
   micro_per_min: ["Short pauses", "per minute", 0, "Pauses under half a second."],
   macro_per_min: ["Long pauses", "per minute", 0, "Pauses of half a second or more."],
   pause_per_min: ["All pauses", "per minute", 0, "Every gap in the talking."],
@@ -90,6 +155,22 @@ export const WORDS = {
   pause_mean_s: ["Average pause", "s", 2, "Length of a usual pause."],
   pause_sd_s: ["Unevenness of pauses", "s", 2, "How different the pauses are from each other."],
   pause_max_s: ["Longest pause", "s", 2, "The longest gap in a piece."],
+  swing_1_2: ["Slow loudness swings", "dB", 1, "Share of loudness changes at the speed of phrases (1 to 2 a second)."],
+  swing_2_4: ["Swings at word speed", "dB", 1, "Share of loudness changes that come 2 to 4 times a second."],
+  swing_4_6: ["Swings at syllable speed", "dB", 1, "Share of loudness changes that come 4 to 6 times a second."],
+  swing_6_10: ["Fast swings", "dB", 1, "Share of loudness changes that come 6 to 10 times a second."],
+  swing_10_16: ["Very fast swings", "dB", 1, "Share of loudness changes that come 10 to 16 times a second."],
+  swing_16_30: ["Flutter", "dB", 1, "Share of loudness changes that come 16 to 30 times a second."],
+  beat_rate: ["Syllable beats", "per second", 1, "Loud spots per second of talking, close to the number of syllables."],
+  beat_gap_sd: ["Unevenness of the beat", "", 2, "How different the gaps between the beats are."],
+  beat_npvi: ["Beat changes", "", 0, "Difference between one gap and the next. 0 means a perfectly even beat."],
+  beat_level_sd: ["Loud and soft beats", "dB", 1, "How different the beats are in loudness."],
+  beat_dip: ["Depth between beats", "dB", 1, "How much softer the voice gets between two beats."],
+  rise_speed: ["Speed of getting louder", "dB per 10 ms", 1, "How fast sounds start."],
+  fall_speed: ["Speed of getting softer", "dB per 10 ms", 1, "How fast sounds end."],
+  seg_cv: ["Variety of talking stretches", "", 2, "0 means that all stretches are equally long."],
+  pause_cv: ["Variety of pauses", "", 2, "0 means that all pauses are equally long."],
+  // ---------------------------------------------------------------- breath
   breath_per_min: ["Breaths heard", "per minute", 0, "Soft air sounds inside the pauses."],
   breath_s_mean: ["Length of breaths", "s", 2, "Average length of the breaths that were heard."],
   breath_pause_share: [
@@ -99,8 +180,24 @@ export const WORDS = {
     "Share of the pauses in which somebody breathes in.",
     100,
   ],
+  breath_level: ["Loudness of breaths", "dB", 0, "Compared with the loudest talking."],
+  breath_level_sd: ["Loud and soft breaths", "dB", 1, "How different the breaths are in loudness."],
+  breath_s_sd: ["Long and short breaths", "s", 2, "How different the breaths are in length."],
+  breath_to_word: ["From breath to word", "s", 2, "Time between a breath and the next word."],
+  // ---------------------------------------------------------------- background
+  gap_level: ["Loudness of the background", "dB", 0, "The sound in the pauses, compared with the voice."],
+  gap_level_sd: ["Changes of the background", "dB", 1, "How much the sound in the pauses goes up and down."],
+  gap_flat: ["Kind of background", "dB", 1, "Near 0 means even hiss. Lower means hum, tones or voices."],
+  gap_tilt: ["Brightness of the background", "dB", 1, "Above 0 means that the background is brighter than the voice."],
+  gap_change: ["Background from pause to pause", "dB", 1, "0 means that every pause sounds the same."],
 };
-export const GROUPS = { frequency: "Frequency", pitch: "Pitch", timing: "Timing" };
+export const GROUPS = {
+  frequency: "Frequency",
+  pitch: "Pitch",
+  timing: "Timing",
+  breath: "Breath",
+  background: "Background",
+};
 export function amount(clue, v, unit = true) {
   if (!Number.isFinite(v)) return "not measured";
   const [, u, d, , k = 1] = WORDS[clue];
@@ -122,7 +219,7 @@ export const PROBLEMS = {
   ],
   too_short: [
     "Too little talking",
-    "VoxGuard needs at least 4 seconds of talking to measure pauses and pitch. This recording has {talk}. Choose a longer one.",
+    "VoxGuard needs at least 2 seconds of talking. This recording has {talk}. Choose a longer one.",
   ],
   unreadable: [
     "Can’t open this file",
@@ -132,6 +229,14 @@ export const PROBLEMS = {
   no_mic: [
     "No microphone",
     "The browser did not get permission to use the microphone, or there is none. Allow it in the browser’s settings, or choose a recording.",
+  ],
+  no_tab: [
+    "No tab chosen",
+    "Press “Listen to a tab” again, pick the tab with the voice, and leave “Also share tab audio” switched on.",
+  ],
+  tab_silent: [
+    "The tab came without sound",
+    "Press “Listen to a tab” again and switch on “Also share tab audio” before you press “Share”.",
   ],
   no_sound: [
     "No sound from the microphone",
