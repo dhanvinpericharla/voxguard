@@ -1,0 +1,721 @@
+model,recipe,version,size,systems,eer,low,high,real,ai,people
+all,clean,clean,8 s or longer,all systems,39.50000000000043,32.12699825354507,46.224252886237785,400,388,21
+all,clean,clean,8 s or longer,known systems,25.250000000000277,21.074138169735516,30.115436892769214,400,234,21
+all,clean,clean,8 s or longer,unheard systems,51.013290802764644,42.64987228607922,60.0007308224361,400,154,20
+all,clean,clean,8 s or longer,kitten,49.99999999999998,,,400,38,20
+all,clean,clean,8 s or longer,knnvc,42.25352112676054,,,400,71,20
+all,clean,clean,8 s or longer,kokoro,61.50000000000042,,,400,50,20
+all,clean,clean,8 s or longer,matcha_lj,0.7500000000000077,,,400,27,20
+all,clean,clean,8 s or longer,pocket,42.42424242424242,,,400,66,20
+all,clean,clean,8 s or longer,vits_vctk,14.28571428571429,,,400,35,20
+all,clean,clean,8 s or longer,zipvoice,23.000000000000252,,,400,101,21
+all,clean,clean,8 s or longer,women,42.880622579870696,32.31018518518516,51.790697674418624,210,220,11
+all,clean,clean,8 s or longer,men,39.04994917588781,34.9241898148148,42.55093540719922,190,168,10
+all,clean,clean,short sentences,all systems,40.27149321266975,27.414460942742636,47.718773816580665,221,192,26
+all,clean,clean,short sentences,known systems,24.579943899018232,20.239119656599176,33.77333349607781,221,129,26
+all,clean,clean,short sentences,unheard systems,58.33333333333337,33.33333333333341,69.49251853813557,221,63,26
+all,clean,clean,short sentences,kitten,85.52036199095025,,,221,1,22
+all,clean,clean,short sentences,knnvc,24.434389140271577,,,221,31,23
+all,clean,clean,short sentences,kokoro,40.27149321266975,,,221,4,24
+all,clean,clean,short sentences,matcha_lj,0.0,,,221,2,22
+all,clean,clean,short sentences,pocket,53.846153846153896,,,221,58,25
+all,clean,clean,short sentences,vits_vctk,40.27149321266975,,,221,50,26
+all,clean,clean,short sentences,zipvoice,21.739130434782606,,,221,46,23
+all,clean,clean,short sentences,women,29.563492063492014,24.80356596265692,44.24778761061944,108,94,12
+all,clean,clean,short sentences,men,41.05555555555554,30.25552641802642,49.85711900188002,113,98,14
+all,clean,phone_ideal,8 s or longer,all systems,34.84044769736211,29.912968324309855,40.281267724380896,400,388,21
+all,clean,phone_ideal,8 s or longer,known systems,22.986831882383406,17.15864209140488,29.900513044263327,400,234,21
+all,clean,phone_ideal,8 s or longer,unheard systems,51.55874534821918,43.01921370395884,57.300912203194166,400,154,20
+all,clean,phone_ideal,8 s or longer,kitten,47.36842105263156,,,400,38,20
+all,clean,phone_ideal,8 s or longer,knnvc,42.25000000000047,,,400,71,20
+all,clean,phone_ideal,8 s or longer,kokoro,56.50000000000048,,,400,50,20
+all,clean,phone_ideal,8 s or longer,matcha_lj,3.703703703703698,,,400,27,20
+all,clean,phone_ideal,8 s or longer,pocket,47.250000000000526,,,400,66,20
+all,clean,phone_ideal,8 s or longer,vits_vctk,14.75000000000016,,,400,35,20
+all,clean,phone_ideal,8 s or longer,zipvoice,22.772277227722782,,,400,101,21
+all,clean,phone_ideal,8 s or longer,women,37.61904761904769,30.927180386483233,41.78726903271368,210,220,11
+all,clean,phone_ideal,8 s or longer,men,36.15643065736928,27.383477981356478,47.95783937390527,190,168,10
+all,clean,phone_ideal,short sentences,all systems,41.17647058823536,31.54786200072776,49.30367302125959,221,192,26
+all,clean,phone_ideal,short sentences,known systems,30.769230769230848,24.530063657407382,39.431037444177285,221,129,26
+all,clean,phone_ideal,short sentences,unheard systems,56.609195402298916,36.66417910447758,68.64438401214267,221,63,26
+all,clean,phone_ideal,short sentences,kitten,63.80090497737561,,,221,1,22
+all,clean,phone_ideal,short sentences,knnvc,33.484162895927675,,,221,31,23
+all,clean,phone_ideal,short sentences,kokoro,44.7963800904978,,,221,4,24
+all,clean,phone_ideal,short sentences,matcha_lj,0.0,,,221,2,22
+all,clean,phone_ideal,short sentences,pocket,50.00000000000006,,,221,58,25
+all,clean,phone_ideal,short sentences,vits_vctk,42.53393665158377,,,221,50,26
+all,clean,phone_ideal,short sentences,zipvoice,25.791855203619996,,,221,46,23
+all,clean,phone_ideal,short sentences,women,32.63507326007321,26.005244755244753,45.79978813559328,108,94,12
+all,clean,phone_ideal,short sentences,men,45.91666666666667,32.298822154288786,50.72040820987354,113,98,14
+all,clean,phone_rough,8 s or longer,all systems,41.50000000000046,37.57189902541198,46.6232142720434,400,388,21
+all,clean,phone_rough,8 s or longer,known systems,37.50000000000042,32.65886589874101,42.651768335923215,400,234,21
+all,clean,phone_rough,8 s or longer,unheard systems,50.36363636363652,42.626491179759576,57.601972568463395,400,154,20
+all,clean,phone_rough,8 s or longer,kitten,49.99999999999998,,,400,38,20
+all,clean,phone_rough,8 s or longer,knnvc,47.00000000000052,,,400,71,20
+all,clean,phone_rough,8 s or longer,kokoro,44.00000000000001,,,400,50,20
+all,clean,phone_rough,8 s or longer,matcha_lj,29.629629629629605,,,400,27,20
+all,clean,phone_rough,8 s or longer,pocket,53.25000000000052,,,400,66,20
+all,clean,phone_rough,8 s or longer,vits_vctk,41.000000000000455,,,400,35,20
+all,clean,phone_rough,8 s or longer,zipvoice,31.68316831683169,,,400,101,21
+all,clean,phone_rough,8 s or longer,women,39.94502573449951,35.807470831291106,43.33692028264331,210,220,11
+all,clean,phone_rough,8 s or longer,men,45.26315789473679,38.00120772946858,54.413558695239225,190,168,10
+all,clean,phone_rough,short sentences,all systems,40.02088587042897,31.62377450980398,50.00424603174598,221,192,26
+all,clean,phone_rough,short sentences,known systems,35.2941176470589,29.79736341793261,42.53751696065128,221,129,26
+all,clean,phone_rough,short sentences,unheard systems,56.561085972850734,31.130288736420816,61.819688598694135,221,63,26
+all,clean,phone_rough,short sentences,kitten,62.4434389140272,,,221,1,22
+all,clean,phone_rough,short sentences,knnvc,37.55656108597292,,,221,31,23
+all,clean,phone_rough,short sentences,kokoro,26.2443438914028,,,221,4,24
+all,clean,phone_rough,short sentences,matcha_lj,28.95927601809963,,,221,2,22
+all,clean,phone_rough,short sentences,pocket,53.44827586206902,,,221,58,25
+all,clean,phone_rough,short sentences,vits_vctk,50.000000000000014,,,221,50,26
+all,clean,phone_rough,short sentences,zipvoice,32.12669683257926,,,221,46,23
+all,clean,phone_rough,short sentences,women,29.109432234432187,26.22737068965517,44.820058585576774,108,94,12
+all,clean,phone_rough,short sentences,men,47.78761061946902,37.911978221415616,55.01273020589248,113,98,14
+all,mix,clean,8 s or longer,all systems,38.220605918627435,33.33333333333331,46.02211816537515,400,388,21
+all,mix,clean,8 s or longer,known systems,24.918620634699284,18.860731622356415,30.52965826403333,400,234,21
+all,mix,clean,8 s or longer,unheard systems,53.08240297713995,44.66033795191266,61.049978358835844,400,154,20
+all,mix,clean,8 s or longer,kitten,49.99999999999998,,,400,38,20
+all,mix,clean,8 s or longer,knnvc,45.07042253521125,,,400,71,20
+all,mix,clean,8 s or longer,kokoro,58.00000000000001,,,400,50,20
+all,mix,clean,8 s or longer,matcha_lj,0.0,,,400,27,20
+all,mix,clean,8 s or longer,pocket,44.5000000000005,,,400,66,20
+all,mix,clean,8 s or longer,vits_vctk,16.75000000000018,,,400,35,20
+all,mix,clean,8 s or longer,zipvoice,26.25000000000029,,,400,101,21
+all,mix,clean,8 s or longer,women,44.26511110721637,32.56250000000001,54.239690587049395,210,220,11
+all,mix,clean,8 s or longer,men,39.57729072716552,32.28839054918732,43.208167183577046,190,168,10
+all,mix,clean,short sentences,all systems,40.27149321266975,29.007442748091663,51.91971243704235,221,192,26
+all,mix,clean,short sentences,known systems,27.601809954751218,21.548645320197043,35.829751539310315,221,129,26
+all,mix,clean,short sentences,unheard systems,62.068965517241416,32.769459478706786,74.99999999999997,221,63,26
+all,mix,clean,short sentences,kitten,72.3981900452489,,,221,1,22
+all,mix,clean,short sentences,knnvc,29.032258064516125,,,221,31,23
+all,mix,clean,short sentences,kokoro,50.0,,,221,4,24
+all,mix,clean,short sentences,matcha_lj,0.0,,,221,2,22
+all,mix,clean,short sentences,pocket,50.67873303167427,,,221,58,25
+all,mix,clean,short sentences,vits_vctk,42.00000000000001,,,221,50,26
+all,mix,clean,short sentences,zipvoice,27.601809954751218,,,221,46,23
+all,mix,clean,short sentences,women,37.96296296296286,25.390195844279912,45.74728260869568,108,94,12
+all,mix,clean,short sentences,men,46.01769911504424,28.607749766573285,52.66485258455235,113,98,14
+all,mix,phone_ideal,8 s or longer,all systems,34.04395002668761,30.242027126099657,39.87351847663085,400,388,21
+all,mix,phone_ideal,8 s or longer,known systems,22.234197262784626,15.317706585670019,27.78239084822232,400,234,21
+all,mix,phone_ideal,8 s or longer,unheard systems,50.000000000000554,41.44458399121668,56.65357809790579,400,154,20
+all,mix,phone_ideal,8 s or longer,kitten,47.36842105263156,,,400,38,20
+all,mix,phone_ideal,8 s or longer,knnvc,43.250000000000476,,,400,71,20
+all,mix,phone_ideal,8 s or longer,kokoro,52.000000000000526,,,400,50,20
+all,mix,phone_ideal,8 s or longer,matcha_lj,0.0,,,400,27,20
+all,mix,phone_ideal,8 s or longer,pocket,46.96969696969696,,,400,66,20
+all,mix,phone_ideal,8 s or longer,vits_vctk,15.750000000000172,,,400,35,20
+all,mix,phone_ideal,8 s or longer,zipvoice,20.7920792079208,,,400,101,21
+all,mix,phone_ideal,8 s or longer,women,37.51446548439029,30.351214354304943,45.197391301965126,210,220,11
+all,mix,phone_ideal,8 s or longer,men,34.736842105263094,28.59032625870862,38.269606823382574,190,168,10
+all,mix,phone_ideal,short sentences,all systems,30.828339286578053,25.772140833182643,43.89445623523779,221,192,26
+all,mix,phone_ideal,short sentences,known systems,25.33936651583719,21.025362318840624,33.33333333333322,221,129,26
+all,mix,phone_ideal,short sentences,unheard systems,41.17647058823536,30.158438375350197,60.60820468839334,221,63,26
+all,mix,phone_ideal,short sentences,kitten,30.316742081448044,,,221,1,22
+all,mix,phone_ideal,short sentences,knnvc,29.032258064516125,,,221,31,23
+all,mix,phone_ideal,short sentences,kokoro,50.0,,,221,4,24
+all,mix,phone_ideal,short sentences,matcha_lj,0.0,,,221,2,22
+all,mix,phone_ideal,short sentences,pocket,48.275862068965566,,,221,58,25
+all,mix,phone_ideal,short sentences,vits_vctk,40.0,,,221,50,26
+all,mix,phone_ideal,short sentences,zipvoice,19.565217391304344,,,221,46,23
+all,mix,phone_ideal,short sentences,women,27.430555555555504,21.960345017636683,42.51942128250944,108,94,12
+all,mix,phone_ideal,short sentences,men,35.398230088495566,28.175096030729847,43.32924807151615,113,98,14
+all,mix,phone_rough,8 s or longer,all systems,39.60965934972152,34.17128993428616,44.43195223608049,400,388,21
+all,mix,phone_rough,8 s or longer,known systems,32.000000000000355,27.024658950180957,35.902630037761945,400,234,21
+all,mix,phone_rough,8 s or longer,unheard systems,48.75000000000054,41.66428249012733,55.08207453553112,400,154,20
+all,mix,phone_rough,8 s or longer,kitten,39.47368421052631,,,400,38,20
+all,mix,phone_rough,8 s or longer,knnvc,46.4788732394366,,,400,71,20
+all,mix,phone_rough,8 s or longer,kokoro,48.75000000000054,,,400,50,20
+all,mix,phone_rough,8 s or longer,matcha_lj,11.111111111111105,,,400,27,20
+all,mix,phone_rough,8 s or longer,pocket,56.060606060606055,,,400,66,20
+all,mix,phone_rough,8 s or longer,vits_vctk,32.75000000000036,,,400,35,20
+all,mix,phone_rough,8 s or longer,zipvoice,29.25000000000032,,,400,101,21
+all,mix,phone_rough,8 s or longer,women,42.38095238095244,34.689078282828284,47.49329224443397,210,220,11
+all,mix,phone_rough,8 s or longer,men,38.94736842105257,34.38873788959948,42.675852295497414,190,168,10
+all,mix,phone_rough,short sentences,all systems,34.43474115476837,29.834213907156027,41.812567599772635,221,192,26
+all,mix,phone_rough,short sentences,known systems,32.57918552036207,28.488422831983655,41.05342944158728,221,129,26
+all,mix,phone_rough,short sentences,unheard systems,36.65158371040731,28.734833971902976,43.668373236962275,221,63,26
+all,mix,phone_rough,short sentences,kitten,4.524886877828065,,,221,1,22
+all,mix,phone_rough,short sentences,knnvc,38.709677419354826,,,221,31,23
+all,mix,phone_rough,short sentences,kokoro,36.65158371040731,,,221,4,24
+all,mix,phone_rough,short sentences,matcha_lj,0.0,,,221,2,22
+all,mix,phone_rough,short sentences,pocket,48.86877828054305,,,221,58,25
+all,mix,phone_rough,short sentences,vits_vctk,42.53393665158377,,,221,50,26
+all,mix,phone_rough,short sentences,zipvoice,30.434782608695656,,,221,46,23
+all,mix,phone_rough,short sentences,women,34.07356532356527,25.89598232092995,46.01138726138728,108,94,12
+all,mix,phone_rough,short sentences,men,34.513274336283175,29.767446502714787,42.10213181961526,113,98,14
+frequency,clean,clean,8 s or longer,all systems,42.42246808000284,34.0835013037706,51.97992054804581,400,388,21
+frequency,clean,clean,8 s or longer,known systems,35.50000000000039,26.719162233467358,43.69750266447338,400,234,21
+frequency,clean,clean,8 s or longer,unheard systems,52.75000000000052,39.873366844397495,61.79816763855305,400,154,20
+frequency,clean,clean,8 s or longer,kitten,59.75000000000045,,,400,38,20
+frequency,clean,clean,8 s or longer,knnvc,48.50000000000054,,,400,71,20
+frequency,clean,clean,8 s or longer,kokoro,39.00000000000043,,,400,50,20
+frequency,clean,clean,8 s or longer,matcha_lj,4.250000000000044,,,400,27,20
+frequency,clean,clean,8 s or longer,pocket,56.060606060606055,,,400,66,20
+frequency,clean,clean,8 s or longer,vits_vctk,35.50000000000039,,,400,35,20
+frequency,clean,clean,8 s or longer,zipvoice,36.750000000000405,,,400,101,21
+frequency,clean,clean,8 s or longer,women,43.019917982324095,29.78154867584209,60.70076851800762,210,220,11
+frequency,clean,clean,8 s or longer,men,46.99206514757195,32.39110527154005,57.50969973009442,190,168,10
+frequency,clean,clean,short sentences,all systems,42.53393665158377,31.707234259593747,52.03370856011877,221,192,26
+frequency,clean,clean,short sentences,known systems,29.86425339366524,25.902997658537696,38.65650858044374,221,129,26
+frequency,clean,clean,short sentences,unheard systems,59.728506787330375,36.60466269841267,67.33891540487163,221,63,26
+frequency,clean,clean,short sentences,kitten,89.59276018099548,,,221,1,22
+frequency,clean,clean,short sentences,knnvc,32.258064516129025,,,221,31,23
+frequency,clean,clean,short sentences,kokoro,50.0,,,221,4,24
+frequency,clean,clean,short sentences,matcha_lj,0.0,,,221,2,22
+frequency,clean,clean,short sentences,pocket,53.846153846153896,,,221,58,25
+frequency,clean,clean,short sentences,vits_vctk,40.72398190045256,,,221,50,26
+frequency,clean,clean,short sentences,zipvoice,30.316742081448044,,,221,46,23
+frequency,clean,clean,short sentences,women,33.33333333333325,28.125000000000004,45.178931451612904,108,94,12
+frequency,clean,clean,short sentences,men,51.30555555555555,39.52546422959727,55.65535800916179,113,98,14
+frequency,clean,phone_ideal,8 s or longer,all systems,47.58418967114205,37.85142016501393,57.04217460599066,400,388,21
+frequency,clean,phone_ideal,8 s or longer,known systems,42.10650038846943,31.331348849074104,50.474952955115825,400,234,21
+frequency,clean,phone_ideal,8 s or longer,unheard systems,55.50000000000049,47.191100542718345,66.74523681131784,400,154,20
+frequency,clean,phone_ideal,8 s or longer,kitten,57.894736842105246,,,400,38,20
+frequency,clean,phone_ideal,8 s or longer,knnvc,52.000000000000526,,,400,71,20
+frequency,clean,phone_ideal,8 s or longer,kokoro,51.00000000000053,,,400,50,20
+frequency,clean,phone_ideal,8 s or longer,matcha_lj,12.250000000000133,,,400,27,20
+frequency,clean,phone_ideal,8 s or longer,pocket,59.09090909090908,,,400,66,20
+frequency,clean,phone_ideal,8 s or longer,vits_vctk,45.500000000000504,,,400,35,20
+frequency,clean,phone_ideal,8 s or longer,zipvoice,43.250000000000476,,,400,101,21
+frequency,clean,phone_ideal,8 s or longer,women,48.09523809523815,29.51007326007331,62.04198153037436,210,220,11
+frequency,clean,phone_ideal,8 s or longer,men,52.2713991033765,40.32699994248905,63.330585516993175,190,168,10
+frequency,clean,phone_ideal,short sentences,all systems,35.164040099765906,30.72294241902674,52.42398188483769,221,192,26
+frequency,clean,phone_ideal,short sentences,known systems,32.57918552036207,28.63418847715298,43.48169662045989,221,129,26
+frequency,clean,phone_ideal,short sentences,unheard systems,39.65517241379322,29.645607997377894,66.6666666666666,221,63,26
+frequency,clean,phone_ideal,short sentences,kitten,31.674208144796456,,,221,1,22
+frequency,clean,phone_ideal,short sentences,knnvc,32.258064516129025,,,221,31,23
+frequency,clean,phone_ideal,short sentences,kokoro,48.86877828054305,,,221,4,24
+frequency,clean,phone_ideal,short sentences,matcha_lj,0.0,,,221,2,22
+frequency,clean,phone_ideal,short sentences,pocket,56.561085972850734,,,221,58,25
+frequency,clean,phone_ideal,short sentences,vits_vctk,45.2488687782806,,,221,50,26
+frequency,clean,phone_ideal,short sentences,zipvoice,39.81900452488695,,,221,46,23
+frequency,clean,phone_ideal,short sentences,women,34.7680097680097,31.108388022969635,51.71630350135745,108,94,12
+frequency,clean,phone_ideal,short sentences,men,40.2222222222222,31.796466823406515,55.05068376068375,113,98,14
+frequency,clean,phone_rough,8 s or longer,all systems,49.631188307557316,42.11959337576442,57.10512946589179,400,388,21
+frequency,clean,phone_rough,8 s or longer,known systems,46.00000000000051,39.05206648036467,51.32291836540542,400,234,21
+frequency,clean,phone_rough,8 s or longer,unheard systems,54.426368952684875,46.50525338953724,63.814209352482,400,154,20
+frequency,clean,phone_rough,8 s or longer,kitten,60.25000000000043,,,400,38,20
+frequency,clean,phone_rough,8 s or longer,knnvc,53.00000000000051,,,400,71,20
+frequency,clean,phone_rough,8 s or longer,kokoro,48.00000000000053,,,400,50,20
+frequency,clean,phone_rough,8 s or longer,matcha_lj,29.629629629629605,,,400,27,20
+frequency,clean,phone_rough,8 s or longer,pocket,57.57575757575757,,,400,66,20
+frequency,clean,phone_rough,8 s or longer,vits_vctk,49.25000000000055,,,400,35,20
+frequency,clean,phone_rough,8 s or longer,zipvoice,41.5841584158416,,,400,101,21
+frequency,clean,phone_rough,8 s or longer,women,50.96333908363992,39.305725142744734,59.493243243243285,210,220,11
+frequency,clean,phone_rough,8 s or longer,men,51.2775766334902,39.75581395348834,61.257236171353746,190,168,10
+frequency,clean,phone_rough,short sentences,all systems,45.94473500576912,39.85065378005704,52.113513833584356,221,192,26
+frequency,clean,phone_rough,short sentences,known systems,37.61640953716691,33.71134895311077,51.035216434335986,221,129,26
+frequency,clean,phone_rough,short sentences,unheard systems,59.27601809954756,36.662698412698376,64.25992779783378,221,63,26
+frequency,clean,phone_rough,short sentences,kitten,62.89592760181,,,221,1,22
+frequency,clean,phone_rough,short sentences,knnvc,42.08144796380097,,,221,31,23
+frequency,clean,phone_rough,short sentences,kokoro,44.343891402714995,,,221,4,24
+frequency,clean,phone_rough,short sentences,matcha_lj,6.787330316742096,,,221,2,22
+frequency,clean,phone_rough,short sentences,pocket,55.172413793103495,,,221,58,25
+frequency,clean,phone_rough,short sentences,vits_vctk,55.20361990950232,,,221,50,26
+frequency,clean,phone_rough,short sentences,zipvoice,39.13043478260869,,,221,46,23
+frequency,clean,phone_rough,short sentences,women,49.07407407407394,41.82354213999784,54.522550950401985,108,94,12
+frequency,clean,phone_rough,short sentences,men,50.44247787610618,39.92391304347827,54.990559955792925,113,98,14
+frequency,mix,clean,8 s or longer,all systems,45.0000000000005,34.54753130572919,57.1134490398874,400,388,21
+frequency,mix,clean,8 s or longer,known systems,38.97354423571129,27.866610287800636,45.5340657096171,400,234,21
+frequency,mix,clean,8 s or longer,unheard systems,51.97022860180769,41.65760904461139,65.16203673654816,400,154,20
+frequency,mix,clean,8 s or longer,kitten,60.00000000000044,,,400,38,20
+frequency,mix,clean,8 s or longer,knnvc,47.75000000000053,,,400,71,20
+frequency,mix,clean,8 s or longer,kokoro,44.5000000000005,,,400,50,20
+frequency,mix,clean,8 s or longer,matcha_lj,4.000000000000042,,,400,27,20
+frequency,mix,clean,8 s or longer,pocket,57.50000000000046,,,400,66,20
+frequency,mix,clean,8 s or longer,vits_vctk,42.750000000000476,,,400,35,20
+frequency,mix,clean,8 s or longer,zipvoice,40.750000000000455,,,400,101,21
+frequency,mix,clean,8 s or longer,women,47.08518437841751,31.373273910582878,61.76003162986862,210,220,11
+frequency,mix,clean,8 s or longer,men,45.78947368421048,34.20634920634919,62.72348484848486,190,168,10
+frequency,mix,clean,short sentences,all systems,44.343891402714995,34.29462809917356,52.753628996646135,221,192,26
+frequency,mix,clean,short sentences,known systems,32.52314165497897,27.775641025641026,42.105872319688075,221,129,26
+frequency,mix,clean,short sentences,unheard systems,66.06334841628964,40.320613690007846,73.07835820895521,221,63,26
+frequency,mix,clean,short sentences,kitten,84.61538461538464,,,221,1,22
+frequency,mix,clean,short sentences,knnvc,35.48387096774193,,,221,31,23
+frequency,mix,clean,short sentences,kokoro,50.0,,,221,4,24
+frequency,mix,clean,short sentences,matcha_lj,0.0,,,221,2,22
+frequency,mix,clean,short sentences,pocket,56.896551724137964,,,221,58,25
+frequency,mix,clean,short sentences,vits_vctk,46.00000000000001,,,221,50,26
+frequency,mix,clean,short sentences,zipvoice,32.57918552036207,,,221,46,23
+frequency,mix,clean,short sentences,women,34.259259259259174,28.684009570661594,48.33308691756274,108,94,12
+frequency,mix,clean,short sentences,men,49.52777777777777,41.05515896140898,54.93524835027639,113,98,14
+frequency,mix,phone_ideal,8 s or longer,all systems,48.25000000000054,35.17764232210987,58.70253653015006,400,388,21
+frequency,mix,phone_ideal,8 s or longer,known systems,40.19293981712053,29.448688019511575,48.49276522976465,400,234,21
+frequency,mix,phone_ideal,8 s or longer,unheard systems,54.7500000000005,40.42397132217741,68.89234776686085,400,154,20
+frequency,mix,phone_ideal,8 s or longer,kitten,57.00000000000047,,,400,38,20
+frequency,mix,phone_ideal,8 s or longer,knnvc,49.2957746478873,,,400,71,20
+frequency,mix,phone_ideal,8 s or longer,kokoro,51.25000000000054,,,400,50,20
+frequency,mix,phone_ideal,8 s or longer,matcha_lj,3.703703703703698,,,400,27,20
+frequency,mix,phone_ideal,8 s or longer,pocket,58.750000000000455,,,400,66,20
+frequency,mix,phone_ideal,8 s or longer,vits_vctk,43.75000000000048,,,400,35,20
+frequency,mix,phone_ideal,8 s or longer,zipvoice,43.50000000000048,,,400,101,21
+frequency,mix,phone_ideal,8 s or longer,women,48.9226201256277,32.02224912080592,64.4189168287852,210,220,11
+frequency,mix,phone_ideal,8 s or longer,men,49.99999999999996,31.990768816117566,61.49616595855694,190,168,10
+frequency,mix,phone_ideal,short sentences,all systems,44.7963800904978,33.39048971861466,53.370878363379305,221,192,26
+frequency,mix,phone_ideal,short sentences,known systems,31.221719457013652,27.234211405854197,41.21013399785776,221,129,26
+frequency,mix,phone_ideal,short sentences,unheard systems,64.94252873563224,37.95925684485004,73.02459749552774,221,63,26
+frequency,mix,phone_ideal,short sentences,kitten,71.49321266968329,,,221,1,22
+frequency,mix,phone_ideal,short sentences,knnvc,32.258064516129025,,,221,31,23
+frequency,mix,phone_ideal,short sentences,kokoro,50.0,,,221,4,24
+frequency,mix,phone_ideal,short sentences,matcha_lj,0.0,,,221,2,22
+frequency,mix,phone_ideal,short sentences,pocket,53.44827586206902,,,221,58,25
+frequency,mix,phone_ideal,short sentences,vits_vctk,44.00000000000001,,,221,50,26
+frequency,mix,phone_ideal,short sentences,zipvoice,36.65158371040731,,,221,46,23
+frequency,mix,phone_ideal,short sentences,women,33.043345543345495,27.750214322001597,49.551243386243385,108,94,12
+frequency,mix,phone_ideal,short sentences,men,51.52777777777777,41.73279298448826,53.97678710178707,113,98,14
+frequency,mix,phone_rough,8 s or longer,all systems,49.57311845918127,40.64154146507082,57.428590739778386,400,388,21
+frequency,mix,phone_rough,8 s or longer,known systems,42.46050560790483,35.762837705440035,48.077487736425276,400,234,21
+frequency,mix,phone_rough,8 s or longer,unheard systems,56.250000000000476,44.70008596819171,67.72010284383937,400,154,20
+frequency,mix,phone_rough,8 s or longer,kitten,59.25000000000045,,,400,38,20
+frequency,mix,phone_rough,8 s or longer,knnvc,52.112676056338,,,400,71,20
+frequency,mix,phone_rough,8 s or longer,kokoro,50.000000000000014,,,400,50,20
+frequency,mix,phone_rough,8 s or longer,matcha_lj,19.750000000000213,,,400,27,20
+frequency,mix,phone_rough,8 s or longer,pocket,60.00000000000044,,,400,66,20
+frequency,mix,phone_rough,8 s or longer,vits_vctk,51.50000000000053,,,400,35,20
+frequency,mix,phone_rough,8 s or longer,zipvoice,43.50000000000048,,,400,101,21
+frequency,mix,phone_rough,8 s or longer,women,52.11150865286207,35.81506736772919,61.90796139723491,210,220,11
+frequency,mix,phone_rough,8 s or longer,men,51.05263157894733,37.25876431794514,61.49643311097114,190,168,10
+frequency,mix,phone_rough,short sentences,all systems,45.86252495871891,38.824699303597804,52.19317457639827,221,192,26
+frequency,mix,phone_rough,short sentences,known systems,37.04698457223002,33.27330327682327,45.637842843284204,221,129,26
+frequency,mix,phone_rough,short sentences,unheard systems,57.75862068965522,37.29296066252589,68.5216572504708,221,63,26
+frequency,mix,phone_rough,short sentences,kitten,87.78280542986427,,,221,1,22
+frequency,mix,phone_rough,short sentences,knnvc,37.55656108597292,,,221,31,23
+frequency,mix,phone_rough,short sentences,kokoro,47.51131221719463,,,221,4,24
+frequency,mix,phone_rough,short sentences,matcha_lj,0.0,,,221,2,22
+frequency,mix,phone_rough,short sentences,pocket,51.72413793103454,,,221,58,25
+frequency,mix,phone_rough,short sentences,vits_vctk,48.00000000000001,,,221,50,26
+frequency,mix,phone_rough,short sentences,zipvoice,40.27149321266975,,,221,46,23
+frequency,mix,phone_rough,short sentences,women,36.11111111111102,28.521334412580934,49.97592592592595,108,94,12
+frequency,mix,phone_rough,short sentences,men,48.69444444444444,40.92768947963804,55.27550773694389,113,98,14
+net,clean,clean,8 s or longer,all systems,1.7939150051826114,0.0,3.13320019316237,400,388,21
+net,clean,clean,8 s or longer,known systems,1.7605633802816878,0.0,3.2996497042413195,400,234,21
+net,clean,clean,8 s or longer,unheard systems,1.8383838383838391,0.0,3.4287157287157246,400,154,20
+net,clean,clean,8 s or longer,kitten,1.0000000000000104,,,400,38,20
+net,clean,clean,8 s or longer,knnvc,3.00000000000003,,,400,71,20
+net,clean,clean,8 s or longer,kokoro,2.250000000000023,,,400,50,20
+net,clean,clean,8 s or longer,matcha_lj,0.0,,,400,27,20
+net,clean,clean,8 s or longer,pocket,1.5151515151515138,,,400,66,20
+net,clean,clean,8 s or longer,vits_vctk,0.7500000000000077,,,400,35,20
+net,clean,clean,8 s or longer,zipvoice,0.0,,,400,101,21
+net,clean,clean,8 s or longer,women,2.966206725605247,0.0,4.991921768707478,210,220,11
+net,clean,clean,8 s or longer,men,0.5263157894736832,0.0,1.5436627538071046,190,168,10
+net,clean,clean,short sentences,all systems,0.5962732919254643,0.0,1.4192111330698285,221,192,26
+net,clean,clean,short sentences,known systems,0.904977375565613,0.0,1.7722176079734275,221,129,26
+net,clean,clean,short sentences,unheard systems,0.0,0.0,0.0,221,63,26
+net,clean,clean,short sentences,kitten,0.0,,,221,1,22
+net,clean,clean,short sentences,knnvc,0.4524886877828065,,,221,31,23
+net,clean,clean,short sentences,kokoro,0.0,,,221,4,24
+net,clean,clean,short sentences,matcha_lj,0.0,,,221,2,22
+net,clean,clean,short sentences,pocket,0.0,,,221,58,25
+net,clean,clean,short sentences,vits_vctk,0.904977375565613,,,221,50,26
+net,clean,clean,short sentences,zipvoice,0.904977375565613,,,221,46,23
+net,clean,clean,short sentences,women,0.0,0.0,0.0,108,94,12
+net,clean,clean,short sentences,men,0.8849557522123882,0.0,1.9047619047619015,113,98,14
+net,clean,phone_ideal,8 s or longer,all systems,22.765149984386312,18.850238616573748,28.643766152495772,400,388,21
+net,clean,phone_ideal,8 s or longer,known systems,20.750000000000227,16.360768877187144,25.295561043566348,400,234,21
+net,clean,phone_ideal,8 s or longer,unheard systems,25.616161616161705,21.1309809400486,33.172123015873005,400,154,20
+net,clean,phone_ideal,8 s or longer,kitten,8.50000000000009,,,400,38,20
+net,clean,phone_ideal,8 s or longer,knnvc,1.7500000000000182,,,400,71,20
+net,clean,phone_ideal,8 s or longer,kokoro,38.0,,,400,50,20
+net,clean,phone_ideal,8 s or longer,matcha_lj,3.00000000000003,,,400,27,20
+net,clean,phone_ideal,8 s or longer,pocket,30.303030303030297,,,400,66,20
+net,clean,phone_ideal,8 s or longer,vits_vctk,40.0,,,400,35,20
+net,clean,phone_ideal,8 s or longer,zipvoice,26.000000000000284,,,400,101,21
+net,clean,phone_ideal,8 s or longer,women,21.512113617376794,16.800869416046723,30.439253772103473,210,220,11
+net,clean,phone_ideal,8 s or longer,men,27.03950374476024,19.43655020826632,34.465061547865275,190,168,10
+net,clean,phone_ideal,short sentences,all systems,24.886877828054384,21.029932871134623,35.506880174273206,221,192,26
+net,clean,phone_ideal,short sentences,known systems,22.456521739130476,19.91145583224713,29.191345203869652,221,129,26
+net,clean,phone_ideal,short sentences,unheard systems,26.149425287356408,19.172004084284747,42.54385964912279,221,63,26
+net,clean,phone_ideal,short sentences,kitten,2.7149321266968394,,,221,1,22
+net,clean,phone_ideal,short sentences,knnvc,6.451612903225801,,,221,31,23
+net,clean,phone_ideal,short sentences,kokoro,25.0,,,221,4,24
+net,clean,phone_ideal,short sentences,matcha_lj,2.2624434389140324,,,221,2,22
+net,clean,phone_ideal,short sentences,pocket,39.65517241379315,,,221,58,25
+net,clean,phone_ideal,short sentences,vits_vctk,30.000000000000004,,,221,50,26
+net,clean,phone_ideal,short sentences,zipvoice,36.199095022624505,,,221,46,23
+net,clean,phone_ideal,short sentences,women,24.8473748473748,20.434170182481203,33.78378378378379,108,94,12
+net,clean,phone_ideal,short sentences,men,25.663716814159276,20.474775032066717,39.30181818181819,113,98,14
+net,clean,phone_rough,8 s or longer,all systems,40.14864582528431,36.06272456071802,44.236863312278835,400,388,21
+net,clean,phone_rough,8 s or longer,known systems,38.00000000000042,34.28568553718773,42.304783566861715,400,234,21
+net,clean,phone_rough,8 s or longer,unheard systems,43.34077618288159,36.953661327231075,49.46362499282338,400,154,20
+net,clean,phone_rough,8 s or longer,kitten,33.25000000000037,,,400,38,20
+net,clean,phone_rough,8 s or longer,knnvc,27.250000000000302,,,400,71,20
+net,clean,phone_rough,8 s or longer,kokoro,54.0,,,400,50,20
+net,clean,phone_rough,8 s or longer,matcha_lj,31.75000000000035,,,400,27,20
+net,clean,phone_rough,8 s or longer,pocket,45.750000000000504,,,400,66,20
+net,clean,phone_rough,8 s or longer,vits_vctk,45.714285714285715,,,400,35,20
+net,clean,phone_rough,8 s or longer,zipvoice,45.54455445544555,,,400,101,21
+net,clean,phone_rough,8 s or longer,women,39.047619047619115,32.178290280331574,45.762439910778774,210,220,11
+net,clean,phone_rough,8 s or longer,men,43.68421052631574,38.38991516146688,46.49706082361132,190,168,10
+net,clean,phone_rough,short sentences,all systems,37.271461043671806,30.36577886093425,48.709443642973746,221,192,26
+net,clean,phone_rough,short sentences,known systems,37.638849929873786,30.796930300446903,40.909985683607815,221,129,26
+net,clean,phone_rough,short sentences,unheard systems,36.78160919540239,21.585639068251773,60.840277777777736,221,63,26
+net,clean,phone_rough,short sentences,kitten,12.66968325791858,,,221,1,22
+net,clean,phone_rough,short sentences,knnvc,22.580645161290313,,,221,31,23
+net,clean,phone_rough,short sentences,kokoro,50.0,,,221,4,24
+net,clean,phone_rough,short sentences,matcha_lj,38.46153846153853,,,221,2,22
+net,clean,phone_rough,short sentences,pocket,47.96380090497743,,,221,58,25
+net,clean,phone_rough,short sentences,vits_vctk,42.00000000000001,,,221,50,26
+net,clean,phone_rough,short sentences,zipvoice,41.30434782608695,,,221,46,23
+net,clean,phone_rough,short sentences,women,35.565476190476154,28.028492647058844,41.85074626865671,108,94,12
+net,clean,phone_rough,short sentences,men,36.44444444444446,29.249025701787904,53.82863805970148,113,98,14
+net,mix,clean,8 s or longer,all systems,4.250000000000044,1.6123871927803348,6.9768115411927765,400,388,21
+net,mix,clean,8 s or longer,known systems,4.000000000000042,1.4533830468486604,6.90827429149797,400,234,21
+net,mix,clean,8 s or longer,unheard systems,5.171717171717183,1.6299836193014607,7.921184975640416,400,154,20
+net,mix,clean,8 s or longer,kitten,0.0,,,400,38,20
+net,mix,clean,8 s or longer,knnvc,8.450704225352112,,,400,71,20
+net,mix,clean,8 s or longer,kokoro,7.9999999999999964,,,400,50,20
+net,mix,clean,8 s or longer,matcha_lj,0.0,,,400,27,20
+net,mix,clean,8 s or longer,pocket,1.5151515151515138,,,400,66,20
+net,mix,clean,8 s or longer,vits_vctk,0.0,,,400,35,20
+net,mix,clean,8 s or longer,zipvoice,0.5000000000000052,,,400,101,21
+net,mix,clean,8 s or longer,women,5.83904816987525,2.9865601356053935,9.068041792226555,210,220,11
+net,mix,clean,8 s or longer,men,0.5263157894736832,0.0,1.4974249888042983,190,168,10
+net,mix,clean,short sentences,all systems,2.8755760368663563,1.2496141975308659,5.651491677752161,221,192,26
+net,mix,clean,short sentences,known systems,4.977375565610871,1.7440596562184005,8.157441669236308,221,129,26
+net,mix,clean,short sentences,unheard systems,0.904977375565613,0.0,2.791352767769408,221,63,26
+net,mix,clean,short sentences,kitten,0.0,,,221,1,22
+net,mix,clean,short sentences,knnvc,8.59728506787332,,,221,31,23
+net,mix,clean,short sentences,kokoro,0.904977375565613,,,221,4,24
+net,mix,clean,short sentences,matcha_lj,0.0,,,221,2,22
+net,mix,clean,short sentences,pocket,0.904977375565613,,,221,58,25
+net,mix,clean,short sentences,vits_vctk,3.9999999999999925,,,221,50,26
+net,mix,clean,short sentences,zipvoice,0.904977375565613,,,221,46,23
+net,mix,clean,short sentences,women,1.851851851851849,0.0,3.519776570048313,108,94,12
+net,mix,clean,short sentences,men,3.539823008849553,0.0,8.571428571428578,113,98,14
+net,mix,phone_ideal,8 s or longer,all systems,16.7752300955879,9.73417542596894,25.180229842100413,400,388,21
+net,mix,phone_ideal,8 s or longer,known systems,12.500000000000137,4.600598742217444,17.58822096311525,400,234,21
+net,mix,phone_ideal,8 s or longer,unheard systems,23.59595959595967,15.970238095238095,31.555859049246887,400,154,20
+net,mix,phone_ideal,8 s or longer,kitten,4.75000000000005,,,400,38,20
+net,mix,phone_ideal,8 s or longer,knnvc,11.267605633802813,,,400,71,20
+net,mix,phone_ideal,8 s or longer,kokoro,30.000000000000004,,,400,50,20
+net,mix,phone_ideal,8 s or longer,matcha_lj,0.0,,,400,27,20
+net,mix,phone_ideal,8 s or longer,pocket,25.757575757575758,,,400,66,20
+net,mix,phone_ideal,8 s or longer,vits_vctk,16.250000000000174,,,400,35,20
+net,mix,phone_ideal,8 s or longer,zipvoice,9.9009900990099,,,400,101,21
+net,mix,phone_ideal,8 s or longer,women,23.33333333333341,10.107954545454541,30.335669951741387,210,220,11
+net,mix,phone_ideal,8 s or longer,men,12.105263157894717,8.68862317831616,15.995829802047275,190,168,10
+net,mix,phone_ideal,short sentences,all systems,23.076923076923155,17.369833711994204,33.79265479649311,221,192,26
+net,mix,phone_ideal,short sentences,known systems,16.742081447963848,13.220723525567001,22.893100453461837,221,129,26
+net,mix,phone_ideal,short sentences,unheard systems,30.316742081448044,20.155624077588026,48.91229759418473,221,63,26
+net,mix,phone_ideal,short sentences,kitten,0.0,,,221,1,22
+net,mix,phone_ideal,short sentences,knnvc,15.384615384615424,,,221,31,23
+net,mix,phone_ideal,short sentences,kokoro,33.03167420814487,,,221,4,24
+net,mix,phone_ideal,short sentences,matcha_lj,0.0,,,221,2,22
+net,mix,phone_ideal,short sentences,pocket,31.03448275862072,,,221,58,25
+net,mix,phone_ideal,short sentences,vits_vctk,27.601809954751218,,,221,50,26
+net,mix,phone_ideal,short sentences,zipvoice,17.194570135746652,,,221,46,23
+net,mix,phone_ideal,short sentences,women,14.814814814814792,10.077774118876883,22.922515597147946,108,94,12
+net,mix,phone_ideal,short sentences,men,30.973451327433615,24.364758459246666,38.34003274525527,113,98,14
+net,mix,phone_rough,8 s or longer,all systems,30.39913418733301,24.13728572236875,37.8138274949209,400,388,21
+net,mix,phone_rough,8 s or longer,known systems,24.525145002763193,17.47014752071552,29.769627724333972,400,234,21
+net,mix,phone_rough,8 s or longer,unheard systems,38.204146730462654,31.088757782191852,46.53488159875894,400,154,20
+net,mix,phone_rough,8 s or longer,kitten,26.315789473684205,,,400,38,20
+net,mix,phone_rough,8 s or longer,knnvc,28.00000000000031,,,400,71,20
+net,mix,phone_rough,8 s or longer,kokoro,47.250000000000526,,,400,50,20
+net,mix,phone_rough,8 s or longer,matcha_lj,9.2500000000001,,,400,27,20
+net,mix,phone_rough,8 s or longer,pocket,42.42424242424242,,,400,66,20
+net,mix,phone_rough,8 s or longer,vits_vctk,22.857142857142865,,,400,35,20
+net,mix,phone_rough,8 s or longer,zipvoice,29.25000000000032,,,400,101,21
+net,mix,phone_rough,8 s or longer,women,34.13152149994261,21.26052081240761,43.32396534916689,210,220,11
+net,mix,phone_rough,8 s or longer,men,30.566978564475356,26.282507613429047,37.6635926165338,190,168,10
+net,mix,phone_rough,short sentences,all systems,33.93665158371048,31.034178134855384,43.98987112449268,221,192,26
+net,mix,phone_rough,short sentences,known systems,27.803646563814876,22.509048315686993,35.86118730646707,221,129,26
+net,mix,phone_rough,short sentences,unheard systems,44.343891402714995,36.81388973499856,64.16666666666664,221,63,26
+net,mix,phone_rough,short sentences,kitten,11.764705882352967,,,221,1,22
+net,mix,phone_rough,short sentences,knnvc,28.95927601809963,,,221,31,23
+net,mix,phone_rough,short sentences,kokoro,65.61085972850684,,,221,4,24
+net,mix,phone_rough,short sentences,matcha_lj,5.429864253393677,,,221,2,22
+net,mix,phone_rough,short sentences,pocket,43.103448275862114,,,221,58,25
+net,mix,phone_rough,short sentences,vits_vctk,33.93665158371048,,,221,50,26
+net,mix,phone_rough,short sentences,zipvoice,32.608695652173914,,,221,46,23
+net,mix,phone_rough,short sentences,women,31.481481481481406,19.54788103279223,38.17153387154462,108,94,12
+net,mix,phone_rough,short sentences,men,40.91666666666666,35.03710814017771,48.6238532110092,113,98,14
+pitch,clean,clean,8 s or longer,all systems,45.0000000000005,38.81408003267391,52.142700897631315,400,388,21
+pitch,clean,clean,8 s or longer,known systems,31.000000000000345,24.94621108752776,36.2308131061349,400,234,21
+pitch,clean,clean,8 s or longer,unheard systems,60.750000000000426,52.336105447359756,69.43899513090133,400,154,20
+pitch,clean,clean,8 s or longer,kitten,70.25000000000033,,,400,38,20
+pitch,clean,clean,8 s or longer,knnvc,46.4788732394366,,,400,71,20
+pitch,clean,clean,8 s or longer,kokoro,61.00000000000043,,,400,50,20
+pitch,clean,clean,8 s or longer,matcha_lj,3.703703703703698,,,400,27,20
+pitch,clean,clean,8 s or longer,pocket,49.00000000000054,,,400,66,20
+pitch,clean,clean,8 s or longer,vits_vctk,34.250000000000384,,,400,35,20
+pitch,clean,clean,8 s or longer,zipvoice,29.500000000000327,,,400,101,21
+pitch,clean,clean,8 s or longer,women,52.34144580009239,43.516672946820044,56.80192076830729,210,220,11
+pitch,clean,clean,8 s or longer,men,45.78947368421048,42.72518603400956,50.50054466230936,190,168,10
+pitch,clean,clean,short sentences,all systems,45.689717353305014,35.974184809277816,52.934706244797134,221,192,26
+pitch,clean,clean,short sentences,known systems,32.12669683257926,25.268607190860227,42.15610058788006,221,129,26
+pitch,clean,clean,short sentences,unheard systems,59.27601809954756,48.76762735765908,68.66059553716569,221,63,26
+pitch,clean,clean,short sentences,kitten,92.3076923076923,,,221,1,22
+pitch,clean,clean,short sentences,knnvc,35.2941176470589,,,221,31,23
+pitch,clean,clean,short sentences,kokoro,59.27601809954756,,,221,4,24
+pitch,clean,clean,short sentences,matcha_lj,28.95927601809963,,,221,2,22
+pitch,clean,clean,short sentences,pocket,46.55172413793108,,,221,58,25
+pitch,clean,clean,short sentences,vits_vctk,42.00000000000001,,,221,50,26
+pitch,clean,clean,short sentences,zipvoice,26.086956521739125,,,221,46,23
+pitch,clean,clean,short sentences,women,46.29629629629618,34.533652689902674,57.010550213675195,108,94,12
+pitch,clean,clean,short sentences,men,47.44444444444446,33.38104838709676,53.43008310226446,113,98,14
+pitch,clean,phone_ideal,8 s or longer,all systems,44.5000000000005,35.55465252220345,51.63565721940591,400,388,21
+pitch,clean,phone_ideal,8 s or longer,known systems,33.25000000000037,22.883356712590906,41.82793619866364,400,234,21
+pitch,clean,phone_ideal,8 s or longer,unheard systems,58.00744284954822,47.04932020596846,69.21576731129163,400,154,20
+pitch,clean,phone_ideal,8 s or longer,kitten,65.00000000000038,,,400,38,20
+pitch,clean,phone_ideal,8 s or longer,knnvc,47.250000000000526,,,400,71,20
+pitch,clean,phone_ideal,8 s or longer,kokoro,56.00000000000048,,,400,50,20
+pitch,clean,phone_ideal,8 s or longer,matcha_lj,18.2500000000002,,,400,27,20
+pitch,clean,phone_ideal,8 s or longer,pocket,54.500000000000504,,,400,66,20
+pitch,clean,phone_ideal,8 s or longer,vits_vctk,36.2500000000004,,,400,35,20
+pitch,clean,phone_ideal,8 s or longer,zipvoice,26.732673267326735,,,400,101,21
+pitch,clean,phone_ideal,8 s or longer,women,48.09523809523815,39.62940755518946,56.96111677650313,210,220,11
+pitch,clean,phone_ideal,8 s or longer,men,41.93413476501707,31.80159758203799,53.93467667079207,190,168,10
+pitch,clean,phone_ideal,short sentences,all systems,47.92172116706633,37.49988476030149,51.79854564364924,221,192,26
+pitch,clean,phone_ideal,short sentences,known systems,37.28190743338008,31.40469699126413,42.67317101584345,221,129,26
+pitch,clean,phone_ideal,short sentences,unheard systems,62.4434389140272,37.67410714285712,70.40244546094301,221,63,26
+pitch,clean,phone_ideal,short sentences,kitten,82.80542986425341,,,221,1,22
+pitch,clean,phone_ideal,short sentences,knnvc,36.65158371040731,,,221,31,23
+pitch,clean,phone_ideal,short sentences,kokoro,50.0,,,221,4,24
+pitch,clean,phone_ideal,short sentences,matcha_lj,50.0,,,221,2,22
+pitch,clean,phone_ideal,short sentences,pocket,48.416289592760236,,,221,58,25
+pitch,clean,phone_ideal,short sentences,vits_vctk,47.058823529411825,,,221,50,26
+pitch,clean,phone_ideal,short sentences,zipvoice,23.913043478260864,,,221,46,23
+pitch,clean,phone_ideal,short sentences,women,37.889194139194096,32.58949691392479,46.25322420955852,108,94,12
+pitch,clean,phone_ideal,short sentences,men,47.58333333333332,35.18366941711157,53.33842719780219,113,98,14
+pitch,clean,phone_rough,8 s or longer,all systems,44.02005911851242,39.05024157816275,49.631627246085166,400,388,21
+pitch,clean,phone_rough,8 s or longer,known systems,40.357782927856825,35.25929453494467,45.797131896237,400,234,21
+pitch,clean,phone_rough,8 s or longer,unheard systems,51.25000000000054,43.86223471645269,59.50027173913064,400,154,20
+pitch,clean,phone_rough,8 s or longer,kitten,49.99999999999998,,,400,38,20
+pitch,clean,phone_rough,8 s or longer,knnvc,45.07042253521125,,,400,71,20
+pitch,clean,phone_rough,8 s or longer,kokoro,44.00000000000001,,,400,50,20
+pitch,clean,phone_rough,8 s or longer,matcha_lj,37.50000000000042,,,400,27,20
+pitch,clean,phone_rough,8 s or longer,pocket,62.12121212121211,,,400,66,20
+pitch,clean,phone_rough,8 s or longer,vits_vctk,47.250000000000526,,,400,35,20
+pitch,clean,phone_rough,8 s or longer,zipvoice,32.000000000000355,,,400,101,21
+pitch,clean,phone_rough,8 s or longer,women,43.80952380952387,37.94628985677573,49.40843837535015,210,220,11
+pitch,clean,phone_rough,8 s or longer,men,46.434986524160436,38.67487751204117,56.635508523720674,190,168,10
+pitch,clean,phone_rough,short sentences,all systems,54.33599099067988,42.95277900994214,58.04985625769094,221,192,26
+pitch,clean,phone_rough,short sentences,known systems,52.89481065918652,41.31261363404223,57.52032174852018,221,129,26
+pitch,clean,phone_rough,short sentences,unheard systems,58.33333333333339,31.577935222672032,68.24106553317928,221,63,26
+pitch,clean,phone_rough,short sentences,kitten,69.23076923076927,,,221,1,22
+pitch,clean,phone_rough,short sentences,knnvc,47.96380090497743,,,221,31,23
+pitch,clean,phone_rough,short sentences,kokoro,25.0,,,221,4,24
+pitch,clean,phone_rough,short sentences,matcha_lj,69.23076923076927,,,221,2,22
+pitch,clean,phone_rough,short sentences,pocket,55.172413793103495,,,221,58,25
+pitch,clean,phone_rough,short sentences,vits_vctk,55.656108597285126,,,221,50,26
+pitch,clean,phone_rough,short sentences,zipvoice,36.65158371040731,,,221,46,23
+pitch,clean,phone_rough,short sentences,women,46.718559218559186,38.57287299091546,52.273200645794944,108,94,12
+pitch,clean,phone_rough,short sentences,men,51.32743362831857,40.876796842542575,58.112560054907334,113,98,14
+pitch,mix,clean,8 s or longer,all systems,44.00000000000049,37.72512612985749,50.670188500014106,400,388,21
+pitch,mix,clean,8 s or longer,known systems,29.25000000000032,24.317873001330845,35.51231404601281,400,234,21
+pitch,mix,clean,8 s or longer,unheard systems,59.469431153641786,51.138383803063086,67.39697897272427,400,154,20
+pitch,mix,clean,8 s or longer,kitten,79.00000000000023,,,400,38,20
+pitch,mix,clean,8 s or longer,knnvc,45.2500000000005,,,400,71,20
+pitch,mix,clean,8 s or longer,kokoro,58.00000000000001,,,400,50,20
+pitch,mix,clean,8 s or longer,matcha_lj,3.703703703703698,,,400,27,20
+pitch,mix,clean,8 s or longer,pocket,45.2500000000005,,,400,66,20
+pitch,mix,clean,8 s or longer,vits_vctk,29.00000000000032,,,400,35,20
+pitch,mix,clean,8 s or longer,zipvoice,29.500000000000327,,,400,101,21
+pitch,mix,clean,8 s or longer,women,49.82642809710476,42.230474815921085,57.26588201928538,210,220,11
+pitch,mix,clean,8 s or longer,men,39.607834859712156,34.33431421308578,47.06341414944361,190,168,10
+pitch,mix,clean,short sentences,all systems,47.05309557202973,37.96853813322281,56.41098484848492,221,192,26
+pitch,mix,clean,short sentences,known systems,44.7963800904978,31.181003584229398,50.56188205664026,221,129,26
+pitch,mix,clean,short sentences,unheard systems,67.42081447963805,56.48073476702508,75.69872027043341,221,63,26
+pitch,mix,clean,short sentences,kitten,95.92760180995475,,,221,1,22
+pitch,mix,clean,short sentences,knnvc,38.709677419354826,,,221,31,23
+pitch,mix,clean,short sentences,kokoro,73.75565610859731,,,221,4,24
+pitch,mix,clean,short sentences,matcha_lj,44.7963800904978,,,221,2,22
+pitch,mix,clean,short sentences,pocket,50.00000000000006,,,221,58,25
+pitch,mix,clean,short sentences,vits_vctk,42.00000000000001,,,221,50,26
+pitch,mix,clean,short sentences,zipvoice,28.506787330316826,,,221,46,23
+pitch,mix,clean,short sentences,women,49.07407407407394,35.22136074065253,61.60576923076925,108,94,12
+pitch,mix,clean,short sentences,men,49.55752212389379,34.334366644385014,55.751936166641265,113,98,14
+pitch,mix,phone_ideal,8 s or longer,all systems,42.00000000000046,33.39565107226822,48.24429511399115,400,388,21
+pitch,mix,phone_ideal,8 s or longer,known systems,29.729167081698094,22.124873458526164,34.73132306814944,400,234,21
+pitch,mix,phone_ideal,8 s or longer,unheard systems,55.00000000000049,46.24567764959078,63.874848668280855,400,154,20
+pitch,mix,phone_ideal,8 s or longer,kitten,65.7894736842105,,,400,38,20
+pitch,mix,phone_ideal,8 s or longer,knnvc,45.07042253521125,,,400,71,20
+pitch,mix,phone_ideal,8 s or longer,kokoro,54.0,,,400,50,20
+pitch,mix,phone_ideal,8 s or longer,matcha_lj,1.2500000000000129,,,400,27,20
+pitch,mix,phone_ideal,8 s or longer,pocket,49.999999999999986,,,400,66,20
+pitch,mix,phone_ideal,8 s or longer,vits_vctk,33.00000000000036,,,400,35,20
+pitch,mix,phone_ideal,8 s or longer,zipvoice,24.752475247524764,,,400,101,21
+pitch,mix,phone_ideal,8 s or longer,women,46.75053990843464,37.98857491058151,52.923575816947185,210,220,11
+pitch,mix,phone_ideal,8 s or longer,men,38.68366791160906,29.907647907647895,45.22097869194056,190,168,10
+pitch,mix,phone_ideal,short sentences,all systems,44.514864687472034,33.11444039864705,53.80722041383071,221,192,26
+pitch,mix,phone_ideal,short sentences,known systems,32.57918552036207,27.71692811264817,39.726395178458844,221,129,26
+pitch,mix,phone_ideal,short sentences,unheard systems,63.348416289592805,36.84069548872175,70.89772727272725,221,63,26
+pitch,mix,phone_ideal,short sentences,kitten,84.16289592760184,,,221,1,22
+pitch,mix,phone_ideal,short sentences,knnvc,36.65158371040731,,,221,31,23
+pitch,mix,phone_ideal,short sentences,kokoro,63.348416289592805,,,221,4,24
+pitch,mix,phone_ideal,short sentences,matcha_lj,32.57918552036207,,,221,2,22
+pitch,mix,phone_ideal,short sentences,pocket,48.275862068965566,,,221,58,25
+pitch,mix,phone_ideal,short sentences,vits_vctk,50.000000000000014,,,221,50,26
+pitch,mix,phone_ideal,short sentences,zipvoice,19.004524886877885,,,221,46,23
+pitch,mix,phone_ideal,short sentences,women,31.089743589743534,26.396706848357795,45.484041461412154,108,94,12
+pitch,mix,phone_ideal,short sentences,men,50.44247787610618,37.70356441537183,53.5612280450554,113,98,14
+pitch,mix,phone_rough,8 s or longer,all systems,40.750000000000455,35.82804144385023,44.85126389373814,400,388,21
+pitch,mix,phone_rough,8 s or longer,known systems,34.500000000000384,28.13909271485193,38.257751580695746,400,234,21
+pitch,mix,phone_rough,8 s or longer,unheard systems,50.10419989367374,43.698681768811056,54.08226610223983,400,154,20
+pitch,mix,phone_rough,8 s or longer,kitten,44.73684210526314,,,400,38,20
+pitch,mix,phone_rough,8 s or longer,knnvc,41.25000000000046,,,400,71,20
+pitch,mix,phone_rough,8 s or longer,kokoro,48.00000000000001,,,400,50,20
+pitch,mix,phone_rough,8 s or longer,matcha_lj,12.250000000000133,,,400,27,20
+pitch,mix,phone_rough,8 s or longer,pocket,53.03030303030303,,,400,66,20
+pitch,mix,phone_rough,8 s or longer,vits_vctk,40.0,,,400,35,20
+pitch,mix,phone_rough,8 s or longer,zipvoice,33.66336633663367,,,400,101,21
+pitch,mix,phone_rough,8 s or longer,women,43.01013383720155,34.999589795200265,49.056046356896296,210,220,11
+pitch,mix,phone_rough,8 s or longer,men,39.45279648502421,35.32819225251077,42.934144173973934,190,168,10
+pitch,mix,phone_rough,short sentences,all systems,51.00727516426129,38.60261123680246,54.11887254901966,221,192,26
+pitch,mix,phone_rough,short sentences,known systems,41.681626928471246,35.686072914014126,45.508684626637695,221,129,26
+pitch,mix,phone_rough,short sentences,unheard systems,52.03619909502268,34.71780303030296,63.943208430913295,221,63,26
+pitch,mix,phone_rough,short sentences,kitten,52.03619909502268,,,221,1,22
+pitch,mix,phone_rough,short sentences,knnvc,42.53393665158377,,,221,31,23
+pitch,mix,phone_rough,short sentences,kokoro,50.0,,,221,4,24
+pitch,mix,phone_rough,short sentences,matcha_lj,50.0,,,221,2,22
+pitch,mix,phone_rough,short sentences,pocket,51.72413793103454,,,221,58,25
+pitch,mix,phone_rough,short sentences,vits_vctk,46.60633484162902,,,221,50,26
+pitch,mix,phone_rough,short sentences,zipvoice,30.434782608695656,,,221,46,23
+pitch,mix,phone_rough,short sentences,women,38.888888888888786,34.143720705817465,47.82677865612649,108,94,12
+pitch,mix,phone_rough,short sentences,men,49.55752212389379,37.69011857707512,53.414728682170505,113,98,14
+timing,clean,clean,8 s or longer,all systems,35.75000000000039,31.86947484865756,40.08275161052647,400,388,21
+timing,clean,clean,8 s or longer,known systems,29.750000000000327,26.161070595509152,33.333333333333286,400,234,21
+timing,clean,clean,8 s or longer,unheard systems,42.891015417331346,37.44463944969243,48.730628616195716,400,154,20
+timing,clean,clean,8 s or longer,kitten,25.000000000000277,,,400,38,20
+timing,clean,clean,8 s or longer,knnvc,48.50000000000054,,,400,71,20
+timing,clean,clean,8 s or longer,kokoro,52.0,,,400,50,20
+timing,clean,clean,8 s or longer,matcha_lj,8.10810810810818,,,400,27,20
+timing,clean,clean,8 s or longer,pocket,45.454545454545446,,,400,66,20
+timing,clean,clean,8 s or longer,vits_vctk,11.428571428571432,,,400,35,20
+timing,clean,clean,8 s or longer,zipvoice,36.750000000000405,,,400,101,21
+timing,clean,clean,8 s or longer,women,37.179645751074396,30.82081750531655,41.825359734464556,210,220,11
+timing,clean,clean,8 s or longer,men,38.145544860970325,32.845234665404696,46.278155065082025,190,168,10
+timing,clean,clean,short sentences,all systems,33.93665158371048,30.13060845391731,45.539411085869034,221,192,26
+timing,clean,clean,short sentences,known systems,37.10407239819012,31.8888199235265,51.003801519677815,221,129,26
+timing,clean,clean,short sentences,unheard systems,32.183908045977084,24.615384615384595,47.45762711864404,221,63,26
+timing,clean,clean,short sentences,kitten,10.859728506787352,,,221,1,22
+timing,clean,clean,short sentences,knnvc,52.491103202846986,,,221,31,23
+timing,clean,clean,short sentences,kokoro,33.93665158371048,,,221,4,24
+timing,clean,clean,short sentences,matcha_lj,0.0,,,221,2,22
+timing,clean,clean,short sentences,pocket,43.103448275862114,,,221,58,25
+timing,clean,clean,short sentences,vits_vctk,30.316742081448044,,,221,50,26
+timing,clean,clean,short sentences,zipvoice,52.17391304347825,,,221,46,23
+timing,clean,clean,short sentences,women,33.33333333333325,28.35895535623796,48.90327858764199,108,94,12
+timing,clean,clean,short sentences,men,37.876773049645394,33.14600617924123,49.70425491470686,113,98,14
+timing,clean,phone_ideal,8 s or longer,all systems,34.00000000000038,29.67959769234055,39.06634556240439,400,388,21
+timing,clean,phone_ideal,8 s or longer,known systems,29.00000000000032,24.66942089201153,33.0219017026394,400,234,21
+timing,clean,phone_ideal,8 s or longer,unheard systems,41.25000000000046,34.95199608101122,46.667022953873555,400,154,20
+timing,clean,phone_ideal,8 s or longer,kitten,25.750000000000284,,,400,38,20
+timing,clean,phone_ideal,8 s or longer,knnvc,45.750000000000504,,,400,71,20
+timing,clean,phone_ideal,8 s or longer,kokoro,52.500000000000526,,,400,50,20
+timing,clean,phone_ideal,8 s or longer,matcha_lj,10.25000000000011,,,400,27,20
+timing,clean,phone_ideal,8 s or longer,pocket,47.00000000000052,,,400,66,20
+timing,clean,phone_ideal,8 s or longer,vits_vctk,11.428571428571432,,,400,35,20
+timing,clean,phone_ideal,8 s or longer,zipvoice,35.50000000000039,,,400,101,21
+timing,clean,phone_ideal,8 s or longer,women,35.23809523809531,29.883427694815914,39.249629427992254,210,220,11
+timing,clean,phone_ideal,8 s or longer,men,35.51833558482489,28.22127499871401,47.389406728200015,190,168,10
+timing,clean,phone_ideal,short sentences,all systems,47.423308712281035,33.063917131090534,60.86427960220394,221,192,26
+timing,clean,phone_ideal,short sentences,known systems,36.65158371040731,33.44868788871248,50.68964397723063,221,129,26
+timing,clean,phone_ideal,short sentences,unheard systems,62.672106068332525,24.99999999999998,79.16666666666667,221,63,26
+timing,clean,phone_ideal,short sentences,kitten,90.49773755656109,,,221,1,22
+timing,clean,phone_ideal,short sentences,knnvc,54.83870967741935,,,221,31,23
+timing,clean,phone_ideal,short sentences,kokoro,50.0,,,221,4,24
+timing,clean,phone_ideal,short sentences,matcha_lj,1.809954751131226,,,221,2,22
+timing,clean,phone_ideal,short sentences,pocket,46.55172413793108,,,221,58,25
+timing,clean,phone_ideal,short sentences,vits_vctk,32.00000000000001,,,221,50,26
+timing,clean,phone_ideal,short sentences,zipvoice,55.656108597285126,,,221,46,23
+timing,clean,phone_ideal,short sentences,women,35.95804988662125,30.711274509803925,56.69695967893724,108,94,12
+timing,clean,phone_ideal,short sentences,men,51.97075734318496,37.154924242424215,57.90211430197982,113,98,14
+timing,clean,phone_rough,8 s or longer,all systems,40.69827357011447,37.691469538509914,44.179281625562766,400,388,21
+timing,clean,phone_rough,8 s or longer,known systems,37.804992772919164,34.169389202697836,41.441594019719176,400,234,21
+timing,clean,phone_rough,8 s or longer,unheard systems,45.18447634237123,40.784296387058774,49.096433694026864,400,154,20
+timing,clean,phone_rough,8 s or longer,kitten,36.84210526315789,,,400,38,20
+timing,clean,phone_rough,8 s or longer,knnvc,48.50000000000054,,,400,71,20
+timing,clean,phone_rough,8 s or longer,kokoro,46.00000000000001,,,400,50,20
+timing,clean,phone_rough,8 s or longer,matcha_lj,25.92592592592591,,,400,27,20
+timing,clean,phone_rough,8 s or longer,pocket,54.000000000000504,,,400,66,20
+timing,clean,phone_rough,8 s or longer,vits_vctk,25.71428571428571,,,400,35,20
+timing,clean,phone_rough,8 s or longer,zipvoice,42.00000000000046,,,400,101,21
+timing,clean,phone_rough,8 s or longer,women,39.594888542257046,37.623580372172896,42.98283455734194,210,220,11
+timing,clean,phone_rough,8 s or longer,men,43.55287032070504,38.410909234253594,48.48396982291211,190,168,10
+timing,clean,phone_rough,short sentences,all systems,33.461907295200334,30.258795626142557,46.54785806957489,221,192,26
+timing,clean,phone_rough,short sentences,known systems,37.55656108597292,33.999232580788814,50.93165382780372,221,129,26
+timing,clean,phone_rough,short sentences,unheard systems,25.791855203619996,21.70072608784896,46.03582512007987,221,63,26
+timing,clean,phone_rough,short sentences,kitten,25.791855203619996,,,221,1,22
+timing,clean,phone_rough,short sentences,knnvc,51.61290322580644,,,221,31,23
+timing,clean,phone_rough,short sentences,kokoro,25.0,,,221,4,24
+timing,clean,phone_rough,short sentences,matcha_lj,8.59728506787332,,,221,2,22
+timing,clean,phone_rough,short sentences,pocket,41.37931034482764,,,221,58,25
+timing,clean,phone_rough,short sentences,vits_vctk,34.00000000000001,,,221,50,26
+timing,clean,phone_rough,short sentences,zipvoice,56.561085972850734,,,221,46,23
+timing,clean,phone_rough,short sentences,women,35.27930402930397,30.83398260134791,54.46433161332713,108,94,12
+timing,clean,phone_rough,short sentences,men,36.47222222222224,29.784032512123456,45.04166835239328,113,98,14
+timing,mix,clean,8 s or longer,all systems,35.75000000000039,30.362939563646442,39.10585185942507,400,388,21
+timing,mix,clean,8 s or longer,known systems,29.25000000000032,25.567070546384898,32.55331678971986,400,234,21
+timing,mix,clean,8 s or longer,unheard systems,40.25000000000045,34.86478320425697,47.33554825585263,400,154,20
+timing,mix,clean,8 s or longer,kitten,21.052631578947356,,,400,38,20
+timing,mix,clean,8 s or longer,knnvc,48.75000000000054,,,400,71,20
+timing,mix,clean,8 s or longer,kokoro,49.750000000000554,,,400,50,20
+timing,mix,clean,8 s or longer,matcha_lj,9.250764525993976,,,400,27,20
+timing,mix,clean,8 s or longer,pocket,43.50000000000048,,,400,66,20
+timing,mix,clean,8 s or longer,vits_vctk,14.000000000000151,,,400,35,20
+timing,mix,clean,8 s or longer,zipvoice,36.63366336633664,,,400,101,21
+timing,mix,clean,8 s or longer,women,35.46129170189326,29.515535828489504,40.27253469927827,210,220,11
+timing,mix,clean,8 s or longer,men,38.410095125520584,31.092147418735664,45.27631636871987,190,168,10
+timing,mix,clean,short sentences,all systems,33.857792302005706,30.537447032363183,45.33166038189622,221,192,26
+timing,mix,clean,short sentences,known systems,36.20419013291284,32.27359035958212,48.01604663878629,221,129,26
+timing,mix,clean,short sentences,unheard systems,28.44827586206907,24.33730158730161,48.89141414141412,221,63,26
+timing,mix,clean,short sentences,kitten,13.122171945701385,,,221,1,22
+timing,mix,clean,short sentences,knnvc,47.340425531914924,,,221,31,23
+timing,mix,clean,short sentences,kokoro,25.33936651583719,,,221,4,24
+timing,mix,clean,short sentences,matcha_lj,0.0,,,221,2,22
+timing,mix,clean,short sentences,pocket,47.11437565582377,,,221,58,25
+timing,mix,clean,short sentences,vits_vctk,34.00000000000001,,,221,50,26
+timing,mix,clean,short sentences,zipvoice,46.60633484162902,,,221,46,23
+timing,mix,clean,short sentences,women,35.286935286935226,27.324134199134225,49.40799845579259,108,94,12
+timing,mix,clean,short sentences,men,38.93805309734512,34.65096292478509,47.99200595584117,113,98,14
+timing,mix,phone_ideal,8 s or longer,all systems,32.79876458319513,28.269096793425035,38.60352702777444,400,388,21
+timing,mix,phone_ideal,8 s or longer,known systems,28.05008267426341,23.922613238659252,32.88019155030425,400,234,21
+timing,mix,phone_ideal,8 s or longer,unheard systems,38.37214247740576,31.326748471772763,45.72915330800365,400,154,20
+timing,mix,phone_ideal,8 s or longer,kitten,23.684210526315784,,,400,38,20
+timing,mix,phone_ideal,8 s or longer,knnvc,45.0000000000005,,,400,71,20
+timing,mix,phone_ideal,8 s or longer,kokoro,47.500000000000526,,,400,50,20
+timing,mix,phone_ideal,8 s or longer,matcha_lj,10.750000000000117,,,400,27,20
+timing,mix,phone_ideal,8 s or longer,pocket,42.00000000000046,,,400,66,20
+timing,mix,phone_ideal,8 s or longer,vits_vctk,12.500000000000137,,,400,35,20
+timing,mix,phone_ideal,8 s or longer,zipvoice,34.65346534653466,,,400,101,21
+timing,mix,phone_ideal,8 s or longer,women,33.80952380952388,27.31814337838428,37.79424735892128,210,220,11
+timing,mix,phone_ideal,8 s or longer,men,35.78947368421046,27.335611101054422,46.69270833333326,190,168,10
+timing,mix,phone_ideal,short sentences,all systems,45.08546319837781,33.40401911611976,57.393941932550696,221,192,26
+timing,mix,phone_ideal,short sentences,known systems,35.79663394109398,32.444402035623405,45.81650717703348,221,129,26
+timing,mix,phone_ideal,short sentences,unheard systems,62.796504369538134,29.543425324675333,75.85000536365588,221,63,26
+timing,mix,phone_ideal,short sentences,kitten,76.01809954751134,,,221,1,22
+timing,mix,phone_ideal,short sentences,knnvc,48.38709677419354,,,221,31,23
+timing,mix,phone_ideal,short sentences,kokoro,50.0,,,221,4,24
+timing,mix,phone_ideal,short sentences,matcha_lj,2.7149321266968394,,,221,2,22
+timing,mix,phone_ideal,short sentences,pocket,44.91080797481642,,,221,58,25
+timing,mix,phone_ideal,short sentences,vits_vctk,34.00000000000001,,,221,50,26
+timing,mix,phone_ideal,short sentences,zipvoice,45.701357466063406,,,221,46,23
+timing,mix,phone_ideal,short sentences,women,35.5349511599511,29.63365863651669,49.76803739087504,108,94,12
+timing,mix,phone_ideal,short sentences,men,49.500000000000014,37.33656899454313,57.59507406859535,113,98,14
+timing,mix,phone_rough,8 s or longer,all systems,39.75000000000044,37.134047069764996,42.858279864737234,400,388,21
+timing,mix,phone_rough,8 s or longer,known systems,37.20535534438757,33.33315316182277,41.42082010536294,400,234,21
+timing,mix,phone_rough,8 s or longer,unheard systems,43.562998405103805,39.32545524990335,46.8454997243323,400,154,20
+timing,mix,phone_rough,8 s or longer,kitten,31.57894736842104,,,400,38,20
+timing,mix,phone_rough,8 s or longer,knnvc,49.25000000000055,,,400,71,20
+timing,mix,phone_rough,8 s or longer,kokoro,45.2500000000005,,,400,50,20
+timing,mix,phone_rough,8 s or longer,matcha_lj,25.92592592592591,,,400,27,20
+timing,mix,phone_rough,8 s or longer,pocket,51.515151515151516,,,400,66,20
+timing,mix,phone_rough,8 s or longer,vits_vctk,21.500000000000234,,,400,35,20
+timing,mix,phone_rough,8 s or longer,zipvoice,43.250000000000476,,,400,101,21
+timing,mix,phone_rough,8 s or longer,women,39.24162442959447,36.94389243395564,42.30383041206462,210,220,11
+timing,mix,phone_rough,8 s or longer,men,42.33418840349371,37.94878480328763,47.48582961346401,190,168,10
+timing,mix,phone_rough,short sentences,all systems,35.41841521635497,32.509300998674455,45.87866769447637,221,192,26
+timing,mix,phone_rough,short sentences,known systems,36.55119214586258,32.33163960468147,47.53983091099074,221,129,26
+timing,mix,phone_rough,short sentences,unheard systems,33.90804597701157,25.48973362930072,60.96204780361759,221,63,26
+timing,mix,phone_rough,short sentences,kitten,9.954751131221741,,,221,1,22
+timing,mix,phone_rough,short sentences,knnvc,45.16129032258064,,,221,31,23
+timing,mix,phone_rough,short sentences,kokoro,50.0,,,221,4,24
+timing,mix,phone_rough,short sentences,matcha_lj,5.882352941176483,,,221,2,22
+timing,mix,phone_rough,short sentences,pocket,43.891402714932184,,,221,58,25
+timing,mix,phone_rough,short sentences,vits_vctk,38.0,,,221,50,26
+timing,mix,phone_rough,short sentences,zipvoice,47.51131221719463,,,221,46,23
+timing,mix,phone_rough,short sentences,women,45.75518042157907,36.7988782051282,51.96225561459229,108,94,12
+timing,mix,phone_rough,short sentences,men,37.16814159292034,30.994638273663032,45.59457636894883,113,98,14

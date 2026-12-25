@@ -133,9 +133,13 @@ export const PROBLEMS = {
     "No microphone",
     "The browser did not get permission to use the microphone, or there is none. Allow it in the browser’s settings, or choose a recording.",
   ],
+  no_sound: [
+    "No sound from the microphone",
+    "The microphone is on, but no sound arrives. Close other programs that use it and try again, or choose a recording.",
+  ],
   load: [
     "VoxGuard could not start",
-    "Some parts of the page did not load. Check the connection and reload the page.",
+    "Check the connection and reload the page. If that does not help, update the browser: VoxGuard needs Chrome or Edge 91, Safari 16.4, Firefox 114, or newer.",
   ],
   crash: [
     "Something broke",

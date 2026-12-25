@@ -1,0 +1,122 @@
+{
+ "lead": "We tested VoxGuard once, at the very end, on 2,622 recordings. The 28 people in them had never been part of its training. Every square stands for one recording out of 100.",
+ "kinds": {
+  "clean": {
+   "name": "Good recording",
+   "groups": [
+    {
+     "title": "Real people",
+     "truth": "real",
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI.",
+     "real": 87.7,
+     "unsure": 9.8,
+     "fake": 2.5
+    },
+    {
+     "title": "AI voices, known kinds",
+     "truth": "fake",
+     "say": "The kinds of AI voices it learned from: ZipVoice, kNN-VC, VITS and Matcha-TTS.",
+     "real": 1.3,
+     "unsure": 5.4,
+     "fake": 93.3
+    },
+    {
+     "title": "AI voices, new kinds",
+     "truth": "fake",
+     "say": "AI voices it had never heard: Pocket TTS, Kokoro and KittenTTS.",
+     "real": 5.0,
+     "unsure": 15.4,
+     "fake": 79.6
+    }
+   ]
+  },
+  "phone_ideal": {
+   "name": "Good phone line",
+   "groups": [
+    {
+     "title": "Real people",
+     "truth": "real",
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI.",
+     "real": 78.9,
+     "unsure": 13.8,
+     "fake": 7.3
+    },
+    {
+     "title": "AI voices, known kinds",
+     "truth": "fake",
+     "say": "The kinds of AI voices it learned from: ZipVoice, kNN-VC, VITS and Matcha-TTS.",
+     "real": 1.5,
+     "unsure": 7.2,
+     "fake": 91.3
+    },
+    {
+     "title": "AI voices, new kinds",
+     "truth": "fake",
+     "say": "AI voices it had never heard: Pocket TTS, Kokoro and KittenTTS.",
+     "real": 9.8,
+     "unsure": 25.3,
+     "fake": 64.9
+    }
+   ]
+  },
+  "phone_rough": {
+   "name": "Bad phone line",
+   "groups": [
+    {
+     "title": "Real people",
+     "truth": "real",
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI.",
+     "real": 64.9,
+     "unsure": 22.4,
+     "fake": 12.7
+    },
+    {
+     "title": "AI voices, known kinds",
+     "truth": "fake",
+     "say": "The kinds of AI voices it learned from: ZipVoice, kNN-VC, VITS and Matcha-TTS.",
+     "real": 3.8,
+     "unsure": 17.9,
+     "fake": 78.3
+    },
+    {
+     "title": "AI voices, new kinds",
+     "truth": "fake",
+     "say": "AI voices it had never heard: Pocket TTS, Kokoro and KittenTTS.",
+     "real": 24.6,
+     "unsure": 36.2,
+     "fake": 39.2
+    }
+   ]
+  }
+ },
+ "calls": "We also gave it 152 turns from real phone calls of 28 other people. It called none of them fake. 89 of 100 were “likely real” and 11 “not sure”.",
+ "table": {
+  "head": [
+   "Kind of recording",
+   "Known AI systems",
+   "New AI systems",
+   "All seven"
+  ],
+  "rows": [
+   [
+    "Good recording",
+    "4.7 (1.4 to 7.8)",
+    "7.5 (3.3 to 13.1)",
+    "6.5 (2.6 to 10.1)"
+   ],
+   [
+    "Good phone line",
+    "8.3 (3.1 to 13.1)",
+    "15.5 (7.1 to 25.5)",
+    "12.8 (5.5 to 18.5)"
+   ],
+   [
+    "Bad phone line",
+    "17.4 (11.0 to 23.1)",
+    "32.3 (24.0 to 39.3)",
+    "23.2 (17.3 to 30.5)"
+   ]
+  ]
+ },
+ "note": "Equal error rate in percent: the point where real and AI recordings are wrong equally often. 50 would be guessing, 0 perfect. Recordings of 8 seconds or longer. In brackets: 95% interval, from drawing the test people again 2,000 times."
+}

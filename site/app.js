@@ -226,7 +226,7 @@ function reasons(a) {
       .reverse();
   $("clues").replaceChildren();
   $("clue-note").textContent =
-    `The tall mark is this voice. The blue bar holds the middle 8 of 10 real people that we measured on the phone line.`;
+    "The tall mark is this voice. The blue bar holds the middle 8 of 10 real people that we measured on the phone line. A mark inside the bar can still point to AI, because the trees look at several clues together.";
   for (const c of [...top, ...against]) {
     const [cls, say] = toward(a.push[c]),
       li = el(
@@ -332,12 +332,21 @@ function legend() {
 
 // ---------------------------------------------------------------- playing the sound
 let ctx = null;
+function session(type) {
+  // iPhones only: without this, the silent switch also silences the web page
+  try {
+    navigator.audioSession.type = type;
+  } catch {
+    /* no such thing in other browsers */
+  }
+}
 function play(from = 0) {
   if (!S.prepared) return;
   const again = S.sound;
   halt();
   if (again && from === undefined) return;
   ctx ||= new AudioContext();
+  session("playback");
   ctx.resume();
   const phone = $("as-phone").checked && S.pieces.length === S.prepared.pieces.length,
     x = phone ? join(S.pieces.map((p) => p.phone)) : S.prepared.audio,
@@ -392,6 +401,7 @@ function join(list) {
 async function listen() {
   reset();
   let stream;
+  session("auto");
   try {
     stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
@@ -399,12 +409,24 @@ async function listen() {
   } catch {
     return problem("no_mic");
   }
-  const c = new AudioContext();
-  await c.audioWorklet.addModule(new URL("recorder.js", import.meta.url));
-  const from = c.createMediaStreamSource(stream),
-    node = new AudioWorkletNode(c, "recorder", { numberOfOutputs: 0 }),
-    M = (S.mic = { stream, c, list: [], n: 0, sent: 0, rate: c.sampleRate, level: [] });
-  from.connect(node);
+  let c, node;
+  try {
+    c = new AudioContext();
+    c.resume().catch(() => {}); // some phones start it asleep
+    await c.audioWorklet.addModule(new URL("recorder.js", import.meta.url));
+    node = new AudioWorkletNode(c, "recorder", { numberOfOutputs: 0 });
+    c.createMediaStreamSource(stream).connect(node);
+  } catch (e) {
+    console.error(e);
+    stream.getTracks().forEach((t) => t.stop());
+    return problem("no_sound");
+  }
+  const M = (S.mic = { stream, c, list: [], n: 0, sent: 0, rate: c.sampleRate, level: [] });
+  setTimeout(() => {
+    if (S.mic !== M || M.n) return;
+    stopListening(false); // five seconds and not one sample
+    problem("no_sound");
+  }, 5000);
   $("drop").hidden = $("hint").hidden = true;
   $("listen").hidden = false;
   word(
