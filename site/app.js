@@ -692,5 +692,11 @@ fetch("score.json")
   .then((r) => (r.ok ? r.json() : null))
   .then((d) => d && score(d))
   .catch(() => {});
-if ("serviceWorker" in navigator && location.protocol === "https:")
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  // works without internet; when a newer version arrives, an unused page reloads itself
+  const before = navigator.serviceWorker.controller;
   navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (before && !S.busy && !S.result && !S.mic) location.reload();
+  });
+}

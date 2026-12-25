@@ -74,9 +74,9 @@ Times are Eastern time, taken from the computer's clock. Rule 5.4: written while
 - 22:19  FINAL TEST of the software itself started.
 - 22:20-22:23  The website goes online in the team's own GitHub repository (https://github.com/dhanvinpericharla/voxguard, public, no names inside) with GitHub's free hosting: https://dhanvinpericharla.github.io/voxguard/. A small workflow unpacks every upload and publishes the folder "site".
 - 22:27  Test in a second browser engine: WebKit, the engine inside Safari and every iPhone browser. 23 of 23 checks passed: the page and the models load, the four examples run, 11 kinds of files open, 6 kinds of bad files are explained, no program errors.
-- 22:30  CORRECTION of the note of 22:06. The Kokoro example is not called "likely real". Chrome, WebKit and the test program all give the same answer: "not sure" (36% AI). The browser test had read the page too early and saw the answer of the clip before. The test program now waits for the right answer. The models were not involved.
-- 22:31  The same 23 checks in Firefox 162: all passed, with the same answers. So the page works in the three browser engines that exist: Chrome and Edge, Firefox, Safari and iPhone.
-- 22:31-22:35  Microphone tested in Firefox and WebKit too. Problem: without a working sound card the page waited forever at "Listening: 0 seconds". Fix: after five seconds without sound the page says so. The page also wakes up the sound system of phones, plays sound when an iPhone's silent switch is on, and tells people with very old browsers which version they need. Only the page changed, not the engine and not the models.
+- 22:29  CORRECTION of the note of 22:06. The Kokoro example is not called "likely real". Chrome, WebKit and the test program all give the same answer: "not sure" (36% AI). The browser test had read the page too early and saw the answer of the clip before. The test program now waits for the right answer. The models were not involved.
+- 22:30  The same 23 checks in Firefox 162: all passed, with the same answers. So the page works in the three browser engines that exist: Chrome and Edge, Firefox, Safari and iPhone.
+- 22:31-22:34  Microphone tested in Firefox and WebKit too. Problem: without a working sound card the page waited forever at "Listening: 0 seconds". Fix: after five seconds without sound the page says so. The page also wakes up the sound system of phones, plays sound when an iPhone's silent switch is on, and tells people with very old browsers which version they need. Only the page changed, not the engine and not the models.
 - 23:04  FINAL TEST of the software is done (45 minutes). It ran once, with the website's own program files: 2,676 recordings (892 in three versions) and 208 turns of the 29 callers that nobody had looked at. 54 recordings and 56 turns had less than 4 seconds of talking and were refused.
   Answers, out of 100 (likely real / not sure / likely fake):
   Good recording: real people 88/10/2, known AI systems 1/6/93, new AI systems 5/15/80.
@@ -87,4 +87,10 @@ Times are Eastern time, taken from the computer's clock. Rule 5.4: written while
   Two of the 28 test people caused 70 of the 97 false alarms.
   For comparison: the planned spectrogram model is better on good recordings (4.3 against 6.5), the software is better on phone lines (12.8 against 16.8 and 23.2 against 30.4).
   Nothing in the model was changed after this test.
-- 23:10  The numbers were put on the website (step5/score_page.py) and into the section "What it can't do".
+- 23:06  The numbers were put on the website (step5/score_page.py) and into the section "What it can't do".
+- 23:07-23:10  All browser tests once more with the finished page: Chrome 41 of 41, Firefox 23 of 23, WebKit 23 of 23.
+- 23:11-23:13  Second upload. The page with the results is online and was checked in a separate browser.
+- 23:12  The page now reloads itself when a newer version of the website arrives, as long as nobody is using it.
+- 23:16  CORRECTION of the note of 22:17. "Fewer mistakes in every comparison" is true for recordings of 8 seconds or longer. For short sentences of hidden AI systems on a bad phone line, all clues together did better than the Spectrogram model (36.7 against 44.3 errors of 100).
+- 23:17  Independent recount with new code that shares nothing with the scoring programs: all shares of "likely real", "not sure" and "likely fake" agree within 0.04 points, all 90 error rates of the planned models and all 9 of the software within 0.2 points. No person is in two groups. Every training program refuses to start if a test person or a hidden AI system is in its data.
+- 23:20  Offline test (step5/offline_test.mjs): without internet the page still opens and checks a recording. A new version replaces the old one by itself, but not while somebody is reading a result.

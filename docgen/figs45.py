@@ -148,6 +148,15 @@ def rounds():
     done(fig, "rounds", 6.2)
 
 
+def hundred(v):
+    """Whole numbers that add up to 100, rounded the same way as on the website."""
+    f = [int(x) for x in v]
+    order = sorted(range(len(v)), key=lambda i: f[i] - v[i])
+    for i in order[: 100 - sum(f)]:
+        f[i] += 1
+    return f
+
+
 def words():
     # Shows: Answers of VoxGuard: stacked bars, share of likely real, not sure and likely fake, for real people, known and new AI systems on three kinds of recordings.
     # Methods:
@@ -161,8 +170,11 @@ def words():
     for ax, (g, t) in zip(axs, G):
         for i, (v, n) in enumerate(VER.items()):
             left = 0
-            for w, c, tc in (("real", REAL, "white"), ("unsure", UN, INK), ("fake", AIC, "white")):
-                s = W[v][g][w][0]
+            for s, c, tc in zip(
+                hundred([W[v][g][w][0] for w in ("real", "unsure", "fake")]),
+                (REAL, UN, AIC),
+                ("white", INK, "white"),
+            ):
                 ax.barh(i, s, left=left, color=c, height=0.72, edgecolor="white", lw=0.8)
                 if s >= 5:
                     ax.text(
@@ -171,7 +183,7 @@ def words():
                         f"{s:.0f}",
                         ha="center",
                         va="center",
-                        color=tc if c != AIC else "white",
+                        color=tc,
                         fontsize=9,
                         fontweight="bold",
                     )
@@ -210,6 +222,7 @@ def systems():
     ax.set_yticks(range(len(L)), [SYS[s] + ("" if i < 4 else "  (new)") for i, s in enumerate(L)])
     ax.invert_yaxis()
     ax.axvline(50, color=MUTE, lw=1, ls=(0, (4, 3)))
+    ax.text(49.2, len(L) - 1, "guessing", color=MUTE, fontsize=8, ha="right", va="center")
     ax.set_xlim(-1.5, 55)
     ax.set_xlabel("Error (EER, %)")
     ax.grid(axis="x", color="#E8ECEF", lw=0.8)
