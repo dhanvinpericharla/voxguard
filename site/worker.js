@@ -17,7 +17,13 @@ async function get(path, kind) {
 }
 
 // ---------------------------------------------------------------- the trained ear is big, so its download shows how far it is
-async function download(info) {
+/** Is this really the ear of this version? A browser can still hold an older one of the same size. */
+async function isRight(bytes, info) {
+  if (!self.crypto?.subtle) return true; // browsers offer the fingerprint only on secure pages
+  const h = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+  return [...h].map((x) => x.toString(16).padStart(2, "0")).join("") === info.sha256;
+}
+async function download(info, fresh = false) {
   const all = new Uint8Array(info.bytes),
     done = info.files.map(() => 0);
   let last = 0;
@@ -30,7 +36,7 @@ async function download(info) {
   const part = async (f, i, at) => {
     for (let again = 0; ; again++) {
       try {
-        const r = await fetch(here(f.name));
+        const r = await fetch(here(f.name), fresh ? { cache: "reload" } : {});
         if (!r.ok) throw new Error(f.name + " " + r.status);
         const reader = r.body.getReader();
         let k = 0;
@@ -112,7 +118,11 @@ async function onChip(bytes, info, sure) {
   return Promise.race([check(), late]);
 }
 async function openEar(info) {
-  const bytes = await download(info);
+  let bytes = await download(info);
+  if (!(await isRight(bytes, info))) {
+    bytes = await download(info, true); // an older ear was kept somewhere: get the new one from the website itself
+    if (!(await isRight(bytes, info))) throw new Error("the ear does not belong to this version");
+  }
   postMessage({ type: "loading", done: info.bytes, all: info.bytes });
   const wish = new URLSearchParams(self.location.search).get("ear"); // for tests: ?ear=cpu or ?ear=gpu
   let ear = null;
