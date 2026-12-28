@@ -25,6 +25,7 @@ jobs:
             cat upload.zip.* > /tmp/upload.zip
             rm upload.zip.*
             unzip -o -q /tmp/upload.zip -d .
+            if [ -f ear_change.xz ]; then python3 docgen/apply_change.py; fi
             if [ -f remove.txt ]; then
               while read -r f; do git rm -r -q --ignore-unmatch "$f"; done < remove.txt
               rm -f remove.txt
