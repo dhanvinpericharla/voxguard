@@ -7,7 +7,7 @@ import { measure, CLUES as FIRST } from "./clues.js";
 import { moreClues, MORE } from "./more_clues.js";
 import { cleanUp, phoneCopy } from "./phone.js";
 import { melPicture, BANDS } from "./picture.js";
-import { Forest, sigmoid, logit } from "./models.js";
+import { Forest, chance, logit } from "./models.js";
 import { pieces } from "./pieces.js";
 
 /** The clues in five groups. The three breath clues of version 2 now have a group of their own. */
@@ -83,7 +83,6 @@ export class VoxGuard {
       f = m.forest[0] * logit(Math.min(1 - 1e-4, Math.max(1e-4, tree.p))) + m.forest[1],
       ear = (v) => m.ear[0] * v + m.ear[1],
       e = ear(heard.value),
-      { a: ka, b: kb } = this.model.calibrate,
       { M, T } = melPicture(x);
     return {
       from: a,
@@ -95,17 +94,16 @@ export class VoxGuard {
       forest: f,
       ear: e,
       value: m.share * f + (1 - m.share) * e,
-      moments: heard.moments.map((v) => sigmoid(ka * ear(v) + kb)),
+      moments: heard.moments.map((v) => chance(this.model.calibrate, ear(v))),
       picture: { M, bands: BANDS, n: T },
     };
   }
 
   /** The recording's value is the average over its pieces. */
   answer(ready, list) {
-    const { a, b } = this.model.calibrate,
-      { fake, real } = this.model.limits,
+    const { fake, real } = this.model.limits,
       say = (z) => {
-        const p = sigmoid(a * z + b);
+        const p = chance(this.model.calibrate, z);
         return { p, word: p >= fake ? "fake" : p <= real ? "real" : "unsure" };
       },
       avg = (k) => average(list, (q) => q[k]),

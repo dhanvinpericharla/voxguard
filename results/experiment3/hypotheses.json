@@ -1,0 +1,176 @@
+{
+ "H4": {
+  "clean": {
+   "version_4": {
+    "value": 2.83,
+    "low": 1.31,
+    "high": 4.43
+   },
+   "version_3": {
+    "value": 6.95,
+    "low": 3.81,
+    "high": 9.57
+   },
+   "better_by": {
+    "value": 4.12,
+    "low": 1.51,
+    "high": 6.57
+   }
+  },
+  "replay": {
+   "version_4": {
+    "value": 10.94,
+    "low": 7.66,
+    "high": 14.4
+   },
+   "version_3": {
+    "value": 14.78,
+    "low": 10.69,
+    "high": 18.27
+   },
+   "better_by": {
+    "value": 3.83,
+    "low": 0.44,
+    "high": 6.85
+   }
+  },
+  "noisy": {
+   "version_4": {
+    "value": 14.02,
+    "low": 10.0,
+    "high": 18.25
+   },
+   "version_3": {
+    "value": 16.46,
+    "low": 12.65,
+    "high": 20.7
+   },
+   "better_by": {
+    "value": 2.44,
+    "low": -0.74,
+    "high": 6.46
+   }
+  },
+  "phone_good": {
+   "version_4": {
+    "value": 6.04,
+    "low": 3.47,
+    "high": 8.6
+   },
+   "version_3": {
+    "value": 8.64,
+    "low": 5.55,
+    "high": 11.99
+   },
+   "better_by": {
+    "value": 2.6,
+    "low": 0.23,
+    "high": 5.73
+   }
+  },
+  "phone_bad": {
+   "version_4": {
+    "value": 11.84,
+    "low": 8.82,
+    "high": 16.23
+   },
+   "version_3": {
+    "value": 13.48,
+    "low": 9.42,
+    "high": 17.92
+   },
+   "better_by": {
+    "value": 1.64,
+    "low": -2.51,
+    "high": 4.9
+   }
+  },
+  "average": {
+   "version_4": {
+    "value": 9.13,
+    "low": 7.1,
+    "high": 11.47
+   },
+   "version_3": {
+    "value": 12.06,
+    "low": 9.21,
+    "high": 14.73
+   },
+   "better_by": {
+    "value": 2.93,
+    "low": 1.07,
+    "high": 4.59
+   }
+  },
+  "supported": true
+ },
+ "H5": {
+  "version_4": {
+   "value": 81.11,
+   "low": 71.3,
+   "high": 90.14
+  },
+  "version_3": {
+   "value": 70.39,
+   "low": 56.06,
+   "high": 83.94
+  },
+  "more_caught": {
+   "value": 10.72,
+   "low": 2.68,
+   "high": 20.03
+  },
+  "supported": true
+ },
+ "H1": {
+  "phone_error": {
+   "all clues": {
+    "value": 23.65,
+    "low": 19.25,
+    "high": 27.69
+   },
+   "frequency": {
+    "value": 29.61,
+    "low": 25.43,
+    "high": 33.89
+   },
+   "pitch": {
+    "value": 26.39,
+    "low": 22.09,
+    "high": 30.42
+   },
+   "timing": {
+    "value": 39.3,
+    "low": 34.47,
+    "high": 44.49
+   },
+   "breath": {
+    "value": 49.3,
+    "low": 47.04,
+    "high": 51.41
+   },
+   "background": {
+    "value": 39.97,
+    "low": 35.4,
+    "high": 44.23
+   },
+   "version 4": {
+    "value": 8.94,
+    "low": 6.65,
+    "high": 11.87
+   },
+   "trained ear alone": {
+    "value": 8.99,
+    "low": 6.73,
+    "high": 12.06
+   }
+  },
+  "best_single_group": "pitch",
+  "lead_of_all_clues": {
+   "value": 2.74,
+   "low": -1.38,
+   "high": 7.28
+  },
+  "supported": false
+ }
+}

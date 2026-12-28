@@ -1,0 +1,13 @@
+age_group,sound,recordings,people,real,unsure,fake,average_chance_of_ai
+19 to 37 years,clean,48,24,48,0,0,2.0
+19 to 37 years,file,11,10,11,0,0,2.7
+19 to 37 years,mic,19,17,18,1,0,6.7
+19 to 37 years,replay,18,16,16,0,2,15.3
+19 to 37 years,phone_good,48,24,47,1,0,4.9
+19 to 37 years,phone_bad,45,24,40,4,1,10.4
+6 to 15 years,clean,70,36,69,1,0,4.6
+6 to 15 years,file,22,17,20,2,0,9.1
+6 to 15 years,mic,21,18,18,3,0,12.0
+6 to 15 years,replay,27,21,26,1,0,10.5
+6 to 15 years,phone_good,65,34,57,2,6,11.6
+6 to 15 years,phone_bad,58,33,48,8,2,18.1

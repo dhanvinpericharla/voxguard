@@ -12,7 +12,7 @@ const $ = (id) => document.getElementById(id),
 const S = {
   id: 0,
   human: null,
-  limits: { fake: 0.65, real: 0.35 },
+  limits: { fake: 0.6, real: 0.25 },
   name: "",
   result: null,
   prepared: null,
@@ -673,13 +673,17 @@ fetch("examples/examples.json")
           el("small", { textContent: x.about }),
         );
         b.onclick = async () => {
+          reset();
+          const id = S.id;
+          working(0.01, "Getting the example");
+          word("none", "Listening", x.name, "This takes a few seconds.");
           try {
             const r = await fetch("examples/" + x.file);
             if (!r.ok) throw 0;
-            open(await r.blob(), x.name, x.truth);
+            const sound = await r.blob();
+            if (id === S.id) open(sound, x.name, x.truth);
           } catch {
-            reset();
-            problem("load");
+            if (id === S.id) problem("load");
           }
         };
         return el("li", {}, b);

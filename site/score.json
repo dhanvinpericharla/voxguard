@@ -1,5 +1,5 @@
 {
- "lead": "We tested this version once, at the very end, on 752 recordings of 560 real people and 756 recordings of AI voices: 491 from services that it knows and 265 from a new collection of 48 open AI models. None of these recordings had been part of its training. Every square stands for one recording out of 100.",
+ "lead": "We tested this version once, at the very end, on 338 recordings of 224 real people and 476 recordings of AI voices: 237 from services that it knows, 134 from websites and programs that were new to it, and 105 copies of real people. None of these recordings had been part of its training. Every square stands for one recording out of 100.",
  "kinds": {
   "clean": {
    "name": "Original file",
@@ -7,113 +7,34 @@
     {
      "title": "Real people",
      "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 752 recordings.",
-     "real": 97.0,
-     "unsure": 2.3,
-     "fake": 0.7
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 336 recordings.",
+     "real": 95.9,
+     "unsure": 2.8,
+     "fake": 1.3
     },
     {
      "title": "AI voices, known services",
      "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 491 recordings.",
-     "real": 1.3,
-     "unsure": 1.5,
-     "fake": 97.2
+     "say": "Ready-made voices of services it knows, such as ElevenLabs, Cartesia, Fish Audio, Gemini, OpenAI and MiniMax. New recordings from other people. 228 recordings.",
+     "real": 1.2,
+     "unsure": 2.9,
+     "fake": 95.9
     },
     {
-     "title": "AI voices, new collection",
+     "title": "AI voices, new to it",
      "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 265 recordings.",
+     "say": "Ready-made voices of paid websites and open programs that it had never practiced with. 134 recordings.",
      "real": 0.0,
-     "unsure": 1.2,
-     "fake": 98.8
-    }
-   ]
-  },
-  "file": {
-   "name": "Compressed file",
-   "groups": [
-    {
-     "title": "Real people",
-     "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 239 recordings.",
-     "real": 93.2,
-     "unsure": 4.6,
-     "fake": 2.2
+     "unsure": 6.7,
+     "fake": 93.3
     },
     {
-     "title": "AI voices, known services",
+     "title": "Copies of real people",
      "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 171 recordings.",
-     "real": 4.0,
-     "unsure": 1.2,
-     "fake": 94.8
-    },
-    {
-     "title": "AI voices, new collection",
-     "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 92 recordings.",
-     "real": 1.2,
-     "unsure": 0.0,
-     "fake": 98.7
-    }
-   ]
-  },
-  "mic": {
-   "name": "Microphone in a room",
-   "groups": [
-    {
-     "title": "Real people",
-     "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 258 recordings.",
-     "real": 88.4,
-     "unsure": 7.8,
-     "fake": 3.9
-    },
-    {
-     "title": "AI voices, known services",
-     "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 153 recordings.",
-     "real": 3.8,
-     "unsure": 6.4,
-     "fake": 89.8
-    },
-    {
-     "title": "AI voices, new collection",
-     "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 80 recordings.",
-     "real": 0.5,
-     "unsure": 2.6,
-     "fake": 96.8
-    }
-   ]
-  },
-  "replay": {
-   "name": "Played by a loudspeaker",
-   "groups": [
-    {
-     "title": "Real people",
-     "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 260 recordings.",
-     "real": 91.9,
-     "unsure": 1.9,
-     "fake": 6.2
-    },
-    {
-     "title": "AI voices, known services",
-     "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 167 recordings.",
-     "real": 3.8,
-     "unsure": 4.1,
-     "fake": 92.0
-    },
-    {
-     "title": "AI voices, new collection",
-     "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 93 recordings.",
-     "real": 1.2,
-     "unsure": 5.0,
-     "fake": 93.7
+     "say": "A website or program copied a real person’s voice. Most of these websites and programs were new to it. 105 recordings.",
+     "real": 2.5,
+     "unsure": 10.5,
+     "fake": 87.0
     }
    ]
   },
@@ -123,26 +44,34 @@
     {
      "title": "Real people",
      "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 710 recordings.",
-     "real": 92.9,
-     "unsure": 4.6,
-     "fake": 2.5
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 292 recordings.",
+     "real": 89.9,
+     "unsure": 6.5,
+     "fake": 3.6
     },
     {
      "title": "AI voices, known services",
      "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 487 recordings.",
-     "real": 2.7,
-     "unsure": 1.0,
-     "fake": 96.2
+     "say": "Ready-made voices of services it knows, such as ElevenLabs, Cartesia, Fish Audio, Gemini, OpenAI and MiniMax. New recordings from other people. 203 recordings.",
+     "real": 0.4,
+     "unsure": 6.7,
+     "fake": 92.9
     },
     {
-     "title": "AI voices, new collection",
+     "title": "AI voices, new to it",
      "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 259 recordings.",
-     "real": 0.0,
-     "unsure": 0.0,
-     "fake": 100.0
+     "say": "Ready-made voices of paid websites and open programs that it had never practiced with. 132 recordings.",
+     "real": 0.5,
+     "unsure": 9.3,
+     "fake": 90.1
+    },
+    {
+     "title": "Copies of real people",
+     "truth": "fake",
+     "say": "A website or program copied a real person’s voice. Most of these websites and programs were new to it. 103 recordings.",
+     "real": 3.7,
+     "unsure": 10.7,
+     "fake": 85.7
     }
    ]
   },
@@ -152,76 +81,158 @@
     {
      "title": "Real people",
      "truth": "real",
-     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 653 recordings.",
-     "real": 83.5,
-     "unsure": 8.4,
-     "fake": 8.1
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 294 recordings.",
+     "real": 83.9,
+     "unsure": 8.6,
+     "fake": 7.5
     },
     {
      "title": "AI voices, known services",
      "truth": "fake",
-     "say": "New recordings of services it knows, such as ElevenLabs, OpenAI, Google, Microsoft, Qwen and Kokoro. 483 recordings.",
-     "real": 4.5,
-     "unsure": 4.0,
-     "fake": 91.5
+     "say": "Ready-made voices of services it knows, such as ElevenLabs, Cartesia, Fish Audio, Gemini, OpenAI and MiniMax. New recordings from other people. 193 recordings.",
+     "real": 5.1,
+     "unsure": 10.2,
+     "fake": 84.7
     },
     {
-     "title": "AI voices, new collection",
+     "title": "AI voices, new to it",
      "truth": "fake",
-     "say": "A collection of 48 open AI models that it had never met. 29 of the models were completely new to it. 247 recordings.",
-     "real": 2.9,
-     "unsure": 3.5,
-     "fake": 93.6
+     "say": "Ready-made voices of paid websites and open programs that it had never practiced with. 130 recordings.",
+     "real": 11.3,
+     "unsure": 14.0,
+     "fake": 74.8
+    },
+    {
+     "title": "Copies of real people",
+     "truth": "fake",
+     "say": "A website or program copied a real person’s voice. Most of these websites and programs were new to it. 100 recordings.",
+     "real": 10.7,
+     "unsure": 18.7,
+     "fake": 70.7
+    }
+   ]
+  },
+  "replay": {
+   "name": "Played by a loudspeaker",
+   "groups": [
+    {
+     "title": "Real people",
+     "truth": "real",
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 334 recordings.",
+     "real": 85.9,
+     "unsure": 11.6,
+     "fake": 2.6
+    },
+    {
+     "title": "AI voices, known services",
+     "truth": "fake",
+     "say": "Ready-made voices of services it knows, such as ElevenLabs, Cartesia, Fish Audio, Gemini, OpenAI and MiniMax. New recordings from other people. 225 recordings.",
+     "real": 4.5,
+     "unsure": 11.0,
+     "fake": 84.5
+    },
+    {
+     "title": "AI voices, new to it",
+     "truth": "fake",
+     "say": "Ready-made voices of paid websites and open programs that it had never practiced with. 134 recordings.",
+     "real": 4.8,
+     "unsure": 11.9,
+     "fake": 83.3
+    },
+    {
+     "title": "Copies of real people",
+     "truth": "fake",
+     "say": "A website or program copied a real person’s voice. Most of these websites and programs were new to it. 105 recordings.",
+     "real": 16.2,
+     "unsure": 18.5,
+     "fake": 65.3
+    }
+   ]
+  },
+  "noisy": {
+   "name": "In a loud place",
+   "groups": [
+    {
+     "title": "Real people",
+     "truth": "real",
+     "say": "Every “likely fake” here is a false alarm: a real person taken for AI. 333 recordings.",
+     "real": 83.9,
+     "unsure": 10.6,
+     "fake": 5.6
+    },
+    {
+     "title": "AI voices, known services",
+     "truth": "fake",
+     "say": "Ready-made voices of services it knows, such as ElevenLabs, Cartesia, Fish Audio, Gemini, OpenAI and MiniMax. New recordings from other people. 225 recordings.",
+     "real": 8.3,
+     "unsure": 11.4,
+     "fake": 80.2
+    },
+    {
+     "title": "AI voices, new to it",
+     "truth": "fake",
+     "say": "Ready-made voices of paid websites and open programs that it had never practiced with. 134 recordings.",
+     "real": 8.9,
+     "unsure": 21.4,
+     "fake": 69.7
+    },
+    {
+     "title": "Copies of real people",
+     "truth": "fake",
+     "say": "A website or program copied a real person’s voice. Most of these websites and programs were new to it. 105 recordings.",
+     "real": 18.2,
+     "unsure": 17.7,
+     "fake": 64.2
     }
    ]
   }
  },
- "calls": "The older version 2 checked 257 of the same AI recordings and 260 of the same real ones. In the original files it called 33 of 100 AI voices “likely fake”. This version caught 99.",
+ "calls": "The older version 3 checked exactly the same recordings. In original files it caught 62 of 100 copies of real people and called 27 of them human. This version caught 87 and called 3 human.",
  "table": {
   "head": [
    "Kind of recording",
    "Known services",
-   "New collection",
-   "All"
+   "Copies of real people",
+   "All AI voices",
+   "All, older version 3"
   ],
   "rows": [
    [
     "Original file",
-    "2.2 (1.0 to 3.2)",
-    "1.0 (0.1 to 1.6)",
-    "1.0 (0.5 to 1.6)"
-   ],
-   [
-    "Compressed file",
-    "4.6 (2.3 to 7.2)",
-    "1.2 (0.0 to 2.4)",
-    "1.9 (0.9 to 3.2)"
-   ],
-   [
-    "Microphone in a room",
-    "6.8 (4.1 to 9.8)",
-    "3.3 (0.8 to 5.6)",
-    "3.9 (2.0 to 6.4)"
-   ],
-   [
-    "Played by a loudspeaker",
-    "6.4 (4.4 to 8.9)",
-    "6.3 (3.5 to 8.5)",
-    "6.4 (4.0 to 8.5)"
+    "2.4 (0.1 to 4.6)",
+    "3.0 (1.2 to 5.2)",
+    "2.8 (1.3 to 4.4)",
+    "7.0 (3.8 to 9.6)"
    ],
    [
     "Good phone line",
-    "3.5 (2.2 to 4.8)",
-    "0.8 (0.3 to 1.5)",
-    "1.2 (0.7 to 1.9)"
+    "4.1 (1.7 to 7.0)",
+    "7.7 (3.5 to 11.6)",
+    "6.0 (3.5 to 8.6)",
+    "8.6 (5.5 to 12.0)"
    ],
    [
     "Bad phone line",
-    "8.3 (6.5 to 10.0)",
-    "7.2 (5.7 to 9.5)",
-    "7.2 (5.9 to 9.4)"
+    "10.7 (5.8 to 16.6)",
+    "12.3 (8.5 to 20.0)",
+    "11.8 (8.8 to 16.2)",
+    "13.5 (9.4 to 17.9)"
+   ],
+   [
+    "Played by a loudspeaker",
+    "8.5 (3.3 to 12.8)",
+    "14.3 (9.8 to 20.8)",
+    "10.9 (7.7 to 14.4)",
+    "14.8 (10.7 to 18.3)"
+   ],
+   [
+    "In a loud place",
+    "11.5 (6.1 to 17.4)",
+    "18.2 (9.6 to 25.2)",
+    "14.0 (10.0 to 18.2)",
+    "16.5 (12.7 to 20.7)"
    ]
   ]
  },
- "note": "Equal error rate in percent: the point where real and AI recordings are wrong equally often. 50 would be guessing, 0 perfect. Every AI system and every collection of real people counts the same. In brackets: 95% interval, from drawing the people and the AI voices again 2,000 times. The phone lines, the microphone and the loudspeaker are made by a computer."
+ "note": "Equal error rate in percent: the point where real and AI recordings are wrong equally often. 50 would be guessing, 0 perfect. Every AI collection, website and program and every real person counts the same. In brackets: 95% interval, from drawing the people and the AI voices again 2,000 times. The phone lines, the loudspeaker and the loud places are made by a computer."
 }

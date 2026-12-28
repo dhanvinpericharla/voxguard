@@ -1,0 +1,186 @@
+label,part,collection,sound,recordings,voices,v4_real,v4_unsure,v4_fake,v3_real,v3_unsure,v3_fake,v4_chance,v3_chance
+0,real people,cv_mini,clean,144,144,95.1,3.5,1.4,97.2,0.0,2.8,7.5,5.2
+0,real people,cv_mini,noisy,141,141,84.4,10.6,5.0,87.9,6.4,5.7,15.5,12.3
+0,real people,cv_mini,phone_bad,124,124,82.3,8.1,9.7,87.9,5.6,6.5,16.0,14.6
+0,real people,cv_mini,phone_good,130,130,90.8,5.4,3.8,93.8,3.1,3.1,10.0,7.9
+0,real people,cv_mini,replay,142,142,88.7,9.2,2.1,90.1,4.2,5.6,11.4,10.3
+0,real people,cv_official,clean,7,7,100.0,0.0,0.0,100.0,0.0,0.0,4.2,1.1
+0,real people,cv_official,noisy,7,7,100.0,0.0,0.0,100.0,0.0,0.0,6.3,7.8
+0,real people,cv_official,phone_bad,7,7,71.4,28.6,0.0,71.4,14.3,14.3,18.2,28.6
+0,real people,cv_official,phone_good,7,7,100.0,0.0,0.0,100.0,0.0,0.0,4.3,2.9
+0,real people,cv_official,replay,7,7,100.0,0.0,0.0,100.0,0.0,0.0,4.9,3.8
+0,real people,cv_thales,clean,1,1,100.0,0.0,0.0,100.0,0.0,0.0,3.8,1.2
+0,real people,cv_thales,noisy,1,1,100.0,0.0,0.0,100.0,0.0,0.0,4.9,0.7
+0,real people,cv_thales,phone_bad,1,1,100.0,0.0,0.0,100.0,0.0,0.0,4.9,4.1
+0,real people,cv_thales,phone_good,1,1,100.0,0.0,0.0,100.0,0.0,0.0,4.3,2.6
+0,real people,cv_thales,replay,1,1,100.0,0.0,0.0,100.0,0.0,0.0,5.8,2.1
+0,real people,dendi,clean,40,2,100.0,0.0,0.0,100.0,0.0,0.0,5.0,1.9
+0,real people,dendi,noisy,40,2,100.0,0.0,0.0,97.5,2.5,0.0,8.3,5.4
+0,real people,dendi,phone_bad,38,2,94.7,5.3,0.0,94.7,5.3,0.0,8.4,8.7
+0,real people,dendi,phone_good,39,2,100.0,0.0,0.0,100.0,0.0,0.0,5.2,3.4
+0,real people,dendi,replay,40,2,100.0,0.0,0.0,100.0,0.0,0.0,7.1,3.4
+0,real people,digits_mnist,clean,60,60,100.0,0.0,0.0,100.0,0.0,0.0,6.9,4.1
+0,real people,digits_mnist,noisy,60,60,83.3,10.0,6.7,85.0,8.3,6.7,15.9,17.2
+0,real people,digits_mnist,phone_bad,46,46,95.7,4.3,0.0,89.1,8.7,2.2,11.8,13.6
+0,real people,digits_mnist,phone_good,36,36,91.7,8.3,0.0,97.2,2.8,0.0,9.9,6.0
+0,real people,digits_mnist,replay,60,60,81.7,16.7,1.7,88.3,6.7,5.0,14.0,15.4
+0,real people,fs_callie,clean,15,1,33.3,46.7,20.0,0.0,13.3,86.7,38.0,80.8
+0,real people,fs_callie,noisy,15,1,13.3,40.0,46.7,6.7,6.7,86.7,52.9,85.3
+0,real people,fs_callie,phone_bad,15,1,26.7,33.3,40.0,0.0,0.0,100.0,50.4,91.1
+0,real people,fs_callie,phone_good,15,1,46.7,33.3,20.0,0.0,0.0,100.0,40.1,91.9
+0,real people,fs_callie,replay,15,1,13.3,20.0,66.7,0.0,6.7,93.3,61.9,92.8
+0,real people,fs_jakob,clean,15,1,100.0,0.0,0.0,100.0,0.0,0.0,7.0,2.3
+0,real people,fs_jakob,noisy,15,1,46.7,40.0,13.3,86.7,6.7,6.7,30.0,19.9
+0,real people,fs_jakob,phone_bad,15,1,93.3,6.7,0.0,100.0,0.0,0.0,13.4,9.0
+0,real people,fs_jakob,phone_good,14,1,92.9,7.1,0.0,100.0,0.0,0.0,10.9,6.0
+0,real people,fs_jakob,replay,15,1,60.0,33.3,6.7,86.7,6.7,6.7,23.8,15.3
+0,real people,fs_june,clean,15,1,46.7,46.7,6.7,13.3,20.0,66.7,28.1,69.7
+0,real people,fs_june,noisy,15,1,46.7,40.0,13.3,20.0,13.3,66.7,32.7,67.0
+0,real people,fs_june,phone_bad,15,1,6.7,33.3,60.0,0.0,6.7,93.3,62.4,90.7
+0,real people,fs_june,phone_good,15,1,20.0,20.0,60.0,0.0,6.7,93.3,61.9,93.9
+0,real people,fs_june,replay,15,1,26.7,60.0,13.3,0.0,13.3,86.7,36.4,78.2
+0,real people,fs_vika,clean,15,1,60.0,20.0,20.0,13.3,33.3,53.3,34.8,63.4
+0,real people,fs_vika,noisy,15,1,20.0,53.3,26.7,6.7,20.0,73.3,45.0,73.9
+0,real people,fs_vika,phone_bad,15,1,20.0,26.7,53.3,0.0,0.0,100.0,54.7,89.3
+0,real people,fs_vika,phone_good,15,1,60.0,26.7,13.3,0.0,20.0,80.0,32.2,81.0
+0,real people,fs_vika,replay,15,1,40.0,46.7,13.3,13.3,33.3,53.3,37.0,63.1
+0,real people,game_0ad,clean,24,4,87.5,4.2,8.3,95.8,4.2,0.0,16.1,9.7
+0,real people,game_0ad,noisy,24,4,87.5,8.3,4.2,87.5,12.5,0.0,14.9,11.2
+0,real people,game_0ad,phone_bad,18,4,61.1,27.8,11.1,66.7,22.2,11.1,25.0,22.4
+0,real people,game_0ad,phone_good,20,4,60.0,25.0,15.0,75.0,20.0,5.0,27.6,20.3
+0,real people,game_0ad,replay,24,4,66.7,16.7,16.7,75.0,20.8,4.2,23.4,18.9
+1,copies,copies_thales,clean,8,2,12.5,12.5,75.0,12.5,12.5,75.0,70.8,77.7
+1,copies,copies_thales,noisy,8,2,87.5,0.0,12.5,87.5,12.5,0.0,18.6,15.3
+1,copies,copies_thales,phone_bad,6,2,66.7,16.7,16.7,66.7,16.7,16.7,26.0,36.1
+1,copies,copies_thales,phone_good,6,2,16.7,16.7,66.7,0.0,33.3,66.7,69.0,75.8
+1,copies,copies_thales,replay,8,2,37.5,0.0,62.5,50.0,0.0,50.0,56.2,47.7
+1,copies,copy_varyvoda,clean,24,19,0.0,0.0,100.0,0.0,12.5,87.5,93.6,86.9
+1,copies,copy_varyvoda,noisy,24,19,0.0,8.3,91.7,8.3,16.7,75.0,85.4,75.6
+1,copies,copy_varyvoda,phone_bad,24,19,0.0,0.0,100.0,0.0,4.2,95.8,90.4,90.5
+1,copies,copy_varyvoda,phone_good,24,19,0.0,0.0,100.0,0.0,4.2,95.8,94.7,92.0
+1,copies,copy_varyvoda,replay,24,19,0.0,4.2,95.8,4.2,8.3,87.5,87.4,84.1
+1,copies,locked_open_copy,clean,25,10,0.0,0.0,100.0,0.0,0.0,100.0,93.3,98.4
+1,copies,locked_open_copy,noisy,25,10,0.0,8.0,92.0,8.0,8.0,84.0,83.8,83.3
+1,copies,locked_open_copy,phone_bad,24,10,0.0,4.2,95.8,0.0,0.0,100.0,89.7,94.9
+1,copies,locked_open_copy,phone_good,25,10,0.0,4.0,96.0,0.0,0.0,100.0,92.2,98.5
+1,copies,locked_open_copy,replay,25,10,4.0,0.0,96.0,0.0,0.0,100.0,89.5,96.1
+1,copies,locked_paid_copy,clean,48,13,4.2,20.8,75.0,52.1,20.8,27.1,73.3,42.7
+1,copies,locked_paid_copy,noisy,48,13,29.2,27.1,43.8,50.0,20.8,29.2,48.9,42.7
+1,copies,locked_paid_copy,phone_bad,46,13,17.4,32.6,50.0,17.4,21.7,60.9,57.0,66.1
+1,copies,locked_paid_copy,phone_good,48,13,6.2,16.7,77.1,25.0,29.2,45.8,72.2,59.2
+1,copies,locked_paid_copy,replay,48,13,25.0,37.5,37.5,64.6,6.2,29.2,46.6,38.5
+1,known services,cartesia_skyline,clean,15,7,0.0,0.0,100.0,0.0,0.0,100.0,87.2,90.5
+1,known services,cartesia_skyline,noisy,14,7,28.6,50.0,21.4,35.7,50.0,14.3,42.1,42.3
+1,known services,cartesia_skyline,phone_bad,13,7,0.0,38.5,61.5,30.8,7.7,61.5,65.4,64.9
+1,known services,cartesia_skyline,phone_good,15,7,0.0,13.3,86.7,6.7,13.3,80.0,83.5,80.4
+1,known services,cartesia_skyline,replay,15,7,13.3,20.0,66.7,40.0,26.7,33.3,62.9,51.3
+1,known services,e3_hokkaido,clean,14,14,21.4,21.4,57.1,21.4,21.4,57.1,56.7,62.5
+1,known services,e3_hokkaido,noisy,14,14,57.1,21.4,21.4,57.1,28.6,14.3,32.5,34.3
+1,known services,e3_hokkaido,phone_bad,8,8,12.5,25.0,62.5,12.5,25.0,62.5,54.0,65.9
+1,known services,e3_hokkaido,phone_good,12,12,0.0,25.0,75.0,0.0,0.0,100.0,69.1,84.1
+1,known services,e3_hokkaido,replay,15,15,33.3,53.3,13.3,20.0,33.3,46.7,39.1,57.7
+1,known services,e3_verdict,clean,16,8,0.0,0.0,100.0,0.0,0.0,100.0,94.8,99.2
+1,known services,e3_verdict,noisy,16,8,6.2,0.0,93.8,0.0,6.2,93.8,81.2,92.5
+1,known services,e3_verdict,phone_bad,16,8,0.0,0.0,100.0,0.0,0.0,100.0,89.2,95.3
+1,known services,e3_verdict,phone_good,16,8,0.0,0.0,100.0,0.0,0.0,100.0,94.6,98.7
+1,known services,e3_verdict,replay,16,8,0.0,0.0,100.0,0.0,0.0,100.0,91.0,97.9
+1,known services,e3_videokit,clean,10,3,0.0,0.0,100.0,0.0,0.0,100.0,92.6,97.0
+1,known services,e3_videokit,noisy,11,3,0.0,0.0,100.0,0.0,9.1,90.9,87.0,91.3
+1,known services,e3_videokit,phone_bad,10,3,0.0,10.0,90.0,0.0,10.0,90.0,84.7,89.6
+1,known services,e3_videokit,phone_good,9,3,0.0,0.0,100.0,0.0,0.0,100.0,91.7,95.9
+1,known services,e3_videokit,replay,10,3,10.0,10.0,80.0,0.0,20.0,80.0,76.4,83.9
+1,known services,em_bayeux,clean,8,2,0.0,25.0,75.0,25.0,37.5,37.5,70.7,55.6
+1,known services,em_bayeux,noisy,8,2,37.5,37.5,25.0,50.0,12.5,37.5,45.6,43.8
+1,known services,em_bayeux,phone_bad,7,2,42.9,28.6,28.6,57.1,0.0,42.9,42.6,46.7
+1,known services,em_bayeux,phone_good,8,2,0.0,50.0,50.0,37.5,37.5,25.0,65.8,50.5
+1,known services,em_bayeux,replay,8,2,25.0,62.5,12.5,50.0,37.5,12.5,38.2,34.9
+1,known services,ex_maude,clean,16,13,0.0,0.0,100.0,0.0,0.0,100.0,95.2,98.9
+1,known services,ex_maude,noisy,16,13,0.0,0.0,100.0,0.0,6.2,93.8,91.8,92.1
+1,known services,ex_maude,phone_bad,16,13,0.0,6.2,93.8,0.0,12.5,87.5,90.0,88.5
+1,known services,ex_maude,phone_good,16,13,0.0,0.0,100.0,0.0,0.0,100.0,95.3,95.6
+1,known services,ex_maude,replay,16,13,0.0,0.0,100.0,0.0,6.2,93.8,93.4,94.6
+1,known services,ex_ollie,clean,16,16,0.0,0.0,100.0,0.0,0.0,100.0,93.7,97.1
+1,known services,ex_ollie,noisy,14,14,14.3,28.6,57.1,35.7,21.4,42.9,63.2,56.6
+1,known services,ex_ollie,phone_bad,12,12,16.7,25.0,58.3,58.3,16.7,25.0,59.5,40.6
+1,known services,ex_ollie,phone_good,15,15,6.7,6.7,86.7,20.0,6.7,73.3,80.5,70.8
+1,known services,ex_ollie,replay,13,13,0.0,0.0,100.0,7.7,15.4,76.9,89.7,82.4
+1,known services,ex_wersagt,clean,15,15,0.0,0.0,100.0,0.0,0.0,100.0,94.2,98.0
+1,known services,ex_wersagt,noisy,15,15,0.0,0.0,100.0,0.0,6.7,93.3,89.8,89.5
+1,known services,ex_wersagt,phone_bad,12,12,0.0,16.7,83.3,16.7,0.0,83.3,85.2,77.6
+1,known services,ex_wersagt,phone_good,13,13,0.0,7.7,92.3,7.7,0.0,92.3,90.7,90.7
+1,known services,ex_wersagt,replay,16,16,0.0,0.0,100.0,0.0,0.0,100.0,92.2,95.3
+1,known services,fish_interview,clean,8,2,0.0,0.0,100.0,0.0,0.0,100.0,94.3,99.4
+1,known services,fish_interview,noisy,8,2,0.0,25.0,75.0,12.5,12.5,75.0,75.6,83.1
+1,known services,fish_interview,phone_bad,8,2,0.0,0.0,100.0,0.0,0.0,100.0,90.8,97.8
+1,known services,fish_interview,phone_good,8,2,0.0,0.0,100.0,0.0,0.0,100.0,94.1,99.1
+1,known services,fish_interview,replay,8,2,0.0,25.0,75.0,0.0,0.0,100.0,75.7,93.3
+1,known services,fish_openads,clean,16,16,0.0,0.0,100.0,0.0,0.0,100.0,95.0,99.7
+1,known services,fish_openads,noisy,16,16,0.0,0.0,100.0,0.0,0.0,100.0,93.8,93.9
+1,known services,fish_openads,phone_bad,16,16,0.0,6.2,93.8,0.0,6.2,93.8,90.6,95.6
+1,known services,fish_openads,phone_good,16,16,0.0,0.0,100.0,0.0,0.0,100.0,95.5,99.6
+1,known services,fish_openads,replay,16,16,0.0,0.0,100.0,0.0,0.0,100.0,94.4,97.2
+1,known services,gemini_dreamcut,clean,16,16,0.0,0.0,100.0,0.0,6.2,93.8,94.8,92.3
+1,known services,gemini_dreamcut,noisy,16,16,0.0,0.0,100.0,0.0,0.0,100.0,92.0,89.6
+1,known services,gemini_dreamcut,phone_bad,14,14,0.0,0.0,100.0,0.0,7.1,92.9,93.8,90.6
+1,known services,gemini_dreamcut,phone_good,16,16,0.0,0.0,100.0,0.0,0.0,100.0,94.1,92.4
+1,known services,gemini_dreamcut,replay,16,16,0.0,0.0,100.0,6.2,0.0,93.8,92.8,85.7
+1,known services,gemini_feybon,clean,12,12,0.0,0.0,100.0,0.0,0.0,100.0,95.1,96.6
+1,known services,gemini_feybon,noisy,12,12,0.0,8.3,91.7,8.3,16.7,75.0,85.8,80.5
+1,known services,gemini_feybon,phone_bad,2,2,0.0,0.0,100.0,0.0,0.0,100.0,91.8,94.6
+1,known services,gemini_feybon,phone_good,3,3,0.0,0.0,100.0,0.0,0.0,100.0,94.9,90.5
+1,known services,gemini_feybon,replay,12,12,0.0,8.3,91.7,0.0,0.0,100.0,88.5,90.5
+1,known services,grok_dreamcut,clean,5,5,0.0,0.0,100.0,0.0,0.0,100.0,95.4,98.0
+1,known services,grok_dreamcut,noisy,5,5,0.0,0.0,100.0,0.0,0.0,100.0,93.2,96.0
+1,known services,grok_dreamcut,phone_bad,5,5,0.0,0.0,100.0,0.0,0.0,100.0,93.5,95.0
+1,known services,grok_dreamcut,phone_good,5,5,0.0,0.0,100.0,0.0,0.0,100.0,95.3,97.1
+1,known services,grok_dreamcut,replay,5,5,0.0,0.0,100.0,0.0,0.0,100.0,94.9,95.2
+1,known services,heygen_dreamcut,clean,10,10,0.0,0.0,100.0,10.0,10.0,80.0,94.0,76.2
+1,known services,heygen_dreamcut,noisy,10,10,0.0,0.0,100.0,10.0,30.0,60.0,93.5,71.3
+1,known services,heygen_dreamcut,phone_bad,10,10,0.0,0.0,100.0,20.0,10.0,70.0,92.8,70.7
+1,known services,heygen_dreamcut,phone_good,10,10,0.0,0.0,100.0,20.0,40.0,40.0,92.3,61.7
+1,known services,heygen_dreamcut,replay,10,10,0.0,0.0,100.0,20.0,20.0,60.0,92.7,63.9
+1,known services,inworld_yam,clean,16,16,0.0,0.0,100.0,0.0,0.0,100.0,94.2,98.5
+1,known services,inworld_yam,noisy,16,16,0.0,0.0,100.0,0.0,6.2,93.8,90.2,94.8
+1,known services,inworld_yam,phone_bad,14,14,0.0,7.1,92.9,0.0,0.0,100.0,86.0,96.6
+1,known services,inworld_yam,phone_good,12,12,0.0,0.0,100.0,0.0,0.0,100.0,95.0,98.6
+1,known services,inworld_yam,replay,16,16,0.0,0.0,100.0,0.0,0.0,100.0,91.9,97.3
+1,known services,minimax_dreamcut,clean,16,16,0.0,6.2,93.8,12.5,0.0,87.5,86.3,80.6
+1,known services,minimax_dreamcut,noisy,16,16,6.2,6.2,87.5,6.2,25.0,68.8,79.8,74.9
+1,known services,minimax_dreamcut,phone_bad,14,14,0.0,0.0,100.0,7.1,14.3,78.6,87.7,77.5
+1,known services,minimax_dreamcut,phone_good,16,16,0.0,18.8,81.2,25.0,12.5,62.5,81.4,69.4
+1,known services,minimax_dreamcut,replay,16,16,0.0,18.8,81.2,6.2,18.8,75.0,84.2,76.7
+1,known services,openai_specter,clean,11,11,0.0,0.0,100.0,0.0,0.0,100.0,96.4,99.6
+1,known services,openai_specter,noisy,11,11,0.0,0.0,100.0,0.0,0.0,100.0,94.7,98.0
+1,known services,openai_specter,phone_bad,11,11,0.0,0.0,100.0,0.0,0.0,100.0,94.6,98.3
+1,known services,openai_specter,phone_good,11,11,0.0,0.0,100.0,0.0,0.0,100.0,96.1,99.2
+1,known services,openai_specter,replay,10,10,0.0,0.0,100.0,0.0,0.0,100.0,94.7,98.9
+1,known services,parler_byteminus,clean,8,7,0.0,0.0,100.0,0.0,0.0,100.0,93.2,98.3
+1,known services,parler_byteminus,noisy,7,7,0.0,28.6,71.4,14.3,14.3,71.4,71.4,78.4
+1,known services,parler_byteminus,phone_bad,5,5,20.0,20.0,60.0,0.0,20.0,80.0,70.3,81.2
+1,known services,parler_byteminus,phone_good,2,2,0.0,0.0,100.0,0.0,0.0,100.0,93.6,96.6
+1,known services,parler_byteminus,replay,7,6,0.0,0.0,100.0,0.0,0.0,100.0,86.9,96.4
+1,unknown open programs,locked_open,clean,31,11,0.0,0.0,100.0,0.0,3.2,96.8,93.2,96.7
+1,unknown open programs,locked_open,noisy,31,11,6.5,12.9,80.6,16.1,12.9,71.0,79.8,77.6
+1,unknown open programs,locked_open,phone_bad,30,10,3.3,13.3,83.3,10.0,3.3,86.7,82.3,83.7
+1,unknown open programs,locked_open,phone_good,31,11,0.0,3.2,96.8,6.5,0.0,93.5,90.0,91.4
+1,unknown open programs,locked_open,replay,31,11,0.0,3.2,96.8,9.7,3.2,87.1,87.1,85.6
+1,unknown services,locked_paid,clean,61,16,0.0,11.5,88.5,8.2,1.6,90.2,85.7,89.7
+1,unknown services,locked_paid,noisy,61,16,4.9,27.9,67.2,14.8,9.8,75.4,69.6,75.0
+1,unknown services,locked_paid,phone_bad,61,16,11.5,13.1,75.4,14.8,3.3,82.0,72.4,79.6
+1,unknown services,locked_paid,phone_good,61,16,0.0,8.2,91.8,13.1,1.6,85.2,85.3,85.5
+1,unknown services,locked_paid,replay,61,16,6.6,14.8,78.7,13.1,6.6,80.3,77.2,81.9
+1,unknown services,seed_frametell,clean,16,16,0.0,0.0,100.0,0.0,0.0,100.0,89.1,97.9
+1,unknown services,seed_frametell,noisy,16,16,6.2,18.8,75.0,6.2,6.2,87.5,72.1,86.5
+1,unknown services,seed_frametell,phone_bad,15,15,6.7,20.0,73.3,6.7,0.0,93.3,75.4,88.2
+1,unknown services,seed_frametell,phone_good,14,14,0.0,7.1,92.9,0.0,0.0,100.0,85.6,97.4
+1,unknown services,seed_frametell,replay,16,16,6.2,18.8,75.0,0.0,0.0,100.0,74.9,94.8
+1,unknown services,seed_vlog,clean,10,10,0.0,0.0,100.0,0.0,0.0,100.0,90.5,97.1
+1,unknown services,seed_vlog,noisy,10,10,20.0,20.0,60.0,10.0,0.0,90.0,64.7,82.2
+1,unknown services,seed_vlog,phone_bad,9,9,22.2,0.0,77.8,11.1,0.0,88.9,72.7,85.1
+1,unknown services,seed_vlog,phone_good,10,10,10.0,10.0,80.0,0.0,10.0,90.0,78.2,92.3
+1,unknown services,seed_vlog,replay,10,10,20.0,0.0,80.0,10.0,10.0,80.0,63.8,80.2
+1,unknown services,voxtral_dreamcut,clean,16,16,0.0,0.0,100.0,6.2,18.8,75.0,89.5,78.1
+1,unknown services,voxtral_dreamcut,noisy,16,16,0.0,18.8,81.2,25.0,12.5,62.5,77.3,64.0
+1,unknown services,voxtral_dreamcut,phone_bad,15,15,6.7,26.7,66.7,33.3,6.7,60.0,71.2,60.8
+1,unknown services,voxtral_dreamcut,phone_good,16,16,6.2,12.5,81.2,31.2,6.2,62.5,77.7,58.7
+1,unknown services,voxtral_dreamcut,replay,16,16,0.0,6.2,93.8,12.5,12.5,75.0,86.3,71.6

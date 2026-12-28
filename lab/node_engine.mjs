@@ -1,8 +1,8 @@
-// The finished website engine of version 3, run in Node.   import { load, read } from "./node_engine.mjs"
+// The finished website engine, run in Node. SITE says which website: SITE=../site4/ (version 4, the default is version 3).   import { load, read } from "./node_engine.mjs"
 import fs from "fs";
 import { execFileSync } from "child_process";
 import { pathToFileURL } from "url";
-const S = new URL("../site3/", import.meta.url),
+const S = new URL(process.env.SITE || "../site3/", import.meta.url),
   { VoxGuard } = await import(new URL("engine/pipeline.js", S)),
   { Ear } = await import(new URL("engine/ear.js", S)),
   ort = await import(new URL("engine/ort/ort.wasm.min.mjs", S));

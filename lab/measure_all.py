@@ -1,5 +1,5 @@
 """Everything about many sounds in one go: what the trained ear says, all 113 clues and (for some) the answer of the published version 2. Every sound is made only once.
-usage: python measure_all.py name ear.onnx|a.onnx,b.onnx|- [jobs file]      Two copies run side by side, one per processor: PART=0/2 and PART=1/2.      name: fusion, test, test_clean ... -> reads raw/v3/<name>_jobs.csv, writes raw/v3/ear_<name>_<k>.csv, clues_<name>_<k>.csv, old_<name>_<k>.csv
+usage: python measure_all.py name ear.onnx|a.onnx,b.onnx[,c.onnx]|- [jobs file]      Two copies run side by side, one per processor: PART=0/2 and PART=1/2.      name: fusion, test, test_clean ... -> reads raw/v3/<name>_jobs.csv, writes raw/v3/ear_<name>_<k>.csv, clues_<name>_<k>.csv, old_<name>_<k>.csv
 The ear: the numbers of the website's file (rounded to 4 and 8 bits, exactly as in the file), calculated with PyTorch because that is about five times faster here. "check" compares it with the program that browsers use:
        python measure_all.py check ear.onnx"""
 
@@ -28,7 +28,14 @@ def worker(name, jobs, k, ear, Q):
 
     N = pipe("clue_pipe.mjs")
     O = None
-    c = csv.writer(open(f"{R}/clues_{name}_{k}.csv", "w", newline="", buffering=1))
+    c = csv.writer(
+        open(
+            f"{R}/clues_{name}_{k}.csv" if os.environ.get("CLUES", "1") == "1" else os.devnull,
+            "w",
+            newline="",
+            buffering=1,
+        )
+    )
     names = None
     o = None
     t0 = time.time()
@@ -42,7 +49,7 @@ def worker(name, jobs, k, ear, Q):
         if y is None:
             continue
         y = np.asarray(y, "<f4")
-        if len(y) >= 24000:
+        if len(y) >= 24000 and os.environ.get("CLUES", "1") == "1":  # CLUES=0: only the ear
             a = ask(N, y, raw)
             if a and "error" not in a:
                 if names is None:
@@ -240,11 +247,11 @@ def main():
     __import__("torch").set_num_threads(1 if parts > 1 else 2)
     outs = [
         csv.writer(open(f"{R}/{n}_{name}_{k0}.csv", "w", newline="", buffering=1))
-        for n in ("ear", "earb")[: len(F)]
+        for n in ("ear", "earb", "earc")[: len(F)]
     ]
     [o.writerow(["id", "kind", "seconds", "talk", "windows", "value", "values"]) for o in outs]
     open_ = {}
-    busy = 0  # two files can be compared on the same sounds
+    busy = 0  # two or three files can be compared on the same sounds
 
     def go(L):
         nonlocal done, busy
@@ -252,10 +259,11 @@ def main():
         X = np.stack([w for _, _, w in L])
         V = np.full((len(L), len(nets)), np.nan)
         V[:, 0] = listen(*nets[0], X)
-        if len(nets) > 1:  # the second file only hears the sounds marked with second = 1
+        if len(nets) > 1:  # the other files only hear the sounds marked with second = 1
             q = [i for i, (key, _, _) in enumerate(L) if key in second]
-            if q:
-                V[q, 1] = listen(*nets[1], X[q])
+            for e in range(1, len(nets)):
+                if q:
+                    V[q, e] = listen(*nets[e], X[q])
         busy += time.time() - t
         for (key, i, _), z in zip(L, V):
             r = open_[key]

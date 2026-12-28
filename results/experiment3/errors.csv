@@ -1,0 +1,251 @@
+sound,ai,judge,value,low,high,real,ai_recordings,units
+clean,all,version 4,2.83,1.31,4.43,336.0,467.0,73.0
+clean,all,version 3,6.95,3.81,9.57,336.0,467.0,73.0
+clean,all,trained ear alone,2.83,1.36,4.57,336.0,467.0,73.0
+clean,all,all clues,16.07,12.39,19.85,336.0,467.0,73.0
+clean,all,frequency,24.47,19.54,28.49,336.0,467.0,73.0
+clean,all,pitch,20.69,16.59,25.2,336.0,467.0,73.0
+clean,all,timing,36.2,31.19,41.72,336.0,467.0,73.0
+clean,all,breath,47.69,43.84,51.1,336.0,467.0,73.0
+clean,all,background,35.25,30.32,40.46,336.0,467.0,73.0
+clean,all,version 3 minus version 4,4.12,1.51,6.57,,,
+clean,known services,version 4,2.36,0.12,4.64,336.0,228.0,18.0
+clean,known services,version 3,3.83,1.48,6.22,336.0,228.0,18.0
+clean,known services,trained ear alone,2.36,0.12,4.55,336.0,228.0,18.0
+clean,known services,all clues,15.62,9.07,20.45,336.0,228.0,18.0
+clean,known services,frequency,26.5,18.13,35.53,336.0,228.0,18.0
+clean,known services,pitch,18.32,11.43,23.76,336.0,228.0,18.0
+clean,known services,timing,36.65,28.89,45.29,336.0,228.0,18.0
+clean,known services,breath,51.5,46.85,55.14,336.0,228.0,18.0
+clean,known services,background,34.89,28.41,42.92,336.0,228.0,18.0
+clean,known services,version 3 minus version 4,1.47,-0.6,4.01,,,
+clean,unknown services,version 4,3.14,0.66,4.8,336.0,103.0,19.0
+clean,unknown services,version 3,5.15,0.9,7.35,336.0,103.0,19.0
+clean,unknown services,trained ear alone,3.51,0.59,5.56,336.0,103.0,19.0
+clean,unknown services,all clues,15.07,8.05,19.37,336.0,103.0,19.0
+clean,unknown services,frequency,26.87,19.0,33.75,336.0,103.0,19.0
+clean,unknown services,pitch,20.69,13.75,28.24,336.0,103.0,19.0
+clean,unknown services,timing,25.0,18.19,32.0,336.0,103.0,19.0
+clean,unknown services,breath,46.03,39.39,50.9,336.0,103.0,19.0
+clean,unknown services,background,32.58,23.44,38.93,336.0,103.0,19.0
+clean,unknown services,version 3 minus version 4,2.01,-0.42,3.82,,,
+clean,unknown open programs,version 4,0.83,0.0,1.8,336.0,31.0,11.0
+clean,unknown open programs,version 3,3.06,0.0,5.17,336.0,31.0,11.0
+clean,unknown open programs,trained ear alone,1.14,0.0,2.4,336.0,31.0,11.0
+clean,unknown open programs,all clues,15.17,9.0,27.78,336.0,31.0,11.0
+clean,unknown open programs,frequency,20.84,13.26,28.41,336.0,31.0,11.0
+clean,unknown open programs,pitch,19.79,10.38,33.68,336.0,31.0,11.0
+clean,unknown open programs,timing,37.1,27.83,48.96,336.0,31.0,11.0
+clean,unknown open programs,breath,47.29,37.1,54.24,336.0,31.0,11.0
+clean,unknown open programs,background,39.17,30.56,51.79,336.0,31.0,11.0
+clean,unknown open programs,version 3 minus version 4,2.23,-0.84,4.02,,,
+clean,copies,version 4,3.05,1.19,5.17,336.0,105.0,25.0
+clean,copies,version 3,10.5,5.6,17.5,336.0,105.0,25.0
+clean,copies,trained ear alone,3.47,1.19,5.33,336.0,105.0,25.0
+clean,copies,all clues,18.83,12.37,27.17,336.0,105.0,25.0
+clean,copies,frequency,20.5,15.9,26.73,336.0,105.0,25.0
+clean,copies,pitch,22.33,16.25,32.89,336.0,105.0,25.0
+clean,copies,timing,43.83,36.5,53.82,336.0,105.0,25.0
+clean,copies,breath,45.99,37.82,53.01,336.0,105.0,25.0
+clean,copies,background,36.67,28.03,48.2,336.0,105.0,25.0
+clean,copies,version 3 minus version 4,7.45,3.6,14.25,,,
+replay,all,version 4,10.94,7.66,14.4,334.0,464.0,73.0
+replay,all,version 3,14.78,10.69,18.27,334.0,464.0,73.0
+replay,all,trained ear alone,11.15,7.69,14.67,334.0,464.0,73.0
+replay,all,all clues,28.83,23.32,34.22,334.0,464.0,73.0
+replay,all,frequency,36.12,31.8,41.14,334.0,464.0,73.0
+replay,all,pitch,32.99,28.4,38.14,334.0,464.0,73.0
+replay,all,timing,41.65,36.72,46.71,334.0,464.0,73.0
+replay,all,breath,49.38,46.97,51.66,334.0,464.0,73.0
+replay,all,background,40.44,35.94,45.84,334.0,464.0,73.0
+replay,all,version 3 minus version 4,3.83,0.44,6.85,,,
+replay,known services,version 4,8.49,3.31,12.81,334.0,225.0,18.0
+replay,known services,version 3,9.78,5.2,14.83,334.0,225.0,18.0
+replay,known services,trained ear alone,8.46,3.23,13.03,334.0,225.0,18.0
+replay,known services,all clues,21.84,16.04,30.21,334.0,225.0,18.0
+replay,known services,frequency,34.56,27.42,43.15,334.0,225.0,18.0
+replay,known services,pitch,26.17,19.12,34.15,334.0,225.0,18.0
+replay,known services,timing,40.46,33.41,49.04,334.0,225.0,18.0
+replay,known services,breath,49.12,44.85,52.55,334.0,225.0,18.0
+replay,known services,background,39.64,32.39,48.2,334.0,225.0,18.0
+replay,known services,version 3 minus version 4,1.29,-2.38,5.85,,,
+replay,unknown services,version 4,9.5,4.12,15.78,334.0,103.0,19.0
+replay,unknown services,version 3,12.59,5.39,19.79,334.0,103.0,19.0
+replay,unknown services,trained ear alone,9.5,4.2,15.66,334.0,103.0,19.0
+replay,unknown services,all clues,30.46,22.19,36.25,334.0,103.0,19.0
+replay,unknown services,frequency,36.58,30.91,43.26,334.0,103.0,19.0
+replay,unknown services,pitch,34.33,28.13,43.44,334.0,103.0,19.0
+replay,unknown services,timing,35.97,27.79,42.19,334.0,103.0,19.0
+replay,unknown services,breath,50.44,47.09,53.58,334.0,103.0,19.0
+replay,unknown services,background,40.24,33.88,45.99,334.0,103.0,19.0
+replay,unknown services,version 3 minus version 4,3.09,-2.27,8.25,,,
+replay,unknown open programs,version 4,4.47,0.29,6.81,334.0,31.0,11.0
+replay,unknown open programs,version 3,11.88,4.14,17.99,334.0,31.0,11.0
+replay,unknown open programs,trained ear alone,3.47,0.09,5.52,334.0,31.0,11.0
+replay,unknown open programs,all clues,38.64,25.0,59.09,334.0,31.0,11.0
+replay,unknown open programs,frequency,44.12,30.0,53.26,334.0,31.0,11.0
+replay,unknown open programs,pitch,41.67,28.12,60.71,334.0,31.0,11.0
+replay,unknown open programs,timing,43.02,35.35,57.69,334.0,31.0,11.0
+replay,unknown open programs,breath,49.35,44.15,53.21,334.0,31.0,11.0
+replay,unknown open programs,background,42.42,33.33,51.29,334.0,31.0,11.0
+replay,unknown open programs,version 3 minus version 4,7.41,2.18,13.48,,,
+replay,copies,version 4,14.28,9.85,20.83,334.0,105.0,25.0
+replay,copies,version 3,19.89,13.74,26.14,334.0,105.0,25.0
+replay,copies,trained ear alone,16.16,10.15,21.53,334.0,105.0,25.0
+replay,copies,all clues,25.02,19.93,35.32,334.0,105.0,25.0
+replay,copies,frequency,34.29,27.65,40.91,334.0,105.0,25.0
+replay,copies,pitch,32.14,24.64,38.52,334.0,105.0,25.0
+replay,copies,timing,43.47,37.7,53.18,334.0,105.0,25.0
+replay,copies,breath,48.7,44.7,52.34,334.0,105.0,25.0
+replay,copies,background,41.67,33.0,52.47,334.0,105.0,25.0
+replay,copies,version 3 minus version 4,5.61,0.42,9.47,,,
+noisy,all,version 4,14.02,10.0,18.25,333.0,464.0,73.0
+noisy,all,version 3,16.46,12.65,20.7,333.0,464.0,73.0
+noisy,all,trained ear alone,13.47,10.21,18.48,333.0,464.0,73.0
+noisy,all,all clues,31.31,26.74,36.5,333.0,464.0,73.0
+noisy,all,frequency,40.99,35.42,45.25,333.0,464.0,73.0
+noisy,all,pitch,33.14,28.79,38.79,333.0,464.0,73.0
+noisy,all,timing,43.12,38.27,48.03,333.0,464.0,73.0
+noisy,all,breath,50.35,48.95,51.81,333.0,464.0,73.0
+noisy,all,background,43.96,39.04,49.02,333.0,464.0,73.0
+noisy,all,version 3 minus version 4,2.44,-0.74,6.46,,,
+noisy,known services,version 4,11.47,6.09,17.39,333.0,225.0,18.0
+noisy,known services,version 3,12.77,7.76,19.29,333.0,225.0,18.0
+noisy,known services,trained ear alone,11.61,6.04,18.06,333.0,225.0,18.0
+noisy,known services,all clues,27.12,22.05,33.31,333.0,225.0,18.0
+noisy,known services,frequency,37.44,31.5,44.95,333.0,225.0,18.0
+noisy,known services,pitch,29.36,22.87,34.33,333.0,225.0,18.0
+noisy,known services,timing,41.15,34.47,46.85,333.0,225.0,18.0
+noisy,known services,breath,49.81,47.02,52.33,333.0,225.0,18.0
+noisy,known services,background,44.44,38.41,51.84,333.0,225.0,18.0
+noisy,known services,version 3 minus version 4,1.3,-2.32,5.67,,,
+noisy,unknown services,version 4,11.14,7.43,16.91,333.0,103.0,19.0
+noisy,unknown services,version 3,14.43,7.5,20.92,333.0,103.0,19.0
+noisy,unknown services,trained ear alone,11.61,7.66,16.83,333.0,103.0,19.0
+noisy,unknown services,all clues,31.78,25.78,41.25,333.0,103.0,19.0
+noisy,unknown services,frequency,42.36,37.1,49.29,333.0,103.0,19.0
+noisy,unknown services,pitch,38.41,30.84,45.37,333.0,103.0,19.0
+noisy,unknown services,timing,42.21,35.45,48.27,333.0,103.0,19.0
+noisy,unknown services,breath,49.75,47.68,51.86,333.0,103.0,19.0
+noisy,unknown services,background,40.64,34.03,51.53,333.0,103.0,19.0
+noisy,unknown services,version 3 minus version 4,3.29,-2.57,6.69,,,
+noisy,unknown open programs,version 4,14.05,4.67,30.0,333.0,31.0,11.0
+noisy,unknown open programs,version 3,16.35,7.54,28.57,333.0,31.0,11.0
+noisy,unknown open programs,trained ear alone,13.64,5.0,30.0,333.0,31.0,11.0
+noisy,unknown open programs,all clues,46.97,27.27,58.25,333.0,31.0,11.0
+noisy,unknown open programs,frequency,47.73,34.77,62.5,333.0,31.0,11.0
+noisy,unknown open programs,pitch,47.32,34.52,64.29,333.0,31.0,11.0
+noisy,unknown open programs,timing,46.44,37.54,58.55,333.0,31.0,11.0
+noisy,unknown open programs,breath,51.01,48.72,52.99,333.0,31.0,11.0
+noisy,unknown open programs,background,35.61,28.44,50.01,333.0,31.0,11.0
+noisy,unknown open programs,version 3 minus version 4,2.3,-6.44,9.36,,,
+noisy,copies,version 4,18.17,9.56,25.17,333.0,105.0,25.0
+noisy,copies,version 3,19.8,14.39,25.0,333.0,105.0,25.0
+noisy,copies,trained ear alone,18.17,10.29,25.91,333.0,105.0,25.0
+noisy,copies,all clues,29.5,22.23,35.48,333.0,105.0,25.0
+noisy,copies,frequency,36.83,31.14,43.23,333.0,105.0,25.0
+noisy,copies,pitch,28.45,22.63,35.84,333.0,105.0,25.0
+noisy,copies,timing,44.07,38.04,51.82,333.0,105.0,25.0
+noisy,copies,breath,50.89,49.23,52.64,333.0,105.0,25.0
+noisy,copies,background,46.95,38.9,55.23,333.0,105.0,25.0
+noisy,copies,version 3 minus version 4,1.64,-3.62,9.0,,,
+phone_good,all,version 4,6.04,3.47,8.6,292.0,438.0,73.0
+phone_good,all,version 3,8.64,5.55,11.99,292.0,438.0,73.0
+phone_good,all,trained ear alone,6.0,3.69,8.96,292.0,438.0,73.0
+phone_good,all,all clues,19.64,14.62,23.16,292.0,438.0,73.0
+phone_good,all,frequency,24.09,19.25,28.96,292.0,438.0,73.0
+phone_good,all,pitch,24.8,19.91,29.73,292.0,438.0,73.0
+phone_good,all,timing,38.03,31.53,43.96,292.0,438.0,73.0
+phone_good,all,breath,48.78,45.6,51.86,292.0,438.0,73.0
+phone_good,all,background,36.15,31.26,41.63,292.0,438.0,73.0
+phone_good,all,version 3 minus version 4,2.6,0.23,5.73,,,
+phone_good,known services,version 4,4.12,1.69,7.02,292.0,203.0,18.0
+phone_good,known services,version 3,6.49,3.03,10.0,292.0,203.0,18.0
+phone_good,known services,trained ear alone,4.12,1.65,7.44,292.0,203.0,18.0
+phone_good,known services,all clues,15.01,9.35,21.4,292.0,203.0,18.0
+phone_good,known services,frequency,26.26,16.82,38.53,292.0,203.0,18.0
+phone_good,known services,pitch,19.86,12.48,26.8,292.0,203.0,18.0
+phone_good,known services,timing,39.22,28.79,50.25,292.0,203.0,18.0
+phone_good,known services,breath,51.08,46.94,54.3,292.0,203.0,18.0
+phone_good,known services,background,34.48,25.93,42.67,292.0,203.0,18.0
+phone_good,known services,version 3 minus version 4,2.37,-0.97,5.42,,,
+phone_good,unknown services,version 4,6.58,2.36,9.29,292.0,101.0,19.0
+phone_good,unknown services,version 3,10.02,3.12,14.39,292.0,101.0,19.0
+phone_good,unknown services,trained ear alone,7.32,2.4,10.77,292.0,101.0,19.0
+phone_good,unknown services,all clues,16.43,10.24,23.57,292.0,101.0,19.0
+phone_good,unknown services,frequency,26.98,19.72,36.37,292.0,101.0,19.0
+phone_good,unknown services,pitch,27.18,18.19,35.24,292.0,101.0,19.0
+phone_good,unknown services,timing,27.01,19.51,33.59,292.0,101.0,19.0
+phone_good,unknown services,breath,51.21,44.61,56.95,292.0,101.0,19.0
+phone_good,unknown services,background,32.82,23.5,39.9,292.0,101.0,19.0
+phone_good,unknown services,version 3 minus version 4,3.43,-0.63,7.61,,,
+phone_good,unknown open programs,version 4,6.04,0.23,9.05,292.0,31.0,11.0
+phone_good,unknown open programs,version 3,9.09,0.93,16.67,292.0,31.0,11.0
+phone_good,unknown open programs,trained ear alone,6.0,0.14,9.02,292.0,31.0,11.0
+phone_good,unknown open programs,all clues,18.81,12.01,28.13,292.0,31.0,11.0
+phone_good,unknown open programs,frequency,25.0,13.89,35.71,292.0,31.0,11.0
+phone_good,unknown open programs,pitch,22.73,15.0,35.42,292.0,31.0,11.0
+phone_good,unknown open programs,timing,40.15,28.23,51.14,292.0,31.0,11.0
+phone_good,unknown open programs,breath,46.46,37.07,52.82,292.0,31.0,11.0
+phone_good,unknown open programs,background,40.15,29.86,53.79,292.0,31.0,11.0
+phone_good,unknown open programs,version 3 minus version 4,3.05,-1.16,10.12,,,
+phone_good,copies,version 4,7.67,3.45,11.61,292.0,103.0,25.0
+phone_good,copies,version 3,8.32,4.76,13.01,292.0,103.0,25.0
+phone_good,copies,trained ear alone,8.17,3.54,11.63,292.0,103.0,25.0
+phone_good,copies,all clues,20.55,15.21,28.75,292.0,103.0,25.0
+phone_good,copies,frequency,20.77,15.79,26.6,292.0,103.0,25.0
+phone_good,copies,pitch,28.81,19.33,37.22,292.0,103.0,25.0
+phone_good,copies,timing,47.0,36.18,53.79,292.0,103.0,25.0
+phone_good,copies,breath,45.97,39.21,51.44,292.0,103.0,25.0
+phone_good,copies,background,39.0,29.17,49.96,292.0,103.0,25.0
+phone_good,copies,version 3 minus version 4,0.65,-2.89,4.92,,,
+phone_bad,all,version 4,11.84,8.82,16.23,294.0,423.0,72.0
+phone_bad,all,version 3,13.48,9.42,17.92,294.0,423.0,72.0
+phone_bad,all,trained ear alone,11.98,8.96,16.31,294.0,423.0,72.0
+phone_bad,all,all clues,27.67,23.04,33.4,294.0,423.0,72.0
+phone_bad,all,frequency,35.12,30.1,39.97,294.0,423.0,72.0
+phone_bad,all,pitch,27.99,23.07,32.67,294.0,423.0,72.0
+phone_bad,all,timing,40.58,35.67,46.31,294.0,423.0,72.0
+phone_bad,all,breath,49.81,47.23,52.12,294.0,423.0,72.0
+phone_bad,all,background,43.79,37.6,48.56,294.0,423.0,72.0
+phone_bad,all,version 3 minus version 4,1.64,-2.51,4.9,,,
+phone_bad,known services,version 4,10.74,5.82,16.55,294.0,193.0,18.0
+phone_bad,known services,version 3,12.87,7.16,20.56,294.0,193.0,18.0
+phone_bad,known services,trained ear alone,11.27,5.71,16.72,294.0,193.0,18.0
+phone_bad,known services,all clues,24.14,17.13,33.7,294.0,193.0,18.0
+phone_bad,known services,frequency,35.57,25.82,44.57,294.0,193.0,18.0
+phone_bad,known services,pitch,24.05,17.01,30.51,294.0,193.0,18.0
+phone_bad,known services,timing,37.94,29.48,48.03,294.0,193.0,18.0
+phone_bad,known services,breath,49.27,45.36,52.54,294.0,193.0,18.0
+phone_bad,known services,background,45.97,37.54,55.01,294.0,193.0,18.0
+phone_bad,known services,version 3 minus version 4,2.13,-2.93,7.34,,,
+phone_bad,unknown services,version 4,13.63,8.33,19.12,294.0,100.0,19.0
+phone_bad,unknown services,version 3,15.41,7.22,23.15,294.0,100.0,19.0
+phone_bad,unknown services,trained ear alone,13.63,8.01,19.33,294.0,100.0,19.0
+phone_bad,unknown services,all clues,26.08,19.05,34.54,294.0,100.0,19.0
+phone_bad,unknown services,frequency,35.35,29.83,42.25,294.0,100.0,19.0
+phone_bad,unknown services,pitch,29.56,22.92,36.67,294.0,100.0,19.0
+phone_bad,unknown services,timing,37.16,27.08,45.72,294.0,100.0,19.0
+phone_bad,unknown services,breath,52.27,48.86,55.39,294.0,100.0,19.0
+phone_bad,unknown services,background,34.4,28.41,44.61,294.0,100.0,19.0
+phone_bad,unknown services,version 3 minus version 4,1.78,-5.93,8.64,,,
+phone_bad,unknown open programs,version 4,10.0,4.54,20.94,294.0,30.0,10.0
+phone_bad,unknown open programs,version 3,20.0,4.57,35.71,294.0,30.0,10.0
+phone_bad,unknown open programs,trained ear alone,10.0,4.3,21.06,294.0,30.0,10.0
+phone_bad,unknown open programs,all clues,33.33,22.97,48.1,294.0,30.0,10.0
+phone_bad,unknown open programs,frequency,35.0,22.73,47.73,294.0,30.0,10.0
+phone_bad,unknown open programs,pitch,37.5,23.89,55.36,294.0,30.0,10.0
+phone_bad,unknown open programs,timing,45.83,33.38,65.48,294.0,30.0,10.0
+phone_bad,unknown open programs,breath,47.34,37.58,53.95,294.0,30.0,10.0
+phone_bad,unknown open programs,background,45.97,33.8,58.33,294.0,30.0,10.0
+phone_bad,unknown open programs,version 3 minus version 4,10.0,-3.31,19.24,,,
+phone_bad,copies,version 4,12.33,8.49,20.0,294.0,100.0,25.0
+phone_bad,copies,version 3,12.0,7.12,17.51,294.0,100.0,25.0
+phone_bad,copies,trained ear alone,12.58,8.6,20.37,294.0,100.0,25.0
+phone_bad,copies,all clues,30.17,21.15,41.49,294.0,100.0,25.0
+phone_bad,copies,frequency,34.67,27.99,41.09,294.0,100.0,25.0
+phone_bad,copies,pitch,27.42,19.72,33.18,294.0,100.0,25.0
+phone_bad,copies,timing,44.39,35.51,53.62,294.0,100.0,25.0
+phone_bad,copies,breath,49.3,45.24,52.35,294.0,100.0,25.0
+phone_bad,copies,background,44.15,35.96,53.82,294.0,100.0,25.0
+phone_bad,copies,version 3 minus version 4,-0.33,-5.73,2.5,,,

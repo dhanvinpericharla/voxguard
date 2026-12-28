@@ -340,7 +340,7 @@ a {
 .zone.real {
   background: var(--human);
   border-radius: 13px 0 0 13px;
-  flex: 0 0 var(--real, 35%);
+  flex: 0 0 var(--real, 25%);
 }
 .zone.unsure {
   flex: 1;
@@ -349,7 +349,7 @@ a {
 .zone.fake {
   background: var(--ai);
   border-radius: 0 13px 13px 0;
-  flex: 0 0 var(--fake, 35%);
+  flex: 0 0 var(--fake, 40%);
 }
 .answer[data-word="none"] .zone {
   filter: grayscale(1);
@@ -709,7 +709,7 @@ th:nth-child(n + 2) {
 }
 .hundred {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
   gap: clamp(20px, 3.4vw, 48px);
   margin-block: 28px;
 }

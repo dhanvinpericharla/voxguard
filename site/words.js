@@ -253,7 +253,7 @@ export const PROBLEMS = {
 };
 export const ADVICE = {
   fake: "This voice sounds made by AI. If it was a call, hang up and call the person back on a number you already know.",
-  real: "This voice sounds like a person. That is not proof. If the caller wants money or codes, still call back on a number you know.",
+  real: "This voice sounds like a person. That is not proof: a good copy of a voice can still fool VoxGuard. If the caller wants money or codes, call back on a number you know.",
   unsure:
     "The clues point both ways. Treat the call with care, and call back on a number you already know. A longer recording can help.",
 };

@@ -2,6 +2,8 @@
 // Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
 import { ALL_CLUES } from "./clues.js";
 export const sigmoid = (v) => 1 / (1 + Math.exp(-v));
+/** Turns the value of the judges into a chance of AI. "low" and "high" are the ends of the scale: how often such an answer was wrong with voices that VoxGuard had never heard. So it can never claim to be more certain than it was in our checks. */
+export const chance = ({ a, b, low = 0, high = 1 }, v) => low + (high - low) * sigmoid(a * v + b);
 export const logit = (p) => Math.log(p / (1 - p));
 
 /** Many small decision trees. Each tree asks yes/no questions about the clues; the answer is the average over all trees.

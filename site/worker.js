@@ -130,7 +130,7 @@ const loading = VoxGuard.open(get, openEar).then((v) => {
     type: "ready",
     human: m.human,
     limits: m.limits,
-    version: m.version,
+    version: `version ${m.version} (${m.made})`,
     share: m.mix.share,
     where: v.ear.where,
   });

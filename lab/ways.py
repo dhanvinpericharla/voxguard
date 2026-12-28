@@ -318,6 +318,10 @@ def way(x, kind, tag):
         if g.random() < 0.3:
             y = spectral_gate(y, g)
         return codec(y, g) if g.random() < 0.5 else y
+    if kind == "noisy":
+        return add_noise(
+            way(x, "mic" if g.random() < 0.5 else "replay", tag + "|n"), g, 2, 14
+        )  # a loud place: street, cafe, television, other people talking (version 4)
     if kind == "cleaned":  # a microphone, then a neural noise remover, often as an internet call
         y = denoise(way(x, "mic", tag + "|c"))
         return codec(y, g) if g.random() < 0.5 else y

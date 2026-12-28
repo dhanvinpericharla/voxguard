@@ -8,17 +8,22 @@ VoxGuard can be wrong. It is a warning light, not proof. Never send money or cod
 
 **Open it here: https://dhanvinpericharla.github.io/voxguard/** (the first visit downloads the trained ear, about 71 MB)
 
+## What is new in version 4
+
+Version 3 knew ready-made AI voices, but AI copies of a real person often fooled it: a copy brings the person's room and microphone with it, and version 3 had learned "sounds like a normal room = human". Version 4 practiced with many copied voices, side by side with the real recordings that were copied.
+
 ## What is in this folder
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The whole website, version 3: page, engine and trained models. Plain files, no build step |
-| `lab/` | Programs of version 3: collecting voices, everyday ways, training the ear, the clue judge, the sealed test |
+| `site/` | The whole website, version 4: page, engine and trained models. Plain files, no build step |
+| `lab/` | Programs of versions 3 and 4: collecting voices, everyday ways, training the ear, the clue judge, the sealed tests |
 | `step5/` | Tests of the website in real browsers |
-| `results/experiment2/` | Every number of the second experiment, also for single recordings, and the source and license of every recording |
-| `results/experiment1/` | Every number of the first experiment (version 2) |
+| `results/experiment3/` | Every number of the third experiment (version 4), also for single recordings, and the source and license of every recording |
+| `results/experiment2/` | The second experiment (version 3) |
+| `results/experiment1/` | The first experiment (version 2) |
 | `docs/` | The research plans (each one written before its test), the addenda and the dated log |
-| `version2/`, `step4/` | The older website and its training programs |
+| `version2/`, `step4/` | The oldest website and its training programs |
 | `code/` | Programs of Steps 1 to 3: collecting voices, phone copies, measuring clues |
 
 ## Try it on your own computer
@@ -38,25 +43,25 @@ Then open http://localhost:8000.
 4. Measure 113 clues on that copy: 51 about frequency, 26 about pitch, 24 about timing, 7 about breath and 5 about the background in the pauses.
 5. Let the trained ear listen to the full sound, four seconds at a time. It is the beginning of WavLM-Large, an open network by Microsoft. Its upper layers and its last part were trained for this project.
 6. Two judges, one answer: a random forest on the clues (10%) and the trained ear (90%).
+7. The answer is "likely fake" from a 60% chance of AI on and "likely real" up to 25%. Between them it says "not sure".
 
 ## How well does it work?
 
-Tested once, at the very end, on 752 recordings of 560 real people and 756 recordings of AI voices. None of these recordings was part of the training. Out of 100 recordings:
+Tested once, at the very end, on 344 recordings of 230 real people and 485 recordings of AI voices. None of these recordings was part of the training. Each one was checked in five ways, which makes 4,145 sounds. 300 of them had less than 2 seconds of talking, got no answer and don't count. Out of 100 recordings (in brackets: version 3 on the same recordings):
 
-| How the voice arrives | Real people called fake | AI voices of known services caught | AI voices from a new collection caught |
-|---|---|---|---|
-| Original file | 1 | 97 | 99 |
-| Compressed file (MP3, AAC, Opus ...) | 2 | 95 | 99 |
-| Through a microphone in a room | 4 | 90 | 97 |
-| Played by a loudspeaker, recorded again | 6 | 92 | 94 |
-| Good phone line | 2 | 96 | 100 |
-| Bad phone line | 8 | 91 | 94 |
+| How the voice arrives | Real people called fake | Known services, caught | New websites and programs, caught | Copies of real people, caught |
+|---|---|---|---|---|
+| Original file | 1 (3) | 96 (92) | 93 (90) | 87 (62) |
+| Good phone line | 4 (4) | 93 (87) | 90 (85) | 86 (71) |
+| Bad phone line | 7 (7) | 85 (82) | 75 (79) | 71 (77) |
+| Played by a loudspeaker, recorded again | 3 (6) | 84 (82) | 83 (80) | 65 (63) |
+| In a loud place | 5 (6) | 80 (73) | 70 (71) | 64 (52) |
 
-The rest got "not sure" or the wrong answer. "Known services" are new recordings of services that VoxGuard had practiced with, such as ElevenLabs, OpenAI, Google and Microsoft. The new collection holds 48 open AI models. VoxGuard had never met it, and 29 of the models are completely new to it (`results/experiment2/only_new_models.csv` counts these alone). The phone lines, the microphone and the loudspeaker are made by a computer. Every single answer is in `results/experiment2/every_recording.csv`.
+The rest got "not sure" or the wrong answer. "Known services" are ready-made voices of services that VoxGuard had practiced with, recorded by other people. "New" are ready-made voices of paid websites and open programs that it had never practiced with. "Copies" are AI copies of real people, made by paid websites, open programs and other people. The phone lines, the loudspeaker and the loud places are made by a computer. Every single answer is in `results/experiment3/every_recording.csv`.
 
 ## Training it again
 
-The recordings are not stored here because of their size. `results/experiment2/sources_of_every_recording.csv` names the place, version and license of each one, and `lab/collect.py` fetches them.
+The recordings are not stored here because of their size. `results/experiment3/sources_of_every_recording.csv` names the place, version and license of each one, and `lab/collect.py` and `lab/collect4.py` fetch them.
 
 ## Who made it
 

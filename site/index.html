@@ -69,7 +69,8 @@
             </div>
             <p class="hint" id="hint">
               MP3, M4A, WAV, OGG, FLAC or a video. At least 2 seconds of talking. 10 seconds or more works
-              better.
+              better. For a voice from a website, choose the downloaded file or use “Listen to a tab”. A
+              loudspeaker and a microphone in between swallow clues.
             </p>
             <p class="hint" id="ear-state" role="status"></p>
             <div class="listen" id="listen" hidden>
@@ -347,7 +348,8 @@
               <p>
                 A trained ear, a big neural network, listens to the full sound, four seconds at a time. It
                 started as part of WavLM, an open network by Microsoft that already knows how speech sounds.
-                We trained its upper layers to tell people from AI.
+                We trained its upper layers to tell people from AI. In version 4 it practiced with AI copies of
+                real people: the real recording and its copy side by side, both in the same room.
               </p>
             </li>
             <li>
@@ -414,7 +416,9 @@
       <section class="page tint" id="score">
         <div class="wrap">
           <h2>How often it is right</h2>
-          <p id="score-lead">The final test is not finished yet.</p>
+          <p id="score-lead">
+            We tested this version once, at the very end, on 338 recordings of 224 real people and 476 recordings of AI voices: 237 from services that it knows, 134 from websites and programs that were new to it, and 105 copies of real people. None of these recordings had been part of its training. Every square stands for one recording out of 100.
+          </p>
           <div id="score-body" hidden>
             <div class="pick" role="group" aria-label="Kind of recording" id="score-pick"></div>
             <div class="hundred" id="score-grids"></div>
@@ -438,16 +442,20 @@
                 secrets, hang up and call back on a number you already know.
               </li>
               <li>
-                <strong>New AI voices can slip through.</strong> New voice programs come out every month. In
-                trials with sources that it had never heard, it missed more of them. A bad phone line makes it
-                weaker too.
+                <strong>Copied voices are the hardest.</strong> Some websites copy a real person from a short
+                recording. The copy brings the person’s room and microphone with it. <span id="copy-limit">In our test VoxGuard caught 87 of 100 copies as original files and called 3 human. Through a loudspeaker it caught 65 and called 16 human.</span>
+              </li>
+              <li>
+                <strong>New AI voices can slip through.</strong> New voice programs come out every month. A
+                bad phone line, a loudspeaker or a loud place makes VoxGuard weaker too.
               </li>
               <li><strong>It judges the voice, not the person.</strong> A real person can lie too.</li>
             </ul>
             <ul class="plain">
               <li>
                 <strong>Some real people sound like AI to it.</strong> Strong noise removal, heavy background
-                noise and studio effects can cause a false alarm.
+                noise and studio effects can cause a false alarm. So can a child’s voice on a phone line: in
+                the test of version 3, 6 of 65 such recordings were called fake. <span id="false-limit">In the test of this version 4 of 100 real people were called fake on a good phone line and 7 of 100 on a bad one. Professional telephone announcers got a false alarm in 25 of 100 cases.</span>
               </li>
               <li>
                 <strong>It knows English best.</strong> Most voices it learned from speak English, with many
@@ -485,14 +493,16 @@
             </div>
             <div>
               <p>
-                <strong>Real voices:</strong> Common Voice (Mozilla, public domain), LibriSpeech and VCTK (CC
-                BY 4.0), HarperValleyBank (CC BY 4.0), the AMI meetings (CC BY 4.0), Cisco’s speech tests (CC
-                BY-SA 4.0), speechocean762 and smaller open collections.
+                <strong>Real voices:</strong> Common Voice (Mozilla, public domain), LibriSpeech and VCTK (CC BY 4.0), HarperValleyBank (CC
+                BY 4.0), the AMI meetings (CC BY 4.0), Cisco’s speech tests (CC BY-SA 4.0), speechocean762,
+                AudioMNIST, telephone announcers of FreeSWITCH and smaller open collections. All of them
+                are recordings of real people. None was made by a computer.
               </p>
               <p>
-                <strong>AI voices:</strong> recordings that other people made with ElevenLabs, OpenAI, Google,
-                Microsoft, Amazon, Qwen, Kokoro, Chatterbox, XTTS and many open models, and published with an
-                open license. The names belong to their owners, who have nothing to do with this project.
+                <strong>AI voices:</strong> recordings that other people made with ElevenLabs, OpenAI, Google, Microsoft, Cartesia, MiniMax,
+                Fish Audio, Inworld, Deepgram, HeyGen, Speechify, Murf, Resemble, xAI, Amazon and about a
+                hundred open programs, and published with an open license. Our own copies of open recordings
+                (made with ZipVoice and kNN-VC) were used for practice only and are not published. The names belong to their owners, who have nothing to do with this project.
               </p>
               <p>
                 <strong>Inside VoxGuard:</strong> the first part of WavLM and the ONNX Runtime (both
