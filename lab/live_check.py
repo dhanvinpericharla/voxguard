@@ -2,29 +2,32 @@
 The recordings of parity3.py go through the public page in a normal browser, on that computer's own graphics chip.
 usage: python live_check.py make            writes the recordings as small packs into mac_check/
        (then live_check.js runs in the page and prints the answers, which go into mac_check/answers.txt)
-       python live_check.py compare         writes results3/live_page_on_a_mac.csv"""
+       python live_check.py compare         writes results3/live_page_on_a_mac.csv
+       With "4" as the last word it does the same for version 4: folder mac_check4/, sounds of parity4.py, results4/live_page_on_a_mac.csv.
+"""
 
 import os, re, struct, sys
 import numpy as np, pandas as pd
 
 B = "/voxguard"
-OUT = f"{B}/mac_check"
+FOUR = sys.argv[-1] == "4"
+OUT, RES = (f"{B}/mac_check4", f"{B}/results4") if FOUR else (f"{B}/mac_check", f"{B}/results3")
 PACK = 3_600_000  # the browser takes 3.8 MB at a time
 WORDS = dict(r="real", f="fake", u="unsure", x="too_short")
-par = pd.read_csv(f"{B}/results3/parity.csv")
+par = pd.read_csv(f"{RES}/parity.csv")
 
 
 def make():
     import soundfile as sf
 
-    os.environ.setdefault("NOISE_DIR", f"{B}/raw/ms-snsd/noise_train")
+    os.environ.setdefault("NOISE_DIR", f"{B}/raw/ms-snsd/" + ("noise_test" if FOUR else "noise_train"))
     sys.path.insert(0, f"{B}/lab")
     from listen3 import sound
 
     os.makedirs(OUT, exist_ok=True)
-    jobs = pd.read_csv(f"{B}/raw/v3/test_jobs.csv", dtype={"start": str, "length": str}).drop_duplicates(
-        ["id", "kind"]
-    )
+    jobs = pd.read_csv(
+        f"{B}/raw/v3/{'test4' if FOUR else 'test'}_jobs.csv", dtype={"start": str, "length": str}
+    ).drop_duplicates(["id", "kind"])
     q = par.merge(jobs[["id", "kind", "file", "start", "length"]], on=["id", "kind"], how="left")
     packs, size = [[]], 0
     for nr, r in enumerate(q.itertuples()):
@@ -58,7 +61,7 @@ def compare():
     ).set_index("nr")
     t = par.join(m)
     assert t.mac.notna().all() and len(m) == len(par)
-    t.to_csv(f"{B}/results3/live_page_on_a_mac.csv", index=False)
+    t.to_csv(f"{RES}/live_page_on_a_mac.csv", index=False)
     ok = t.mac_p.notna() & t.website_p.notna()
     gap = 100 * (t.mac_p - t.website_p).abs()[ok]
     print(

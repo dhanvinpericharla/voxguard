@@ -1,13 +1,17 @@
 // Runs inside the live page (in the browser's developer tools). Gives the packs of live_check.py to the page's own worker and collects the answers.
-// Step 1: run this file. Step 2: choose the packs with the new button in the top left corner. Step 3: when window.vgState says "finished", copy window.vgAnswers into mac_check/answers.txt.
+// Step 1: run this file. Step 2: choose the packs with the new button in the top left corner, all together or one after the other. Step 3: run vgRun(). Step 4: when window.vgState says "finished", copy window.vgAnswers into answers.txt.
 const box = Object.assign(document.createElement("input"), { type: "file", multiple: true });
 box.style.cssText = "position:fixed;top:0;left:0;z-index:99";
 document.body.append(box);
+window.vgPacks = [];
 box.onchange = async () => {
+  for (const f of box.files) window.vgPacks.push(await f.arrayBuffer());
+  window.vgState = `${window.vgPacks.length} packs are here`;
+};
+window.vgRun = async () => {
   const sounds = [];
-  for (const f of box.files) {
-    const all = await f.arrayBuffer(),
-      v = new DataView(all),
+  for (const all of window.vgPacks) {
+    const v = new DataView(all),
       n = v.getUint32(0, true),
       first = v.getUint32(4, true);
     let at = 8 + 4 * n;
