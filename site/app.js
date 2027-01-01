@@ -1,7 +1,7 @@
 // SoundJudge: the page. Takes a recording or the microphone, hands the sound to the worker, and shows the answer with its clues.
 // Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 import { Chart } from "./chart.js";
-import { WORDS, GROUPS, PROBLEMS, ADVICE, amount } from "./words.js";
+import { WORDS, GROUPS, KIND, KINDS, PROBLEMS, ADVICE, amount } from "./words.js";
 
 const $ = (id) => document.getElementById(id),
   el = (tag, props = {}, ...kids) => {
@@ -164,7 +164,7 @@ worker.onmessage = ({ data: d }) => {
     S.limits = d.limits;
     $("version").textContent = d.version;
     $("judge-note").textContent =
-      `One judge measures clues. The other is a trained ear. The ear counts for ${Math.round(100 - 100 * d.share)}% of the answer and the clues for ${Math.round(100 * d.share)}%.`;
+      `One judge measures 4 kinds of voice clues and the background. The other is a trained ear. The ear counts for ${Math.round(100 - 100 * d.share)}% of the answer and the clues for ${Math.round(100 * d.share)}%.`;
     const s = $("scale").style;
     s.setProperty("--real", `${100 * d.limits.real}%`);
     s.setProperty("--fake", `${100 - 100 * d.limits.fake}%`);
@@ -220,7 +220,6 @@ function finish(a) {
   $("why").hidden = false;
   reasons(a);
   judges(a);
-  full(a);
   legend();
   if (matchMedia("(max-width: 860px)").matches) $("answer").scrollIntoView({ block: "start" });
 }
@@ -243,35 +242,44 @@ function range(c, v) {
   box.setAttribute("aria-hidden", "true");
   return box;
 }
+/** One card for each of the 4 kinds of voice clues: the clue of that kind that counted most. */
 function reasons(a) {
-  const lean = a.p >= 0.5 ? 1 : -1,
-    all = Object.keys(a.push)
-      .filter((c) => Number.isFinite(a.clues[c]))
-      .sort((p, q) => lean * (a.push[q] - a.push[p])),
-    top = all.filter((c) => lean * a.push[c] > 0.002).slice(0, 5),
-    against = all
-      .filter((c) => lean * a.push[c] < -0.002)
-      .slice(-2)
-      .reverse();
-  $("clues").replaceChildren();
+  const clear = (g) => Math.abs(a.group[g]) >= 0.005;
   $("clue-note").textContent =
-    "The tall mark is this voice. The blue bar holds the middle 8 of 10 real people that we measured on the phone line. A mark inside the bar can still point to AI, because the trees look at several clues together.";
-  for (const c of [...top, ...against]) {
-    const [cls, say] = toward(a.push[c]),
-      li = el(
+    "SoundJudge looks at 4 kinds of voice clues. For each kind, you see the clue that counted most. The tall mark is this voice. The blue bar holds the middle 8 of 10 real people that we measured on the phone line. A mark inside the bar can still point to AI, because the trees look at several clues together.";
+  $("clues").replaceChildren(
+    ...KINDS.map((g) => {
+      // the strongest clue in the direction of its whole kind, so this card and the bar beside it say the same
+      const weight = (c) => (clear(g) ? Math.sign(a.group[g]) * a.push[c] : Math.abs(a.push[c])),
+        c = Object.keys(WORDS)
+          .filter((c) => KIND[c] === g && Number.isFinite(a.clues[c]))
+          .sort((p, q) => weight(q) - weight(p))[0];
+      if (!c)
+        return el(
+          "li",
+          { className: "clue" },
+          el("b", { textContent: GROUPS[g] }),
+          el("span", { className: "to none", textContent: "not measured" }),
+        );
+      const [cls, say] = clear(g) ? toward(a.group[g]) : ["none", "no clear direction"];
+      return el(
         "li",
         { className: "clue" },
-        el("b", { textContent: WORDS[c][0] }),
+        el("span", {}, el("b", { textContent: GROUPS[g] + ": " }), WORDS[c][0]),
         el("span", { className: "to " + cls, textContent: say }),
         range(c, a.clues[c]),
         el("p", {
           textContent: `${amount(c, a.clues[c])}. Most people: ${amount(c, S.human[c][1], false)} to ${amount(c, S.human[c][3])}. ${WORDS[c][3]}`,
         }),
       );
-    $("clues").append(li);
-  }
-  if (!top.length)
-    $("clues").append(el("li", { textContent: "No single clue stands out. The trained ear decided." }));
+    }),
+  );
+  const say = (t) => $("clues").append(el("li", { textContent: t }));
+  if (!KINDS.some(clear)) say("None of them stands out here. The trained ear decided.");
+  else if (a.cluesSay >= 0.5 && a.earSays < 0.5)
+    say("Together, the clues lean toward AI here. But the trained ear hears a person, and it counts more.");
+  else if (a.cluesSay < 0.5 && a.earSays >= 0.5)
+    say("Together, the clues lean toward a person here. But the trained ear hears AI, and it counts more.");
 }
 function meter(name, p) {
   const w = Math.round(100 * p),
@@ -287,7 +295,7 @@ function meter(name, p) {
 }
 function judges(a) {
   $("judges").replaceChildren(
-    meter("The 113 clues say", a.cluesSay),
+    meter("The clues say", a.cluesSay),
     meter("The trained ear says", a.earSays),
   );
   const most = Math.max(0.05, ...Object.values(a.group).map(Math.abs));
@@ -321,26 +329,6 @@ function judges(a) {
   );
 }
 const stamp = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
-function full(a) {
-  $("table").tBodies[0].replaceChildren(
-    ...Object.keys(WORDS).map((c) => {
-      const v = a.push[c],
-        [cls, say] = Math.abs(v) < 0.001 || !Number.isFinite(a.clues[c]) ? ["none", "neither"] : toward(v);
-      return el(
-        "tr",
-        {},
-        el("td", { textContent: WORDS[c][0], title: WORDS[c][3] }),
-        el("td", { textContent: amount(c, a.clues[c]) }),
-        el("td", { textContent: `${amount(c, S.human[c][1], false)} to ${amount(c, S.human[c][3])}` }),
-        el("td", {
-          className: "to " + cls,
-          textContent: say.replace("points to ", ""),
-          style: "text-align:left",
-        }),
-      );
-    }),
-  );
-}
 function legend() {
   const sw = (css, t) => {
     const i = el("i");

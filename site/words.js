@@ -196,8 +196,20 @@ export const GROUPS = {
   pitch: "Pitch",
   timing: "Timing",
   breath: "Breath",
-  background: "Background",
+  background: "Extra check: background",
 };
+/** The 4 kinds of voice clues. The background is not the voice, so it is an extra check. */
+export const KINDS = ["frequency", "pitch", "timing", "breath"];
+/** The kind of every clue. The list above is sorted by kind, and each kind starts with the clue named here. */
+const START = {
+  band_300_800: "frequency",
+  f0_mean: "pitch",
+  micro_per_min: "timing",
+  breath_per_min: "breath",
+  gap_level: "background",
+};
+let kind;
+export const KIND = Object.fromEntries(Object.keys(WORDS).map((c) => [c, (kind = START[c] || kind)]));
 export function amount(clue, v, unit = true) {
   if (!Number.isFinite(v)) return "not measured";
   const [, u, d, , k = 1] = WORDS[clue];

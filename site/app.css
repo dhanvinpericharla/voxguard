@@ -577,7 +577,7 @@ td:nth-child(n + 2),
 th:nth-child(n + 2) {
   white-space: nowrap;
 }
-.judges h3 {
+.why h3 {
   margin-top: 26px;
 }
 .meter {
@@ -588,6 +588,9 @@ th:nth-child(n + 2) {
   justify-content: space-between;
   gap: 12px;
   font-size: 1rem;
+}
+.meter .to {
+  white-space: nowrap;
 }
 .meter div {
   position: relative;
@@ -614,7 +617,7 @@ th:nth-child(n + 2) {
 }
 .pieces {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
   gap: 8px;
   margin-top: 12px;
 }
@@ -800,6 +803,9 @@ th:nth-child(n + 2) {
   }
   .answer {
     order: 0;
+  }
+  .pieces {
+    grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
   }
   .top nav {
     gap: 0 18px;

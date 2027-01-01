@@ -125,11 +125,11 @@ if (!quick) {
   const on = await p.textContent("#play");
   await p.click("#play");
   say("play and stop", on === "Stop" && (await p.textContent("#play")) === "Play", on);
-  await p.click("#all summary");
+  const kinds = await p.locator("#clues .clue b:first-child").allTextContents();
   say(
-    "table of all clues",
-    (await p.locator("#table tbody tr").count()) === 113,
-    (await p.locator("#table tbody tr").count()) + " rows",
+    "one card for each of the 4 kinds of voice clues",
+    /^Frequency:? ?,Pitch:? ?,Timing:? ?,Breath:? ?$/.test(kinds.join(",")),
+    kinds.join(" "),
   );
   const [d] = await Promise.all([p.waitForEvent("download"), p.click("#save")]);
   const s = fs.readFileSync(await d.path(), "utf8").split("\r\n");

@@ -42,7 +42,7 @@ Then open http://localhost:8000.
 1. Clean up: find the talking, cut silent ends, set one loudness.
 2. Cut the recording into pieces of about 10 seconds.
 3. Send a copy of each piece through a phone line made of math (300 to 3,400 hertz).
-4. Measure 113 clues on that copy: 51 about frequency, 26 about pitch, 24 about timing, 7 about breath and 5 about the background in the pauses.
+4. Measure 4 kinds of voice clues on that copy: frequency, pitch, timing and breath. As an extra check, measure the background in the pauses. `site/words.js` lists every single measurement.
 5. Let the trained ear listen to the full sound, four seconds at a time. It is the beginning of WavLM-Large, an open network by Microsoft. Its upper layers and its last part were trained for this project.
 6. Two judges, one answer: a random forest on the clues (10%) and the trained ear (90%).
 7. The answer is "likely fake" from a 60% chance of AI on and "likely real" up to 25%. Between them it says "not sure".
