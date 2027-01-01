@@ -1,5 +1,5 @@
 # Unpacks an upload (upload.zip.aa, .ab, ...), keeps the files in this repository and puts the folder site/ online.
-name: Publish VoxGuard
+name: Publish SoundJudge
 on:
   push:
     branches: [main]
@@ -37,7 +37,7 @@ jobs:
             git push -q
           fi
       - name: Offer the code as one download (without the big files of the ear)
-        run: zip -q -r site/voxguard-code.zip . -x ".git/*" -x "site/voxguard-code.zip" -x "site/models/ear/*" -x "site/engine/ort/*.wasm"
+        run: zip -q -r site/soundjudge-code.zip . -x ".git/*" -x "site/soundjudge-code.zip" -x "site/models/ear/*" -x "site/engine/ort/*.wasm"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
