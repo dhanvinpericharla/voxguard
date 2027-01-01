@@ -1,5 +1,5 @@
-// VoxGuard: the page. Takes a recording or the microphone, hands the sound to the worker, and shows the answer with its clues.
-// Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+// SoundJudge: the page. Takes a recording or the microphone, hands the sound to the worker, and shows the answer with its clues.
+// Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 import { Chart } from "./chart.js";
 import { WORDS, GROUPS, PROBLEMS, ADVICE, amount } from "./words.js";
 
@@ -84,7 +84,7 @@ function problem(code, facts = {}) {
     "none",
     big,
     small.replace("{talk}", facts.talk >= 0.1 ? `about ${facts.talk.toFixed(1)} seconds` : "almost none"),
-    "VoxGuard can be wrong. Never send money or codes because of a voice alone.",
+    "SoundJudge can be wrong. Never send money or codes because of a voice alone.",
   );
   $("strip").hidden = $("why").hidden = $("truth").hidden = true;
 }
@@ -100,7 +100,7 @@ function reset() {
     "none",
     "Waiting for a voice",
     "The answer shows up here.",
-    "VoxGuard can be wrong. Never send money or codes because of a voice alone.",
+    "SoundJudge can be wrong. Never send money or codes because of a voice alone.",
   );
   $("strip").hidden = $("why").hidden = $("truth").hidden = true;
 }
@@ -206,7 +206,7 @@ function finish(a) {
   if (S.truth) {
     // only for the example clips, where we know what is right
     $("truth").textContent =
-      `The truth: ${S.truth === "ai" ? "this voice is AI-made" : "this is a real person"}. VoxGuard ${
+      `The truth: ${S.truth === "ai" ? "this voice is AI-made" : "this is a real person"}. SoundJudge ${
         a.word === "unsure"
           ? "was not sure"
           : (a.word === "fake") === (S.truth === "ai")
@@ -216,7 +216,7 @@ function finish(a) {
     $("truth").hidden = false;
   }
   $("strip-title").textContent =
-    `What VoxGuard heard: ${time(a.seconds)}${S.prepared.cut ? " (the first 10 minutes)" : ""}`;
+    `What SoundJudge heard: ${time(a.seconds)}${S.prepared.cut ? " (the first 10 minutes)" : ""}`;
   $("why").hidden = false;
   reasons(a);
   judges(a);
@@ -600,7 +600,7 @@ function save() {
     ),
   );
   const u = URL.createObjectURL(new Blob([rows.join("\r\n") + "\r\n"], { type: "text/csv" })),
-    l = el("a", { href: u, download: "voxguard-numbers.csv" });
+    l = el("a", { href: u, download: "soundjudge-numbers.csv" });
   l.click();
   setTimeout(() => URL.revokeObjectURL(u), 5000);
 }

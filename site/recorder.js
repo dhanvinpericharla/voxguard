@@ -1,5 +1,5 @@
-// VoxGuard: copies the raw microphone samples to the page. Runs on the browser's sound thread.
-// Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+// SoundJudge: copies the raw microphone samples to the page. Runs on the browser's sound thread.
+// Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 class Recorder extends AudioWorkletProcessor {
   constructor() {
     super();

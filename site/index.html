@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>VoxGuard: is this voice real?</title>
+    <title>SoundJudge: is this voice real?</title>
     <meta
       name="description"
-      content="VoxGuard listens to a piece of a phone call and says whether the voice sounds like a person or like AI. It runs on your own device. Nothing is uploaded."
+      content="SoundJudge listens to a piece of a phone call and says whether the voice sounds like a person or like AI. It runs on your own device. Nothing is uploaded."
     />
     <meta name="theme-color" content="#cfe6e2" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e2427" media="(prefers-color-scheme: dark)" />
@@ -23,20 +23,20 @@
       <a class="brand" href="#check"
         ><svg viewBox="0 0 30 40" aria-hidden="true" fill="currentColor">
           <g opacity=".28">
-            <rect x="11.5" y="1" width="7" height="7" rx="2" />
-            <rect x="11.5" y="11.300" width="7" height="7" rx="2" />
+            <rect x="1.500" y="1" width="7" height="7" rx="2" />
+            <rect x="21.500" y="11.300" width="7" height="7" rx="2" />
             <rect x="1.500" y="21.700" width="7" height="7" rx="2" />
-            <rect x="21.500" y="21.700" width="7" height="7" rx="2" />
-            <rect x="1.500" y="32" width="7" height="7" rx="2" />
-            <rect x="11.500" y="32" width="7" height="7" rx="2" />
             <rect x="21.500" y="32" width="7" height="7" rx="2" />
           </g>
-          <rect x="1.500" y="1" width="7" height="7" rx="2" />
+          <rect x="11.500" y="1" width="7" height="7" rx="2" />
           <rect x="21.500" y="1" width="7" height="7" rx="2" />
           <rect x="1.500" y="11.300" width="7" height="7" rx="2" />
-          <rect x="21.500" y="11.300" width="7" height="7" rx="2" />
-          <rect x="11.500" y="21.700" width="7" height="7" rx="2" /></svg
-        ><span>VoxGuard</span></a
+          <rect x="11.500" y="11.300" width="7" height="7" rx="2" />
+          <rect x="11.500" y="21.700" width="7" height="7" rx="2" />
+          <rect x="21.500" y="21.700" width="7" height="7" rx="2" />
+          <rect x="1.500" y="32" width="7" height="7" rx="2" />
+          <rect x="11.500" y="32" width="7" height="7" rx="2" /></svg
+        ><span>SoundJudge</span></a
       >
       <nav aria-label="On this page">
         <a href="#how">How it works</a><a href="#score">How often it is right</a
@@ -48,7 +48,7 @@
       <section class="tool" id="check" aria-labelledby="title">
         <h1 id="title">Is this voice real?</h1>
         <p class="lead">
-          Give VoxGuard a piece of a phone call. It says whether the voice sounds like a person or like AI,
+          Give SoundJudge a piece of a phone call. It says whether the voice sounds like a person or like AI,
           and shows you the clues it heard.
         </p>
 
@@ -121,14 +121,14 @@
               <p id="work-word"></p>
             </div>
             <p class="advice" id="advice">
-              VoxGuard can be wrong. Never send money or codes because of a voice alone.
+              SoundJudge can be wrong. Never send money or codes because of a voice alone.
             </p>
           </div>
         </div>
 
         <div class="panel strip" id="strip" hidden>
           <div class="strip-head">
-            <h2 id="strip-title">What VoxGuard heard</h2>
+            <h2 id="strip-title">What SoundJudge heard</h2>
             <div class="play">
               <button class="key small" id="play" type="button">Play</button
               ><label><input type="checkbox" id="as-phone" checked /> as it sounds on the phone line</label>
@@ -170,7 +170,7 @@
           <div class="panel judges">
             <h2>Two judges, one answer</h2>
             <p class="note" id="judge-note">
-              One judge measures clues. The other is a trained ear. VoxGuard combines them.
+              One judge measures clues. The other is a trained ear. SoundJudge combines them.
             </p>
             <div id="judges"></div>
             <h3>Which kind of clue mattered</h3>
@@ -220,7 +220,7 @@
               </svg>
               <h3>Clean up</h3>
               <p>
-                VoxGuard finds where somebody is talking, cuts the silent ends off, and sets every recording
+                SoundJudge finds where somebody is talking, cuts the silent ends off, and sets every recording
                 to the same loudness. A loud voice and a soft voice get the same chance.
               </p>
             </li>
@@ -443,11 +443,11 @@
               </li>
               <li>
                 <strong>Copied voices are the hardest.</strong> Some websites copy a real person from a short
-                recording. The copy brings the person’s room and microphone with it. <span id="copy-limit">In our test VoxGuard caught 87 of 100 copies as original files and called 3 human. Through a loudspeaker it caught 65 and called 16 human.</span>
+                recording. The copy brings the person’s room and microphone with it. <span id="copy-limit">In our test SoundJudge caught 87 of 100 copies as original files and called 3 human. Through a loudspeaker it caught 65 and called 16 human.</span>
               </li>
               <li>
                 <strong>New AI voices can slip through.</strong> New voice programs come out every month. A
-                bad phone line, a loudspeaker or a loud place makes VoxGuard weaker too.
+                bad phone line, a loudspeaker or a loud place makes SoundJudge weaker too.
               </li>
               <li><strong>It judges the voice, not the person.</strong> A real person can lie too.</li>
             </ul>
@@ -476,7 +476,7 @@
           <div class="two">
             <div>
               <p>
-                VoxGuard is a school science-fair project. Our question: can software on a low-cost device
+                SoundJudge is a school science-fair project. Our question: can software on a low-cost device
                 spot AI voices during phone calls by combining clues about frequency, pitch, timing and
                 breath? And which clues still work through a phone line?
               </p>
@@ -486,9 +486,9 @@
                 published recordings with an open license. No voice of a team member was used.
               </p>
               <p>
-                <a href="https://github.com/dhanvinpericharla/voxguard">See everything on GitHub</a>, with
+                <a href="https://github.com/dhanvinpericharla/soundjudge">See everything on GitHub</a>, with
                 every test result and the source of every recording, or
-                <a href="voxguard-code.zip" download>download the code</a>.
+                <a href="soundjudge-code.zip" download>download the code</a>.
               </p>
             </div>
             <div>
@@ -505,7 +505,7 @@
                 (made with ZipVoice and kNN-VC) were used for practice only and are not published. The names belong to their owners, who have nothing to do with this project.
               </p>
               <p>
-                <strong>Inside VoxGuard:</strong> the first part of WavLM and the ONNX Runtime (both
+                <strong>Inside SoundJudge:</strong> the first part of WavLM and the ONNX Runtime (both
                 Microsoft, MIT license), the Silero speech finder (MIT license) and methods of Praat (GPL).
                 Typeface: Atkinson Hyperlegible Next by the Braille Institute.
               </p>
@@ -517,14 +517,14 @@
 
     <footer class="foot">
       <p>
-        VoxGuard <span id="version"></span>. Free software under the GPL-3.0 license. Sounds and models keep
+        SoundJudge <span id="version"></span>. Free software under the GPL-3.0 license. Sounds and models keep
         their own licenses.
       </p>
     </footer>
     <script type="module" src="app.js"></script>
     <noscript
       ><p class="noscript">
-        VoxGuard does all of its work in your browser, so it needs JavaScript. Turn it on to check a voice.
+        SoundJudge does all of its work in your browser, so it needs JavaScript. Turn it on to check a voice.
       </p></noscript
     >
   </body>

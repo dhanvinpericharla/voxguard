@@ -1,6 +1,6 @@
-// VoxGuard: the measuring work runs here, beside the page, so the page never freezes. Nothing in this file sends anything anywhere:
+// SoundJudge: the measuring work runs here, beside the page, so the page never freezes. Nothing in this file sends anything anywhere:
 // its only downloads are the program and model files of this website.
-// Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+// Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 import { VoxGuard, Problem } from "./engine/pipeline.js";
 import { Ear } from "./engine/ear.js";
 

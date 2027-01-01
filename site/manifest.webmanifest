@@ -1,6 +1,6 @@
 {
-  "name": "VoxGuard",
-  "short_name": "VoxGuard",
+  "name": "SoundJudge",
+  "short_name": "SoundJudge",
   "description": "Checks whether a voice on the phone sounds like a person or like AI. Works on your own device, also without internet.",
   "start_url": "./",
   "scope": "./",

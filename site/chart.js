@@ -1,5 +1,5 @@
-// VoxGuard: the strip chart. Four pens on one roll of paper: the voice, its pitch, the picture of the sound, and the answer for every second.
-// Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+// SoundJudge: the strip chart. Four pens on one roll of paper: the voice, its pitch, the picture of the sound, and the answer for every second.
+// Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 const LANES = [
     ["Voice", 116],
     ["Pitch", 66],

@@ -1,12 +1,14 @@
-# VoxGuard
+# SoundJudge
 
-**Is this voice real or AI?** VoxGuard is a school science-fair project. It is a website that checks a recording, your microphone or the sound of a browser tab, and answers "likely real", "likely fake" or "not sure". It also shows a confidence score and the clues behind the answer.
+**Is this voice real or AI?** SoundJudge is a school science-fair project. It is a website that checks a recording, your microphone or the sound of a browser tab, and answers "likely real", "likely fake" or "not sure". It also shows a confidence score and the clues behind the answer.
 
 Everything runs inside the visitor's browser. No recording is uploaded or stored, and nobody is tracked.
 
-VoxGuard can be wrong. It is a warning light, not proof. Never send money or codes because of a voice alone.
+SoundJudge can be wrong. It is a warning light, not proof. Never send money or codes because of a voice alone.
 
-**Open it here: https://dhanvinpericharla.github.io/voxguard/** (the first visit downloads the trained ear, about 71 MB)
+Until January 1, 2027, this project was called VoxGuard. The research plans, the log and the older programs keep that name, because they are dated or belong to the tested version.
+
+**Open it here: https://dhanvinpericharla.github.io/soundjudge/** (the first visit downloads the trained ear, about 71 MB)
 
 ## What is new in version 4
 
@@ -57,7 +59,7 @@ Tested once, at the very end, on 344 recordings of 230 real people and 485 recor
 | Played by a loudspeaker, recorded again | 3 (6) | 84 (82) | 83 (80) | 65 (63) |
 | In a loud place | 5 (6) | 80 (73) | 70 (71) | 64 (52) |
 
-The rest got "not sure" or the wrong answer. "Known services" are ready-made voices of services that VoxGuard had practiced with, recorded by other people. "New" are ready-made voices of paid websites and open programs that it had never practiced with. "Copies" are AI copies of real people, made by paid websites, open programs and other people. The phone lines, the loudspeaker and the loud places are made by a computer. Every single answer is in `results/experiment3/every_recording.csv`.
+The rest got "not sure" or the wrong answer. "Known services" are ready-made voices of services that SoundJudge had practiced with, recorded by other people. "New" are ready-made voices of paid websites and open programs that it had never practiced with. "Copies" are AI copies of real people, made by paid websites, open programs and other people. The phone lines, the loudspeaker and the loud places are made by a computer. Every single answer is in `results/experiment3/every_recording.csv`.
 
 ## Training it again
 

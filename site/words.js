@@ -1,5 +1,5 @@
-// VoxGuard: every clue in plain words. [name, unit, digits, what it is, factor]
-// Copyright (C) 2026 the VoxGuard team (written with Claude). License: GPL-3.0-or-later.
+// SoundJudge: every clue in plain words. [name, unit, digits, what it is, factor]
+// Copyright (C) 2026 the SoundJudge team (written with Claude). License: GPL-3.0-or-later.
 const color = (k, make) => Object.fromEntries(Array.from({ length: k }, (_, i) => make(i + 1)));
 export const WORDS = {
   // ---------------------------------------------------------------- frequency
@@ -215,11 +215,11 @@ export const PROBLEMS = {
   silent: ["Only silence", "No sound was found in this recording. Check that it plays, then try again."],
   no_talk: [
     "No talking found",
-    "VoxGuard could not hear anybody talking. Music, noise and very faint voices don’t work. Choose a part where one person talks.",
+    "SoundJudge could not hear anybody talking. Music, noise and very faint voices don’t work. Choose a part where one person talks.",
   ],
   too_short: [
     "Too little talking",
-    "VoxGuard needs at least 2 seconds of talking. This recording has {talk}. Choose a longer one.",
+    "SoundJudge needs at least 2 seconds of talking. This recording has {talk}. Choose a longer one.",
   ],
   unreadable: [
     "Can’t open this file",
@@ -243,17 +243,17 @@ export const PROBLEMS = {
     "The microphone is on, but no sound arrives. Close other programs that use it and try again, or choose a recording.",
   ],
   load: [
-    "VoxGuard could not start",
-    "Check the connection and reload the page. If that does not help, update the browser: VoxGuard needs Chrome or Edge 91, Safari 16.4, Firefox 114, or newer.",
+    "SoundJudge could not start",
+    "Check the connection and reload the page. If that does not help, update the browser: SoundJudge needs Chrome or Edge 91, Safari 16.4, Firefox 114, or newer.",
   ],
   crash: [
     "Something broke",
-    "VoxGuard stopped while checking this recording. Reload the page and try again. If it happens again, try another file.",
+    "SoundJudge stopped while checking this recording. Reload the page and try again. If it happens again, try another file.",
   ],
 };
 export const ADVICE = {
   fake: "This voice sounds made by AI. If it was a call, hang up and call the person back on a number you already know.",
-  real: "This voice sounds like a person. That is not proof: a good copy of a voice can still fool VoxGuard. If the caller wants money or codes, call back on a number you know.",
+  real: "This voice sounds like a person. That is not proof: a good copy of a voice can still fool SoundJudge. If the caller wants money or codes, call back on a number you know.",
   unsure:
     "The clues point both ways. Treat the call with care, and call back on a number you already know. A longer recording can help.",
 };
